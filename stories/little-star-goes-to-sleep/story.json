@@ -1,0 +1,2034 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "id": "little-star-goes-to-sleep",
+  "slug": "little-star-goes-to-sleep",
+  "status": "approved",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-31T11:53:08.583Z",
+  "featured": false,
+  "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+  ],
+  "level": "A1",
+  "audience": "kids",
+  "ageGroup": "0-2",
+  "minutes": 2,
+  "topics": [
+    "שינה",
+    "לילה",
+    "טבע"
+  ],
+  "values": [
+    "רוגע",
+    "סוף יום"
+  ],
+  "tags": [],
+  "titles": {
+    "en": "The Little Star Goes to Sleep",
+    "es": "La estrellita se va a dormir",
+    "fr": "La petite étoile va dormir",
+    "he": "הכוכב הקטן הולך לישון"
+  },
+  "credits": {
+    "author": "דב בר",
+    "illustrator": "דב בר",
+    "license": "כל הזכויות שמורות. מותר לשימוש אישי",
+    "source": "mystory / my1story.top — סיפור מקורי שנוצר במיוחד לאתר על ידי דב בר; בשימוש באישור הבעלים"
+  },
+  "cover": {
+    "key": "little-star-goes-to-sleep/cover.svg",
+    "mime": "image/svg+xml"
+  },
+  "pages": [
+    {
+      "id": "star-1",
+      "image": {
+        "key": "little-star-goes-to-sleep/page-01.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "The little star yawns. It is time to sleep.",
+        "es": "La estrellita bosteza. Es hora de dormir.",
+        "fr": "La petite étoile bâille. Il est temps de dormir.",
+        "he": "הכוכב הקטן מפהק. הגיע הזמן לישון."
+      },
+      "textNikud": "הַכּוֹכָב הַקָּטָן מְפַהֵק. הִגִּיעַ הַזְּמַן לִישֹׁן.",
+      "glosses": [
+        {
+          "forms": {
+            "en": "star",
+            "es": "estrellita",
+            "fr": "étoile",
+            "he": "הכוכב"
+          },
+          "meaning": {
+            "en": "star",
+            "es": "estrella",
+            "fr": "étoile",
+            "he": "כוכב"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/he/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.87,
+            1.46,
+            2.33,
+            2.92,
+            3.52
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/en/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.42,
+            1.03,
+            1.43,
+            2.11,
+            2.31,
+            2.51,
+            2.92,
+            3.12
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/es/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.3,
+            1.18,
+            1.96,
+            2.14,
+            2.49,
+            2.67
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/fr/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.27,
+            0.73,
+            1.19,
+            1.79,
+            1.95,
+            2.18,
+            2.56,
+            2.71
+          ]
+        }
+      }
+    },
+    {
+      "id": "star-2",
+      "image": {
+        "key": "little-star-goes-to-sleep/page-02.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Good night, soft cloud.",
+        "es": "Buenas noches, nube suave.",
+        "fr": "Bonne nuit, nuage doux.",
+        "he": "לילה טוב, ענן רך."
+      },
+      "textNikud": "לַיְלָה טוֹב, עָנָן רַךְ.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/he/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.77,
+            1.4,
+            1.89
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/en/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.53,
+            1.14,
+            1.55
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/es/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.71,
+            1.4,
+            1.79
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/fr/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.45,
+            0.77,
+            1.11
+          ]
+        }
+      }
+    },
+    {
+      "id": "star-3",
+      "image": {
+        "key": "little-star-goes-to-sleep/page-03.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Good night, round moon.",
+        "es": "Buenas noches, luna redonda.",
+        "fr": "Bonne nuit, lune ronde.",
+        "he": "לילה טוב, ירח עגול."
+      },
+      "textNikud": "לַיְלָה טוֹב, יָרֵחַ עָגֹל.",
+      "glosses": [
+        {
+          "forms": {
+            "en": "moon",
+            "es": "luna",
+            "fr": "lune",
+            "he": "ירח"
+          },
+          "meaning": {
+            "en": "moon",
+            "es": "luna",
+            "fr": "lune",
+            "he": "ירח"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/he/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.69,
+            1.25,
+            1.68
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/en/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.49,
+            1.03,
+            1.49
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/es/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.65,
+            1.25,
+            1.6
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/fr/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.47,
+            0.82,
+            1.1
+          ]
+        }
+      }
+    },
+    {
+      "id": "star-4",
+      "image": {
+        "key": "little-star-goes-to-sleep/page-04.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Good night, awake owl.",
+        "es": "Buenas noches, búho despierto.",
+        "fr": "Bonne nuit, hibou éveillé.",
+        "he": "לילה טוב, ינשוף ער."
+      },
+      "textNikud": "לַיְלָה טוֹב, יַנְשׁוּף עֵר.",
+      "glosses": [
+        {
+          "forms": {
+            "en": "owl",
+            "es": "búho",
+            "fr": "hibou",
+            "he": "ינשוף"
+          },
+          "meaning": {
+            "en": "owl",
+            "es": "búho",
+            "fr": "hibou",
+            "he": "ינשוף"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/he/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.81,
+            1.47,
+            2.33
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/en/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.5,
+            1.05,
+            1.53
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/es/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.7,
+            1.36,
+            1.74
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/fr/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.47,
+            0.82,
+            1.18
+          ]
+        }
+      }
+    },
+    {
+      "id": "star-5",
+      "image": {
+        "key": "little-star-goes-to-sleep/page-05.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Good night, quiet sea.",
+        "es": "Buenas noches, mar tranquilo.",
+        "fr": "Bonne nuit, mer calme.",
+        "he": "לילה טוב, ים שקט."
+      },
+      "textNikud": "לַיְלָה טוֹב, יָם שָׁקֵט.",
+      "glosses": [
+        {
+          "forms": {
+            "en": "sea",
+            "es": "mar",
+            "fr": "mer",
+            "he": "ים"
+          },
+          "meaning": {
+            "en": "sea",
+            "es": "mar",
+            "fr": "mer",
+            "he": "ים"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/he/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.78,
+            1.41,
+            1.74
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/en/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.47,
+            0.99,
+            1.42
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/es/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.63,
+            1.21,
+            1.46
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/fr/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.54,
+            0.94,
+            1.19
+          ]
+        }
+      }
+    },
+    {
+      "id": "star-6",
+      "image": {
+        "key": "little-star-goes-to-sleep/page-06.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Good night, little house with a lit window.",
+        "es": "Buenas noches, casita con una ventana iluminada.",
+        "fr": "Bonne nuit, petite maison à la fenêtre éclairée.",
+        "he": "לילה טוב, בית קטן עם חלון מואר."
+      },
+      "textNikud": "לַיְלָה טוֹב, בַּיִת קָטָן עִם חַלּוֹן מוּאָר.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/he/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.62,
+            1.11,
+            1.49,
+            1.87,
+            2.12,
+            2.62
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/en/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.43,
+            0.88,
+            1.35,
+            1.73,
+            2.04,
+            2.12,
+            2.35
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/es/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.61,
+            1.18,
+            1.67,
+            1.92,
+            2.16,
+            2.74
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/fr/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.47,
+            0.8,
+            1.22,
+            1.63,
+            1.7,
+            1.84,
+            2.32
+          ]
+        }
+      }
+    },
+    {
+      "id": "star-7",
+      "image": {
+        "key": "little-star-goes-to-sleep/page-07.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "The star closes its eyes. Shhh... good night.",
+        "es": "La estrella cierra los ojos. Shhh... buenas noches.",
+        "fr": "L'étoile ferme les yeux. Chut... bonne nuit.",
+        "he": "הכוכב עוצם עיניים. ששש... לילה טוב."
+      },
+      "textNikud": "הַכּוֹכָב עוֹצֵם עֵינַיִם. שְׁשְׁשְׁ... לַיְלָה טוֹב.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/he/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.88,
+            1.48,
+            2.51,
+            3.23,
+            3.84
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/en/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.44,
+            0.87,
+            1.52,
+            1.84,
+            2.46,
+            3.09,
+            3.52
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/es/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.31,
+            1.08,
+            1.65,
+            1.94,
+            2.5,
+            3.06,
+            3.63
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "little-star-goes-to-sleep/audio/fr/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.71,
+            1.13,
+            1.38,
+            1.87,
+            2.36,
+            2.78
+          ]
+        }
+      }
+    }
+  ],
+  "sentences": [],
+  "questions": [
+    {
+      "id": "star-q1",
+      "prompt": {
+        "en": "Who yawns?",
+        "es": "¿Quién bosteza?",
+        "fr": "Qui bâille ?",
+        "he": "מי מפהק?"
+      },
+      "options": {
+        "en": [
+          "The little star",
+          "The cloud",
+          "The owl"
+        ],
+        "es": [
+          "La estrellita",
+          "La nube",
+          "El búho"
+        ],
+        "fr": [
+          "La petite étoile",
+          "Le nuage",
+          "Le hibou"
+        ],
+        "he": [
+          "הכוכב הקטן",
+          "הענן",
+          "הינשוף"
+        ]
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "star-q2",
+      "prompt": {
+        "en": "Who does the star say good night to?",
+        "es": "¿A quién dice buenas noches la estrella?",
+        "fr": "À qui l'étoile dit-elle bonne nuit ?",
+        "he": "למי הכוכב אומר לילה טוב?"
+      },
+      "options": {
+        "en": [
+          "Only to the moon",
+          "To the cloud, the moon, the owl and more",
+          "To nobody"
+        ],
+        "es": [
+          "Solo a la luna",
+          "A la nube, la luna, el búho y más",
+          "A nadie"
+        ],
+        "fr": [
+          "Seulement à la lune",
+          "Au nuage, à la lune, au hibou et plus",
+          "À personne"
+        ],
+        "he": [
+          "רק לירח",
+          "לענן, לירח, לינשוף ולעוד",
+          "לאף אחד"
+        ]
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "star-q3",
+      "prompt": {
+        "en": "What does the star do at the end?",
+        "es": "¿Qué hace la estrella al final?",
+        "fr": "Que fait l'étoile à la fin ?",
+        "he": "מה הכוכב עושה בסוף?"
+      },
+      "options": {
+        "en": [
+          "It jumps",
+          "It sings",
+          "It closes its eyes"
+        ],
+        "es": [
+          "Salta",
+          "Canta",
+          "Cierra los ojos"
+        ],
+        "fr": [
+          "Elle saute",
+          "Elle chante",
+          "Elle ferme les yeux"
+        ],
+        "he": [
+          "קופץ",
+          "שר",
+          "עוצם עיניים"
+        ]
+      },
+      "correctIndex": 2
+    }
+  ],
+  "mixed": {
+    "topic": "night+greetings",
+    "titles": {
+      "ar": "النجمة الصغيرة تذهب إلى النوم",
+      "en": "The Little Star Goes to Sleep",
+      "es": "La estrellita se va a dormir",
+      "fr": "La petite étoile va dormir",
+      "he": "הכוכב הקטן הולך לישון"
+    },
+    "concepts": [
+      "hello",
+      "good-night",
+      "star",
+      "cloud",
+      "moon",
+      "sleep"
+    ],
+    "lines": [
+      {
+        "id": "p1-narrator",
+        "pageIndex": 0,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "star",
+          "sleep"
+        ],
+        "text": {
+          "ar": "تتثاءب {star}. حان وقت النوم.",
+          "en": "{star} yawns. It is time to sleep.",
+          "es": "{star} bosteza. Es hora de dormir.",
+          "fr": "{star} bâille. Il est temps de dormir.",
+          "he": "{star} מפהק. הגיע הזמן לישון."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p1-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.85,
+              1.48,
+              2.31,
+              2.94,
+              3.56
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p1-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.68,
+              1.1,
+              1.73,
+              2.01,
+              2.29,
+              2.71,
+              2.99
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p1-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.75,
+              1.38,
+              2.25,
+              2.64,
+              3.04
+            ]
+          }
+        }
+      },
+      {
+        "id": "p1-hello",
+        "pageIndex": 0,
+        "speaker": "star",
+        "minDosage": 2,
+        "concepts": [
+          "hello"
+        ],
+        "text": {
+          "ar": "مرحبا!",
+          "en": "Hello!",
+          "es": "¡Hola!",
+          "fr": "Bonjour !",
+          "he": "שלום!"
+        },
+        "short": {
+          "ar": "مرحبا!",
+          "en": "Hello!",
+          "es": "¡Hola!",
+          "fr": "Bonjour !",
+          "he": "שלום!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p1-hello.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p1-hello.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p1-hello.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12
+            ]
+          }
+        }
+      },
+      {
+        "id": "p1-echo",
+        "pageIndex": 0,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "hello",
+          "star"
+        ],
+        "text": {
+          "ar": "النجمة تقول لك مرحبا.",
+          "en": "The star is saying hello to you.",
+          "es": "La estrella te dice hola.",
+          "fr": "L'étoile te dit bonjour.",
+          "he": "הכוכב אומר לך שלום."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p1-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.85,
+              1.47,
+              1.89
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p1-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.45,
+              0.85,
+              1.12,
+              1.66,
+              2.12,
+              2.39
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p1-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              1,
+              1.66,
+              2.09
+            ]
+          }
+        }
+      },
+      {
+        "id": "p2-narrator",
+        "pageIndex": 1,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "star",
+          "cloud"
+        ],
+        "text": {
+          "ar": "تنظر {star} إلى {cloud}.",
+          "en": "{star} looks at {cloud}.",
+          "es": "{star} mira {cloud}.",
+          "fr": "{star} regarde {cloud}.",
+          "he": "{star} מסתכל על {cloud}."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p2-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.81,
+              1.41,
+              2.11,
+              2.5,
+              3.1
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p2-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.56,
+              0.89,
+              1.27,
+              1.49,
+              1.77,
+              2.1
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p2-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.59,
+              1.23,
+              1.94,
+              2.33,
+              2.97
+            ]
+          }
+        }
+      },
+      {
+        "id": "p2-goodnight",
+        "pageIndex": 1,
+        "speaker": "star",
+        "minDosage": 2,
+        "concepts": [
+          "good-night",
+          "cloud"
+        ],
+        "text": {
+          "ar": "ليلة سعيدة، {cloud!}!",
+          "en": "Good night, {cloud!}!",
+          "es": "¡Buenas noches, {cloud!}!",
+          "fr": "Bonne nuit, {cloud!} !",
+          "he": "לילה טוב, {cloud!}!"
+        },
+        "short": {
+          "ar": "ليلة سعيدة!",
+          "en": "Good night!",
+          "es": "¡Buenas noches!",
+          "fr": "Bonne nuit !",
+          "he": "לילה טוב!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p2-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.67,
+              1.31,
+              1.77
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p2-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.63,
+              1.4,
+              1.91
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p2-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.61,
+              1.35,
+              1.92,
+              2.58
+            ]
+          }
+        }
+      },
+      {
+        "id": "p2-echo",
+        "pageIndex": 1,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "good-night",
+          "cloud"
+        ],
+        "text": {
+          "ar": "النجمة تقول ليلة سعيدة للغيمة الناعمة.",
+          "en": "The star says good night to the soft cloud.",
+          "es": "La estrella dice buenas noches a la nube suave.",
+          "fr": "L'étoile dit bonne nuit au nuage doux.",
+          "he": "הכוכב אומר לילה טוב לענן הרך."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p2-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.81,
+              1.39,
+              1.98,
+              2.47,
+              3.06
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p2-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.42,
+              0.79,
+              1.15,
+              1.51,
+              1.94,
+              2.18,
+              2.48,
+              2.85
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p2-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.89,
+              1.47,
+              2.05,
+              2.72,
+              3.49
+            ]
+          }
+        }
+      },
+      {
+        "id": "p3-narrator",
+        "pageIndex": 2,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "star",
+          "moon"
+        ],
+        "text": {
+          "ar": "تنظر {star} إلى {moon}.",
+          "en": "{star} looks at {moon}.",
+          "es": "{star} mira {moon}.",
+          "fr": "{star} regarde {moon}.",
+          "he": "{star} מסתכל על {moon}."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p3-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.77,
+              1.33,
+              1.98,
+              2.35,
+              2.91
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p3-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.58,
+              0.92,
+              1.32,
+              1.54,
+              1.83,
+              2.23
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p3-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.57,
+              1.16,
+              1.83,
+              2.2,
+              2.72
+            ]
+          }
+        }
+      },
+      {
+        "id": "p3-goodnight",
+        "pageIndex": 2,
+        "speaker": "star",
+        "minDosage": 2,
+        "concepts": [
+          "good-night",
+          "moon"
+        ],
+        "text": {
+          "ar": "ليلة سعيدة، {moon!}!",
+          "en": "Good night, {moon!}!",
+          "es": "¡Buenas noches, {moon!}!",
+          "fr": "Bonne nuit, {moon!} !",
+          "he": "לילה טוב, {moon!}!"
+        },
+        "short": {
+          "ar": "ليلة سعيدة!",
+          "en": "Good night!",
+          "es": "¡Buenas noches!",
+          "fr": "Bonne nuit !",
+          "he": "לילה טוב!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p3-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.65,
+              1.27,
+              1.71
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p3-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.59,
+              1.29,
+              1.84
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p3-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.6,
+              1.31,
+              1.79,
+              2.35
+            ]
+          }
+        }
+      },
+      {
+        "id": "p3-echo",
+        "pageIndex": 2,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "good-night",
+          "moon"
+        ],
+        "text": {
+          "ar": "النجمة تقول ليلة سعيدة للقمر المستدير.",
+          "en": "The star says good night to the round moon.",
+          "es": "La estrella dice buenas noches a la luna redonda.",
+          "fr": "L'étoile dit bonne nuit à la lune ronde.",
+          "he": "הכוכב אומר לילה טוב לירח העגול."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p3-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.76,
+              1.31,
+              1.87,
+              2.33,
+              2.88
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p3-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.4,
+              0.73,
+              1.07,
+              1.4,
+              1.79,
+              2.01,
+              2.29,
+              2.68
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p3-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.9,
+              1.48,
+              2.06,
+              2.75,
+              3.43
+            ]
+          }
+        }
+      },
+      {
+        "id": "p4-narrator",
+        "pageIndex": 3,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "star"
+        ],
+        "text": {
+          "ar": "تنظر {star} إلى {owl}.",
+          "en": "{star} looks at {owl}.",
+          "es": "{star} mira {owl}.",
+          "fr": "{star} regarde {owl}.",
+          "he": "{star} מסתכל על {owl}."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p4-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.91,
+              1.58,
+              2.37,
+              2.82,
+              3.72
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p4-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.64,
+              1.03,
+              1.49,
+              1.75,
+              2.08,
+              2.54
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p4-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.71,
+              1.49,
+              2.37,
+              2.85,
+              3.63
+            ]
+          }
+        }
+      },
+      {
+        "id": "p4-goodnight",
+        "pageIndex": 3,
+        "speaker": "star",
+        "minDosage": 2,
+        "concepts": [
+          "good-night"
+        ],
+        "text": {
+          "ar": "ليلة سعيدة، {owl!}!",
+          "en": "Good night, {owl!}!",
+          "es": "¡Buenas noches, {owl!}!",
+          "fr": "Bonne nuit, {owl!} !",
+          "he": "לילה טוב, {owl!}!"
+        },
+        "short": {
+          "ar": "ليلة سعيدة!",
+          "en": "Good night!",
+          "es": "¡Buenas noches!",
+          "fr": "Bonne nuit !",
+          "he": "לילה טוב!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p4-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.6,
+              1.16,
+              1.71
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p4-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.53,
+              1.15,
+              1.62
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p4-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.56,
+              1.23,
+              1.75,
+              2.34
+            ]
+          }
+        }
+      },
+      {
+        "id": "p4-echo",
+        "pageIndex": 3,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "good-night"
+        ],
+        "text": {
+          "ar": "النجمة تقول ليلة سعيدة للبومة المستيقظة.",
+          "en": "The star says good night to the awake owl.",
+          "es": "La estrella dice buenas noches al búho despierto.",
+          "fr": "L'étoile dit bonne nuit au hibou éveillé.",
+          "he": "הכוכב אומר לילה טוב לינשוף הער."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p4-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.76,
+              1.3,
+              1.84,
+              2.3,
+              3.02
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p4-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.45,
+              0.85,
+              1.24,
+              1.64,
+              2.1,
+              2.36,
+              2.69,
+              3.15
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p4-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.89,
+              1.46,
+              2.04,
+              2.71,
+              3.48
+            ]
+          }
+        }
+      },
+      {
+        "id": "p5-narrator",
+        "pageIndex": 4,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "star"
+        ],
+        "text": {
+          "ar": "تنظر {star} إلى البحر الهادئ.",
+          "en": "{star} looks at the quiet sea.",
+          "es": "{star} mira el mar tranquilo.",
+          "fr": "{star} regarde la mer calme.",
+          "he": "{star} מסתכל על הים השקט."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p5-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.85,
+              1.47,
+              2.2,
+              2.62,
+              3.14
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p5-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.66,
+              1.06,
+              1.53,
+              1.8,
+              2.14,
+              2.61
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p5-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.59,
+              1.22,
+              1.93,
+              2.32,
+              2.87
+            ]
+          }
+        }
+      },
+      {
+        "id": "p5-goodnight",
+        "pageIndex": 4,
+        "speaker": "star",
+        "minDosage": 2,
+        "concepts": [
+          "good-night"
+        ],
+        "text": {
+          "ar": "ليلة سعيدة، أيها البحر الهادئ!",
+          "en": "Good night, quiet sea!",
+          "es": "¡Buenas noches, mar tranquilo!",
+          "fr": "Bonne nuit, mer calme !",
+          "he": "לילה טוב, ים שקט!"
+        },
+        "short": {
+          "ar": "ليلة سعيدة!",
+          "en": "Good night!",
+          "es": "¡Buenas noches!",
+          "fr": "Bonne nuit !",
+          "he": "לילה טוב!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p5-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.7,
+              1.39,
+              1.78
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p5-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.53,
+              1.15,
+              1.62
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p5-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.57,
+              1.25,
+              1.71,
+              2.24
+            ]
+          }
+        }
+      },
+      {
+        "id": "p5-echo",
+        "pageIndex": 4,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "good-night"
+        ],
+        "text": {
+          "ar": "النجمة تقول ليلة سعيدة للبحر الهادئ.",
+          "en": "The star says good night to the quiet sea.",
+          "es": "La estrella dice buenas noches al mar tranquilo.",
+          "fr": "L'étoile dit bonne nuit à la mer calme.",
+          "he": "הכוכב אומר לילה טוב לים השקט."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p5-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.86,
+              1.49,
+              2.12,
+              2.65,
+              3.17
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p5-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.4,
+              0.74,
+              1.08,
+              1.42,
+              1.82,
+              2.05,
+              2.33,
+              2.73
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p5-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.92,
+              1.51,
+              2.11,
+              2.81,
+              3.51
+            ]
+          }
+        }
+      },
+      {
+        "id": "p6-narrator",
+        "pageIndex": 5,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "star"
+        ],
+        "text": {
+          "ar": "تنظر {star} إلى بيت صغير ذي نافذة مضيئة.",
+          "en": "{star} looks at a little house with a lit window.",
+          "es": "{star} mira una casita con una ventana iluminada.",
+          "fr": "{star} regarde une petite maison à la fenêtre éclairée.",
+          "he": "{star} מסתכל על בית קטן עם חלון מואר."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p6-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.76,
+              1.32,
+              1.96,
+              2.33,
+              2.79,
+              3.25,
+              3.62,
+              4.17
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p6-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.53,
+              0.83,
+              1.19,
+              1.39,
+              1.54,
+              1.95,
+              2.31,
+              2.61,
+              2.76,
+              3.02
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p6-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.62,
+              1.3,
+              2.05,
+              2.47,
+              2.89,
+              3.4,
+              3.74,
+              4.32
+            ]
+          }
+        }
+      },
+      {
+        "id": "p6-goodnight",
+        "pageIndex": 5,
+        "speaker": "star",
+        "minDosage": 2,
+        "concepts": [
+          "good-night"
+        ],
+        "text": {
+          "ar": "ليلة سعيدة، أيها البيت الصغير ذو النافذة المضيئة!",
+          "en": "Good night, little house with a lit window!",
+          "es": "¡Buenas noches, casita con una ventana iluminada!",
+          "fr": "Bonne nuit, petite maison à la fenêtre éclairée !",
+          "he": "לילה טוב, בית קטן עם חלון מואר!"
+        },
+        "short": {
+          "ar": "ليلة سعيدة!",
+          "en": "Good night!",
+          "es": "¡Buenas noches!",
+          "fr": "Bonne nuit !",
+          "he": "לילה טוב!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p6-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.61,
+              1.17,
+              1.58,
+              1.98,
+              2.3,
+              2.79
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p6-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.43,
+              0.91,
+              1.32,
+              1.69,
+              2.01,
+              2.16,
+              2.42
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p6-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.62,
+              1.37,
+              1.87,
+              2.46,
+              3.12,
+              3.46,
+              4.21
+            ]
+          }
+        }
+      },
+      {
+        "id": "p6-echo",
+        "pageIndex": 5,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "good-night"
+        ],
+        "text": {
+          "ar": "النجمة تقول ليلة سعيدة للبيت الصغير.",
+          "en": "The star says good night to the little house.",
+          "es": "La estrella dice buenas noches a la casita.",
+          "fr": "L'étoile dit bonne nuit à la petite maison.",
+          "he": "הכוכב אומר לילה טוב לבית הקטן."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p6-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.76,
+              1.32,
+              1.87,
+              2.33,
+              2.88
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p6-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.37,
+              0.68,
+              0.98,
+              1.28,
+              1.63,
+              1.84,
+              2.09,
+              2.49
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p6-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.89,
+              1.47,
+              2.05,
+              2.73,
+              3.4
+            ]
+          }
+        }
+      },
+      {
+        "id": "p7-narrator",
+        "pageIndex": 6,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "star"
+        ],
+        "text": {
+          "ar": "تغمض {star} عينيها. ششش...",
+          "en": "{star} closes its eyes. Shhh...",
+          "es": "{star} cierra los ojos. Shhh...",
+          "fr": "{star} ferme les yeux. Chut...",
+          "he": "{star} עוצם עיניים. ששש..."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p7-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.83,
+              1.45,
+              2.06,
+              3.08
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p7-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.7,
+              1.14,
+              1.73,
+              2.09,
+              2.68
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p7-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.77,
+              1.64,
+              2.61,
+              3.7
+            ]
+          }
+        }
+      },
+      {
+        "id": "p7-goodnight",
+        "pageIndex": 6,
+        "speaker": "star",
+        "minDosage": 2,
+        "concepts": [
+          "good-night"
+        ],
+        "text": {
+          "ar": "ليلة سعيدة!",
+          "en": "Good night!",
+          "es": "¡Buenas noches!",
+          "fr": "Bonne nuit !",
+          "he": "לילה טוב!"
+        },
+        "short": {
+          "ar": "ليلة سعيدة!",
+          "en": "Good night!",
+          "es": "¡Buenas noches!",
+          "fr": "Bonne nuit !",
+          "he": "לילה טוב!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p7-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.44
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p7-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.65
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p7-goodnight.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.65
+            ]
+          }
+        }
+      },
+      {
+        "id": "p7-echo",
+        "pageIndex": 6,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "sleep",
+          "good-night"
+        ],
+        "text": {
+          "ar": "الآن حان وقت نومك أيضا. ليلة سعيدة.",
+          "en": "Now it is time for you to sleep too. Good night.",
+          "es": "Ahora también es hora de que duermas. Buenas noches.",
+          "fr": "Maintenant, c'est aussi l'heure de dormir pour toi. Bonne nuit.",
+          "he": "עכשיו זמן לישון גם בשבילך. לילה טוב."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/he/p7-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.63,
+              1,
+              1.51,
+              1.8,
+              2.53,
+              2.97
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/en/p7-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.39,
+              0.6,
+              0.82,
+              1.14,
+              1.4,
+              1.67,
+              1.89,
+              2.26,
+              2.63,
+              2.96
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "little-star-goes-to-sleep/audio/mixed/ar/p7-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.61,
+              1.02,
+              1.43,
+              1.92,
+              2.57,
+              3.06
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
