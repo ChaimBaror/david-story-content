@@ -1,0 +1,948 @@
+[
+  {
+    "id": "hello",
+    "topic": "greetings",
+    "forms": {
+      "ar": "مرحبا",
+      "en": "hello",
+      "es": "hola",
+      "fr": "bonjour",
+      "he": "שלום"
+    },
+    "variants": {
+      "ar": [
+        "مرحبا"
+      ],
+      "en": [
+        "hello"
+      ],
+      "es": [
+        "hola"
+      ],
+      "fr": [
+        "bonjour"
+      ],
+      "he": [
+        "שלום"
+      ]
+    }
+  },
+  {
+    "id": "good-night",
+    "topic": "greetings",
+    "forms": {
+      "ar": "ليلة سعيدة",
+      "en": "good night",
+      "es": "buenas noches",
+      "fr": "bonne nuit",
+      "he": "לילה טוב"
+    },
+    "variants": {
+      "ar": [
+        "ليلة",
+        "سعيدة"
+      ],
+      "en": [
+        "good",
+        "night"
+      ],
+      "es": [
+        "buenas",
+        "noches"
+      ],
+      "fr": [
+        "bonne",
+        "nuit"
+      ],
+      "he": [
+        "לילה",
+        "טוב"
+      ]
+    }
+  },
+  {
+    "id": "star",
+    "topic": "night",
+    "forms": {
+      "ar": "نجمة",
+      "en": "star",
+      "es": "estrella",
+      "fr": "étoile",
+      "he": "כוכב"
+    },
+    "variants": {
+      "ar": [
+        "نجمة",
+        "النجمة"
+      ],
+      "en": [
+        "star"
+      ],
+      "es": [
+        "estrella",
+        "estrellita"
+      ],
+      "fr": [
+        "étoile"
+      ],
+      "he": [
+        "כוכב",
+        "הכוכב"
+      ]
+    }
+  },
+  {
+    "id": "cloud",
+    "topic": "night",
+    "forms": {
+      "ar": "غيمة",
+      "en": "cloud",
+      "es": "nube",
+      "fr": "nuage",
+      "he": "ענן"
+    },
+    "variants": {
+      "ar": [
+        "غيمة",
+        "الغيمة",
+        "للغيمة"
+      ],
+      "en": [
+        "cloud"
+      ],
+      "es": [
+        "nube"
+      ],
+      "fr": [
+        "nuage"
+      ],
+      "he": [
+        "ענן",
+        "הענן",
+        "לענן"
+      ]
+    }
+  },
+  {
+    "id": "moon",
+    "topic": "night",
+    "forms": {
+      "ar": "القمر",
+      "en": "moon",
+      "es": "luna",
+      "fr": "lune",
+      "he": "ירח"
+    },
+    "variants": {
+      "ar": [
+        "القمر",
+        "للقمر"
+      ],
+      "en": [
+        "moon"
+      ],
+      "es": [
+        "luna"
+      ],
+      "fr": [
+        "lune"
+      ],
+      "he": [
+        "ירח",
+        "הירח",
+        "לירח"
+      ]
+    }
+  },
+  {
+    "id": "sleep",
+    "topic": "night",
+    "forms": {
+      "ar": "النوم",
+      "en": "sleep",
+      "es": "dormir",
+      "fr": "dormir",
+      "he": "לישון"
+    },
+    "variants": {
+      "ar": [
+        "النوم",
+        "نومك"
+      ],
+      "en": [
+        "sleep"
+      ],
+      "es": [
+        "dormir",
+        "duermas"
+      ],
+      "fr": [
+        "dormir"
+      ],
+      "he": [
+        "לישון"
+      ]
+    }
+  },
+  {
+    "id": "good-morning",
+    "topic": "greetings",
+    "forms": {
+      "ar": "صباح الخير",
+      "en": "good morning",
+      "es": "buenos días",
+      "fr": "bonjour",
+      "he": "בוקר טוב"
+    },
+    "variants": {
+      "ar": [
+        "صباح",
+        "الخير"
+      ],
+      "en": [
+        "good",
+        "morning"
+      ],
+      "es": [
+        "buenos",
+        "días"
+      ],
+      "fr": [
+        "bonjour"
+      ],
+      "he": [
+        "בוקר",
+        "טוב"
+      ]
+    }
+  },
+  {
+    "id": "how-are-you",
+    "topic": "greetings",
+    "forms": {
+      "ar": "كيف حالك؟",
+      "en": "how are you?",
+      "es": "¿cómo estás?",
+      "fr": "comment vas-tu ?",
+      "he": "מה שלומך?"
+    },
+    "variants": {
+      "ar": [
+        "كيف",
+        "حالك"
+      ],
+      "en": [
+        "how",
+        "are",
+        "you"
+      ],
+      "es": [
+        "cómo",
+        "estás"
+      ],
+      "fr": [
+        "comment",
+        "vas-tu"
+      ],
+      "he": [
+        "מה",
+        "שלומך"
+      ]
+    }
+  },
+  {
+    "id": "im-fine",
+    "topic": "greetings",
+    "forms": {
+      "ar": "أنا بخير",
+      "en": "I'm fine",
+      "es": "estoy bien",
+      "fr": "je vais bien",
+      "he": "אני בסדר"
+    },
+    "variants": {
+      "ar": [
+        "أنا",
+        "بخير"
+      ],
+      "en": [
+        "i'm",
+        "fine"
+      ],
+      "es": [
+        "estoy",
+        "bien"
+      ],
+      "fr": [
+        "je",
+        "vais",
+        "bien"
+      ],
+      "he": [
+        "אני",
+        "בסדר"
+      ]
+    }
+  },
+  {
+    "id": "please",
+    "topic": "greetings",
+    "forms": {
+      "ar": "من فضلك",
+      "en": "please",
+      "es": "por favor",
+      "fr": "s'il te plaît",
+      "he": "בבקשה"
+    },
+    "variants": {
+      "ar": [
+        "من",
+        "فضلك"
+      ],
+      "en": [
+        "please"
+      ],
+      "es": [
+        "por",
+        "favor"
+      ],
+      "fr": [
+        "s'il",
+        "plaît"
+      ],
+      "he": [
+        "בבקשה"
+      ]
+    }
+  },
+  {
+    "id": "thank-you",
+    "topic": "greetings",
+    "forms": {
+      "ar": "شكرا",
+      "en": "thank you",
+      "es": "gracias",
+      "fr": "merci",
+      "he": "תודה"
+    },
+    "variants": {
+      "ar": [
+        "شكرا"
+      ],
+      "en": [
+        "thank",
+        "you"
+      ],
+      "es": [
+        "gracias"
+      ],
+      "fr": [
+        "merci"
+      ],
+      "he": [
+        "תודה"
+      ]
+    }
+  },
+  {
+    "id": "goodbye",
+    "topic": "greetings",
+    "forms": {
+      "ar": "إلى اللقاء",
+      "en": "goodbye",
+      "es": "adiós",
+      "fr": "au revoir",
+      "he": "להתראות"
+    },
+    "variants": {
+      "ar": [
+        "إلى",
+        "اللقاء"
+      ],
+      "en": [
+        "goodbye"
+      ],
+      "es": [
+        "adiós"
+      ],
+      "fr": [
+        "au",
+        "revoir"
+      ],
+      "he": [
+        "להתראות"
+      ]
+    }
+  },
+  {
+    "id": "cousin",
+    "topic": "greetings",
+    "forms": {
+      "ar": "ابن العم",
+      "en": "cousin",
+      "es": "primo",
+      "fr": "cousin",
+      "he": "בן דוד"
+    },
+    "variants": {
+      "ar": [
+        "ابن العم",
+        "ابن عم"
+      ],
+      "en": [
+        "cousin",
+        "cousins"
+      ],
+      "es": [
+        "primo",
+        "primos"
+      ],
+      "fr": [
+        "cousin",
+        "cousins"
+      ],
+      "he": [
+        "בן דוד",
+        "בני דודים"
+      ]
+    }
+  },
+  {
+    "id": "apple",
+    "topic": "food",
+    "forms": {
+      "ar": "تفاحة",
+      "en": "apple",
+      "es": "manzana",
+      "fr": "pomme",
+      "he": "תפוח"
+    },
+    "variants": {
+      "ar": [
+        "تفاحة",
+        "تفاح",
+        "التفاح"
+      ],
+      "en": [
+        "apple",
+        "apples"
+      ],
+      "es": [
+        "manzana",
+        "manzanas"
+      ],
+      "fr": [
+        "pomme",
+        "pommes"
+      ],
+      "he": [
+        "תפוח",
+        "תפוחים",
+        "התפוח"
+      ]
+    }
+  },
+  {
+    "id": "bread",
+    "topic": "food",
+    "forms": {
+      "ar": "خبز",
+      "en": "bread",
+      "es": "pan",
+      "fr": "pain",
+      "he": "לחם"
+    },
+    "variants": {
+      "ar": [
+        "خبز",
+        "الخبز"
+      ],
+      "en": [
+        "bread",
+        "breads"
+      ],
+      "es": [
+        "pan",
+        "panes"
+      ],
+      "fr": [
+        "pain",
+        "pains"
+      ],
+      "he": [
+        "לחם",
+        "הלחם",
+        "לחמים"
+      ]
+    }
+  },
+  {
+    "id": "cheese",
+    "topic": "food",
+    "forms": {
+      "ar": "جبنة",
+      "en": "cheese",
+      "es": "queso",
+      "fr": "fromage",
+      "he": "גבינה"
+    },
+    "variants": {
+      "ar": [
+        "جبنة",
+        "الجبنة"
+      ],
+      "en": [
+        "cheese"
+      ],
+      "es": [
+        "queso"
+      ],
+      "fr": [
+        "fromage"
+      ],
+      "he": [
+        "גבינה",
+        "הגבינה"
+      ]
+    }
+  },
+  {
+    "id": "numbers",
+    "topic": "numbers",
+    "forms": {
+      "ar": "واحد، اثنان، ثلاثة، أربعة، خمسة",
+      "en": "one, two, three, four, five",
+      "es": "uno, dos, tres, cuatro, cinco",
+      "fr": "un, deux, trois, quatre, cinq",
+      "he": "אחד, שתיים, שלוש, ארבע, חמש"
+    },
+    "variants": {
+      "ar": [
+        "واحد",
+        "اثنان",
+        "ثلاثة",
+        "أربعة",
+        "خمسة",
+        "خمس",
+        "ثلاث"
+      ],
+      "en": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "es": [
+        "uno",
+        "dos",
+        "tres",
+        "cuatro",
+        "cinco"
+      ],
+      "fr": [
+        "un",
+        "deux",
+        "trois",
+        "quatre",
+        "cinq"
+      ],
+      "he": [
+        "אחד",
+        "שתיים",
+        "שלוש",
+        "ארבע",
+        "חמש",
+        "שלושה",
+        "חמישה"
+      ]
+    }
+  },
+  {
+    "id": "how-much",
+    "topic": "market",
+    "forms": {
+      "ar": "كم السعر؟",
+      "en": "how much?",
+      "es": "¿cuánto cuesta?",
+      "fr": "combien ça coûte ?",
+      "he": "כמה עולה?"
+    },
+    "variants": {
+      "ar": [
+        "كم",
+        "السعر",
+        "سعر"
+      ],
+      "en": [
+        "how",
+        "much"
+      ],
+      "es": [
+        "cuánto",
+        "cuesta"
+      ],
+      "fr": [
+        "combien",
+        "coûte"
+      ],
+      "he": [
+        "כמה",
+        "עולה"
+      ]
+    }
+  },
+  {
+    "id": "tasty",
+    "topic": "food",
+    "forms": {
+      "ar": "لذيذ",
+      "en": "tasty",
+      "es": "rico",
+      "fr": "délicieux",
+      "he": "טעים"
+    },
+    "variants": {
+      "ar": [
+        "لذيذ",
+        "لذيذة"
+      ],
+      "en": [
+        "tasty"
+      ],
+      "es": [
+        "rico",
+        "rica"
+      ],
+      "fr": [
+        "délicieux"
+      ],
+      "he": [
+        "טעים",
+        "טעימה"
+      ]
+    }
+  },
+  {
+    "id": "more",
+    "topic": "market",
+    "forms": {
+      "ar": "المزيد",
+      "en": "more",
+      "es": "más",
+      "fr": "encore",
+      "he": "עוד"
+    },
+    "variants": {
+      "ar": [
+        "المزيد"
+      ],
+      "en": [
+        "more"
+      ],
+      "es": [
+        "más"
+      ],
+      "fr": [
+        "encore"
+      ],
+      "he": [
+        "עוד"
+      ]
+    }
+  },
+  {
+    "id": "market",
+    "topic": "market",
+    "forms": {
+      "ar": "سوق",
+      "en": "market",
+      "es": "mercado",
+      "fr": "marché",
+      "he": "שוק"
+    },
+    "variants": {
+      "ar": [
+        "سوق",
+        "السوق"
+      ],
+      "en": [
+        "market"
+      ],
+      "es": [
+        "mercado"
+      ],
+      "fr": [
+        "marché"
+      ],
+      "he": [
+        "שוק",
+        "השוק",
+        "לשוק",
+        "בשוק"
+      ]
+    }
+  },
+  {
+    "id": "red",
+    "topic": "colors",
+    "forms": {
+      "ar": "أحمر",
+      "en": "red",
+      "es": "rojo",
+      "fr": "rouge",
+      "he": "אדום"
+    },
+    "variants": {
+      "ar": [
+        "أحمر",
+        "حمراء"
+      ],
+      "en": [
+        "red"
+      ],
+      "es": [
+        "rojo",
+        "roja",
+        "rojas"
+      ],
+      "fr": [
+        "rouge",
+        "rouges"
+      ],
+      "he": [
+        "אדום",
+        "אדומה",
+        "אדומים"
+      ]
+    }
+  },
+  {
+    "id": "blue",
+    "topic": "colors",
+    "forms": {
+      "ar": "أزرق",
+      "en": "blue",
+      "es": "azul",
+      "fr": "bleu",
+      "he": "כחול"
+    },
+    "variants": {
+      "ar": [
+        "أزرق",
+        "زرقاء"
+      ],
+      "en": [
+        "blue"
+      ],
+      "es": [
+        "azul",
+        "azules"
+      ],
+      "fr": [
+        "bleu",
+        "bleus"
+      ],
+      "he": [
+        "כחול",
+        "כחולים",
+        "כחולה"
+      ]
+    }
+  },
+  {
+    "id": "green",
+    "topic": "colors",
+    "forms": {
+      "ar": "أخضر",
+      "en": "green",
+      "es": "verde",
+      "fr": "vert",
+      "he": "ירוק"
+    },
+    "variants": {
+      "ar": [
+        "أخضر",
+        "خضراء",
+        "بالأخضر"
+      ],
+      "en": [
+        "green"
+      ],
+      "es": [
+        "verde",
+        "verdes"
+      ],
+      "fr": [
+        "vert",
+        "verte"
+      ],
+      "he": [
+        "ירוק",
+        "ירוקים",
+        "ירוקה"
+      ]
+    }
+  },
+  {
+    "id": "yellow",
+    "topic": "colors",
+    "forms": {
+      "ar": "أصفر",
+      "en": "yellow",
+      "es": "amarillo",
+      "fr": "jaune",
+      "he": "צהוב"
+    },
+    "variants": {
+      "ar": [
+        "أصفر",
+        "صفراء"
+      ],
+      "en": [
+        "yellow"
+      ],
+      "es": [
+        "amarillo",
+        "amarilla"
+      ],
+      "fr": [
+        "jaune"
+      ],
+      "he": [
+        "צהוב",
+        "צהובה"
+      ]
+    }
+  },
+  {
+    "id": "white",
+    "topic": "colors",
+    "forms": {
+      "ar": "أبيض",
+      "en": "white",
+      "es": "blanco",
+      "fr": "blanc",
+      "he": "לבן"
+    },
+    "variants": {
+      "ar": [
+        "أبيض",
+        "بيضاء"
+      ],
+      "en": [
+        "white"
+      ],
+      "es": [
+        "blanco",
+        "blanca"
+      ],
+      "fr": [
+        "blanc",
+        "blanche"
+      ],
+      "he": [
+        "לבן",
+        "לבנה"
+      ]
+    }
+  },
+  {
+    "id": "black",
+    "topic": "colors",
+    "forms": {
+      "ar": "أسود",
+      "en": "black",
+      "es": "negro",
+      "fr": "noir",
+      "he": "שחור"
+    },
+    "variants": {
+      "ar": [
+        "أسود",
+        "سوداء"
+      ],
+      "en": [
+        "black"
+      ],
+      "es": [
+        "negro",
+        "negra"
+      ],
+      "fr": [
+        "noir",
+        "noire"
+      ],
+      "he": [
+        "שחור",
+        "שחורה"
+      ]
+    }
+  },
+  {
+    "id": "color",
+    "topic": "colors",
+    "forms": {
+      "ar": "لون",
+      "en": "color",
+      "es": "color",
+      "fr": "couleur",
+      "he": "צבע"
+    },
+    "variants": {
+      "ar": [
+        "لون",
+        "ألوان",
+        "الألوان",
+        "بالألوان"
+      ],
+      "en": [
+        "color",
+        "colors"
+      ],
+      "es": [
+        "color",
+        "colores"
+      ],
+      "fr": [
+        "couleur",
+        "couleurs"
+      ],
+      "he": [
+        "צבע",
+        "צבעים",
+        "הצבעים"
+      ]
+    }
+  },
+  {
+    "id": "rainbow",
+    "topic": "colors",
+    "forms": {
+      "ar": "قوس قزح",
+      "en": "rainbow",
+      "es": "arcoíris",
+      "fr": "arc-en-ciel",
+      "he": "קשת"
+    },
+    "variants": {
+      "ar": [
+        "قوس",
+        "قزح"
+      ],
+      "en": [
+        "rainbow"
+      ],
+      "es": [
+        "arcoíris"
+      ],
+      "fr": [
+        "arc-en-ciel"
+      ],
+      "he": [
+        "קשת",
+        "הקשת"
+      ]
+    }
+  }
+]

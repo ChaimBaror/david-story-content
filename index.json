@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-31T11:53:08.583Z",
+  "stories": [
+    {
+      "slug": "little-star-goes-to-sleep",
+      "status": "approved",
+      "publishedAt": "2026-12-29",
+      "updatedAt": "2026-12-31T11:53:08.583Z",
+      "contentVersion": 1,
+      "featured": false,
+      "level": "A1",
+      "audience": "kids",
+      "ageGroup": "0-2",
+      "minutes": 2,
+      "topics": [
+        "שינה",
+        "לילה",
+        "טבע"
+      ],
+      "values": [
+        "רוגע",
+        "סוף יום"
+      ],
+      "tags": [],
+      "titles": {
+        "en": "The Little Star Goes to Sleep",
+        "es": "La estrellita se va a dormir",
+        "fr": "La petite étoile va dormir",
+        "he": "הכוכב הקטן הולך לישון"
+      },
+      "cover": {
+        "key": "little-star-goes-to-sleep/cover.svg",
+        "mime": "image/svg+xml"
+      },
+      "availableLanguages": [
+        "he",
+        "en",
+        "es",
+        "fr"
+      ],
+      "hasMixed": true
+    },
+    {
+      "slug": "the-snail-who-was-late",
+      "status": "approved",
+      "publishedAt": "2026-12-29",
+      "updatedAt": "2026-12-31T11:53:08.583Z",
+      "contentVersion": 1,
+      "featured": true,
+      "level": "A2",
+      "audience": "both",
+      "ageGroup": "3-5",
+      "minutes": 5,
+      "topics": [
+        "חיות",
+        "יום הולדת",
+        "מסיבה"
+      ],
+      "values": [
+        "טוב לב",
+        "חברות",
+        "עזרה לזולת"
+      ],
+      "tags": [],
+      "titles": {
+        "en": "The Snail Who Was Late to the Party",
+        "es": "El caracol que llegó tarde a la fiesta",
+        "fr": "L'escargot en retard à la fête",
+        "he": "השבלול שאיחר למסיבה"
+      },
+      "cover": {
+        "key": "the-snail-who-was-late/cover.svg",
+        "mime": "image/svg+xml"
+      },
+      "availableLanguages": [
+        "he",
+        "en",
+        "es",
+        "fr"
+      ],
+      "hasMixed": false
+    },
+    {
+      "slug": "tamars-yellow-boots",
+      "status": "approved",
+      "publishedAt": "2026-12-29",
+      "updatedAt": "2026-12-31T11:53:08.583Z",
+      "contentVersion": 1,
+      "featured": false,
+      "level": "A2",
+      "audience": "kids",
+      "ageGroup": "3-5",
+      "minutes": 5,
+      "topics": [
+        "גשם",
+        "חורף",
+        "משפחה"
+      ],
+      "values": [
+        "אומץ",
+        "רגשות",
+        "התגברות על פחד"
+      ],
+      "tags": [],
+      "titles": {
+        "en": "Tamar's Yellow Boots",
+        "es": "Las botas amarillas de Tamar",
+        "fr": "Les bottes jaunes de Tamar",
+        "he": "המגפיים הצהובים של תמר"
+      },
+      "cover": {
+        "key": "tamars-yellow-boots/cover.svg",
+        "mime": "image/svg+xml"
+      },
+      "availableLanguages": [
+        "he",
+        "en",
+        "es",
+        "fr"
+      ],
+      "hasMixed": false
+    },
+    {
+      "slug": "noas-red-ball",
+      "status": "approved",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-31T11:53:08.583Z",
+      "contentVersion": 1,
+      "featured": false,
+      "level": "A1",
+      "audience": "kids",
+      "ageGroup": "0-2",
+      "minutes": 2,
+      "topics": [
+        "חיות",
+        "משחק"
+      ],
+      "values": [
+        "שמחה",
+        "חברות"
+      ],
+      "tags": [],
+      "titles": {
+        "en": "Noa's Red Ball",
+        "es": "La pelota roja de Noa",
+        "fr": "Le ballon rouge de Noa",
+        "he": "הכדור האדום של נועה"
+      },
+      "cover": {
+        "key": "noas-red-ball/cover.svg",
+        "mime": "image/svg+xml"
+      },
+      "availableLanguages": [
+        "he",
+        "en",
+        "es",
+        "fr"
+      ],
+      "hasMixed": false
+    },
+    {
+      "slug": "pip-learns-to-fly",
+      "status": "approved",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-31T11:53:08.583Z",
+      "contentVersion": 1,
+      "featured": false,
+      "level": "A2",
+      "audience": "kids",
+      "ageGroup": "3-5",
+      "minutes": 4,
+      "topics": [
+        "חיות",
+        "טבע"
+      ],
+      "values": [
+        "אומץ",
+        "התגברות על פחד"
+      ],
+      "tags": [],
+      "titles": {
+        "en": "Pip the Chick Learns to Fly",
+        "es": "Pip, el pajarito, aprende a volar",
+        "fr": "Pip l'oisillon apprend à voler",
+        "he": "פיפ הגוזל לומד לעוף"
+      },
+      "cover": {
+        "key": "pip-learns-to-fly/cover.svg",
+        "mime": "image/svg+xml"
+      },
+      "availableLanguages": [
+        "he",
+        "en",
+        "es",
+        "fr"
+      ],
+      "hasMixed": false
+    },
+    {
+      "slug": "the-night-baker",
+      "status": "approved",
+      "publishedAt": "2026-12-29",
+      "updatedAt": "2026-12-31T11:53:08.583Z",
+      "contentVersion": 1,
+      "featured": false,
+      "level": "B1",
+      "audience": "adults",
+      "ageGroup": "18+",
+      "minutes": 10,
+      "topics": [
+        "עבודה",
+        "עיר",
+        "אוכל"
+      ],
+      "values": [
+        "סבלנות",
+        "קהילה",
+        "זיכרון"
+      ],
+      "tags": [],
+      "titles": {
+        "en": "The Night Baker",
+        "es": "El panadero de la noche",
+        "fr": "Le boulanger de nuit",
+        "he": "האופה של הלילה"
+      },
+      "availableLanguages": [
+        "he",
+        "en",
+        "es",
+        "fr"
+      ],
+      "hasMixed": false
+    },
+    {
+      "slug": "davids-guest-1-hello",
+      "status": "approved",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-31T11:53:08.583Z",
+      "contentVersion": 1,
+      "featured": false,
+      "level": "A1",
+      "audience": "kids",
+      "ageGroup": "3-5",
+      "minutes": 3,
+      "topics": [
+        "לימודי",
+        "משפחה"
+      ],
+      "values": [
+        "כבוד",
+        "טוב־לב"
+      ],
+      "tags": [
+        "ברכות",
+        "נימוסים",
+        "אורחים",
+        "שלום"
+      ],
+      "titles": {
+        "en": "Hello, Who's There?",
+        "es": "¡Hola! ¿Quién viene?",
+        "fr": "Bonjour, qui vient ?",
+        "he": "אהלן, מי בא?"
+      },
+      "cover": {
+        "key": "davids-guest-1-hello/cover.svg",
+        "mime": "image/svg+xml"
+      },
+      "availableLanguages": [
+        "he",
+        "en",
+        "es",
+        "fr"
+      ],
+      "hasMixed": true
+    },
+    {
+      "slug": "davids-guest-2-market",
+      "status": "approved",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-31T11:53:08.583Z",
+      "contentVersion": 1,
+      "featured": false,
+      "level": "A1",
+      "audience": "kids",
+      "ageGroup": "3-5",
+      "minutes": 3,
+      "topics": [
+        "לימודי",
+        "חינוך ביתי"
+      ],
+      "values": [
+        "סקרנות"
+      ],
+      "tags": [
+        "שוק",
+        "אוכל",
+        "מספרים",
+        "ספירה"
+      ],
+      "titles": {
+        "en": "At the Market with David",
+        "es": "En el mercado con David",
+        "fr": "Au marché avec David",
+        "he": "בשוק עם דוד"
+      },
+      "cover": {
+        "key": "davids-guest-2-market/cover.svg",
+        "mime": "image/svg+xml"
+      },
+      "availableLanguages": [
+        "he",
+        "en",
+        "es",
+        "fr"
+      ],
+      "hasMixed": true
+    },
+    {
+      "slug": "davids-guest-3-colors",
+      "status": "approved",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-31T11:53:08.583Z",
+      "contentVersion": 1,
+      "featured": false,
+      "level": "A1",
+      "audience": "kids",
+      "ageGroup": "3-5",
+      "minutes": 3,
+      "topics": [
+        "לימודי",
+        "טבע"
+      ],
+      "values": [
+        "דמיון"
+      ],
+      "tags": [
+        "צבעים",
+        "ציור",
+        "קשת",
+        "בית"
+      ],
+      "titles": {
+        "en": "What Color?",
+        "es": "¿Qué color?",
+        "fr": "Quelle couleur ?",
+        "he": "איזה צבע?"
+      },
+      "cover": {
+        "key": "davids-guest-3-colors/cover.svg",
+        "mime": "image/svg+xml"
+      },
+      "availableLanguages": [
+        "he",
+        "en",
+        "es",
+        "fr"
+      ],
+      "hasMixed": true
+    },
+    {
+      "slug": "davids-ears",
+      "status": "approved",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-31T11:53:08.583Z",
+      "contentVersion": 1,
+      "featured": false,
+      "level": "A1",
+      "audience": "kids",
+      "ageGroup": "3-5",
+      "minutes": 3,
+      "topics": [
+        "ערכים",
+        "משפחה"
+      ],
+      "values": [
+        "הקשבה",
+        "כבוד",
+        "סבלנות"
+      ],
+      "tags": [
+        "דייל קארנגי",
+        "הקשבה"
+      ],
+      "titles": {
+        "en": "Uncle David's Ears",
+        "es": "Las orejas del tío David",
+        "fr": "Les oreilles de l'oncle David",
+        "he": "האוזניים של דוד"
+      },
+      "cover": {
+        "key": "davids-ears/cover.svg",
+        "mime": "image/svg+xml"
+      },
+      "availableLanguages": [
+        "he",
+        "en",
+        "es",
+        "fr"
+      ],
+      "hasMixed": false
+    },
+    {
+      "slug": "a-kind-word",
+      "status": "approved",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-31T11:53:08.583Z",
+      "contentVersion": 1,
+      "featured": false,
+      "level": "A1",
+      "audience": "kids",
+      "ageGroup": "3-5",
+      "minutes": 3,
+      "topics": [
+        "ערכים",
+        "משפחה"
+      ],
+      "values": [
+        "הערכה כנה",
+        "עידוד",
+        "אמת"
+      ],
+      "tags": [
+        "דייל קארנגי",
+        "הערכה"
+      ],
+      "titles": {
+        "en": "A Kind Word",
+        "es": "Una palabra amable",
+        "fr": "Un mot gentil",
+        "he": "מילה טובה"
+      },
+      "cover": {
+        "key": "a-kind-word/cover.svg",
+        "mime": "image/svg+xml"
+      },
+      "availableLanguages": [
+        "he",
+        "en",
+        "es",
+        "fr"
+      ],
+      "hasMixed": false
+    },
+    {
+      "slug": "whats-your-name",
+      "status": "approved",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-31T11:53:08.583Z",
+      "contentVersion": 1,
+      "featured": false,
+      "level": "A1",
+      "audience": "kids",
+      "ageGroup": "3-5",
+      "minutes": 3,
+      "topics": [
+        "ערכים",
+        "חברות"
+      ],
+      "values": [
+        "זכירת שמות",
+        "כבוד",
+        "חברות"
+      ],
+      "tags": [
+        "דייל קארנגי",
+        "שמות"
+      ],
+      "titles": {
+        "en": "What's Your Name?",
+        "es": "¿Cómo te llamas?",
+        "fr": "Comment t'appelles-tu ?",
+        "he": "איך קוראים לך?"
+      },
+      "cover": {
+        "key": "whats-your-name/cover.svg",
+        "mime": "image/svg+xml"
+      },
+      "availableLanguages": [
+        "he",
+        "en",
+        "es",
+        "fr"
+      ],
+      "hasMixed": false
+    }
+  ]
+}

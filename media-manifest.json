@@ -1,0 +1,3822 @@
+{
+  "little-star-goes-to-sleep/audio/en/page-01.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/en/page-01.mp3.b64",
+    "bytes": 45799,
+    "sha256": "a67cac110193186676e7fdc6634954ecab4096781bfe9a84b774bacac71205e8"
+  },
+  "little-star-goes-to-sleep/audio/en/page-02.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/en/page-02.mp3.b64",
+    "bytes": 28940,
+    "sha256": "028df52925e98300e4f224b1c12d30fdef0e87ba8aef35a7bde93dbaf050eb9d"
+  },
+  "little-star-goes-to-sleep/audio/en/page-03.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/en/page-03.mp3.b64",
+    "bytes": 26347,
+    "sha256": "7ffacb8088955ca34460edffe306e09deeb5f5b8214f05c73535167fd74305c3"
+  },
+  "little-star-goes-to-sleep/audio/en/page-04.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/en/page-04.mp3.b64",
+    "bytes": 26087,
+    "sha256": "608120b898b00bbf9444e3823cc8ef2ddbf059cce7606d5e1a656e2c2a1e9ad1"
+  },
+  "little-star-goes-to-sleep/audio/en/page-05.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/en/page-05.mp3.b64",
+    "bytes": 24531,
+    "sha256": "7dc21ab0c6902d5bb80b375ce81585b017fc384db94fffd31e6b489bc386c299"
+  },
+  "little-star-goes-to-sleep/audio/en/page-06.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/en/page-06.mp3.b64",
+    "bytes": 36462,
+    "sha256": "3db66936f8bd0fde674e05372189aec8cfc305b1070307a2e58088cec8472a5f"
+  },
+  "little-star-goes-to-sleep/audio/en/page-07.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/en/page-07.mp3.b64",
+    "bytes": 50468,
+    "sha256": "0e472c7366c34db954d46d0959d1a930024792227e12610bd21762c684bf135c"
+  },
+  "little-star-goes-to-sleep/audio/es/page-01.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/es/page-01.mp3.b64",
+    "bytes": 40871,
+    "sha256": "10debf3ece8c6b458892c34a664d812a34779cfa2934342dfbc1ea6f5aefa7c1"
+  },
+  "little-star-goes-to-sleep/audio/es/page-02.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/es/page-02.mp3.b64",
+    "bytes": 31275,
+    "sha256": "927c2182bdce0c11df99ca7f7eb18aeb7db635a4b1172db3ccd44c4c51bce2e1"
+  },
+  "little-star-goes-to-sleep/audio/es/page-03.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/es/page-03.mp3.b64",
+    "bytes": 30237,
+    "sha256": "26c0a315c2c0e4413a18676ea13764a06703f9fc74cc4482f7818ac22ab41af7"
+  },
+  "little-star-goes-to-sleep/audio/es/page-04.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/es/page-04.mp3.b64",
+    "bytes": 34646,
+    "sha256": "04a82c0846617cb9e4281db693d3fc4c369d2f0175bf9e446957c1299169473a"
+  },
+  "little-star-goes-to-sleep/audio/es/page-05.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/es/page-05.mp3.b64",
+    "bytes": 30237,
+    "sha256": "f7cdfaadd8b662c0a3a37b5255bba169291dc20bbbb5793c65f5411b366b8b8e"
+  },
+  "little-star-goes-to-sleep/audio/es/page-06.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/es/page-06.mp3.b64",
+    "bytes": 43724,
+    "sha256": "865ae25c7102169c262b7247b2a5b267eabcf7b1142690535d36db353fc178cf"
+  },
+  "little-star-goes-to-sleep/audio/es/page-07.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/es/page-07.mp3.b64",
+    "bytes": 52024,
+    "sha256": "744ae111b7f0667e5423e6a5b205c16fe9d0e792cfe1936ebfdd6b78306bdbcd"
+  },
+  "little-star-goes-to-sleep/audio/fr/page-01.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/fr/page-01.mp3.b64",
+    "bytes": 40353,
+    "sha256": "a882ffc99e918fbb7c951fd291a2ae236463ffd0c8c059fc9912072502a2df0e"
+  },
+  "little-star-goes-to-sleep/audio/fr/page-02.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/fr/page-02.mp3.b64",
+    "bytes": 20641,
+    "sha256": "02d5dbec05abe468896a3b63694dc0d7b7d8ddecf4eb80155dffc38e5ebce1bc"
+  },
+  "little-star-goes-to-sleep/audio/fr/page-03.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/fr/page-03.mp3.b64",
+    "bytes": 21678,
+    "sha256": "bb872b955af37b2a1bcb5e3c887ae680094a649578279d167654b209bcc9b365"
+  },
+  "little-star-goes-to-sleep/audio/fr/page-04.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/fr/page-04.mp3.b64",
+    "bytes": 24012,
+    "sha256": "05f33b086d405151562599c7f6a416053e42bdaa0cf5acd1bc67b2100aaee10b"
+  },
+  "little-star-goes-to-sleep/audio/fr/page-05.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/fr/page-05.mp3.b64",
+    "bytes": 23494,
+    "sha256": "f378d988281b0a67e738daf569b36f6b30b82abe3084ffcfbf0044babfe6e973"
+  },
+  "little-star-goes-to-sleep/audio/fr/page-06.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/fr/page-06.mp3.b64",
+    "bytes": 36981,
+    "sha256": "d9ca634d78f618ff4caa14cb6be992f2b98487a1f0cd7190afe0e8e719003fde"
+  },
+  "little-star-goes-to-sleep/audio/fr/page-07.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/fr/page-07.mp3.b64",
+    "bytes": 39834,
+    "sha256": "95897b0812c54929c8a90b5609c24018198ef459d243a1a6949c6945a3a89d23"
+  },
+  "little-star-goes-to-sleep/audio/he/page-01.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/he/page-01.mp3.b64",
+    "bytes": 50638,
+    "sha256": "faa82eb4536956b074f54324579397c2e862ae6d9251e1e87085f7c0c9aafa77"
+  },
+  "little-star-goes-to-sleep/audio/he/page-02.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/he/page-02.mp3.b64",
+    "bytes": 30407,
+    "sha256": "2e1c51cf2ffc31d6c23b20db707a60e1c4cfa721058b01f7596235dc8029e42e"
+  },
+  "little-star-goes-to-sleep/audio/he/page-03.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/he/page-03.mp3.b64",
+    "bytes": 28851,
+    "sha256": "2517069e04db0fd22ef94a96bbf0632a8272cbdf829dab7b84c45545835df93b"
+  },
+  "little-star-goes-to-sleep/audio/he/page-04.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/he/page-04.mp3.b64",
+    "bytes": 35335,
+    "sha256": "ab276ef0916c98c8e35d047a603c84384ad7a9a4da7facf9e29e08612be18222"
+  },
+  "little-star-goes-to-sleep/audio/he/page-05.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/he/page-05.mp3.b64",
+    "bytes": 30667,
+    "sha256": "b1ed829f330e6ca10e981cd1bf83832c0af8c753bc4f05dbcb3cc03d07277f4d"
+  },
+  "little-star-goes-to-sleep/audio/he/page-06.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/he/page-06.mp3.b64",
+    "bytes": 39485,
+    "sha256": "4c67978b77bf2b4a9555d60eb53e5ec0c79a887638e79654fbad97f67b98891b"
+  },
+  "little-star-goes-to-sleep/audio/he/page-07.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/he/page-07.mp3.b64",
+    "bytes": 52454,
+    "sha256": "f195924f8c0ef5d746b958c5ea90c969a612d3a0894aaf4b69f4612ce98f503f"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p1-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p1-echo.mp3.b64",
+    "bytes": 36981,
+    "sha256": "f04026fd0e8809282043c8de3ab9e5172beac35fd695d5878caed617cdc7ddd9"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p1-hello.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p1-hello.mp3.b64",
+    "bytes": 13897,
+    "sha256": "349a91b981def6e617b0865ce9d2e87760709acba03ae2a207a3a2fca1e8255e"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p1-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p1-narrator.mp3.b64",
+    "bytes": 44243,
+    "sha256": "6046bb9b712e06856dcd4b60cb200ef8a4cfa3ba186a36fd8629f9d55e0e3a12"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p2-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p2-echo.mp3.b64",
+    "bytes": 52802,
+    "sha256": "0ed39281ac6bc366e91a4982d851d6f80ca21a52b8bdc7752d0e2eea36ce22c0"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p2-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p2-goodnight.mp3.b64",
+    "bytes": 41390,
+    "sha256": "b3b34e0efd65e6dc4a2ff64152d536351a1a6819a451708fbf6c896941d386c7"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p2-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p2-narrator.mp3.b64",
+    "bytes": 45281,
+    "sha256": "b590be769371df5522e1dd1745a8c4564c93bc5a617a9859cbce12ffade26898"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p3-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p3-echo.mp3.b64",
+    "bytes": 53321,
+    "sha256": "c521f292c7551380371ee9fcaa5a4a16474c8f931ba73667b6c1108d62b6c4c4"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p3-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p3-goodnight.mp3.b64",
+    "bytes": 39315,
+    "sha256": "4384c69916699593d3fcf0737e624636c1898cdb7c6a5fac5c2505c29fba696a"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p3-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p3-narrator.mp3.b64",
+    "bytes": 42687,
+    "sha256": "9adffea5c23a2e0d0e975cc6be08b19ca4666d32e9426f35bdf8ee8cc623f8e1"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p4-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p4-echo.mp3.b64",
+    "bytes": 54877,
+    "sha256": "af48cc4d46dd32ae02664366aa689db4257acb1a51495e237c432bec6821d623"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p4-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p4-goodnight.mp3.b64",
+    "bytes": 39315,
+    "sha256": "1d07c65fe043437192e3bb30c2e677bd15458d27defb690da932ce9dfb104666"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p4-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p4-narrator.mp3.b64",
+    "bytes": 56693,
+    "sha256": "7d01e38f7a80df2251de18134cd126ab1c43c6c41fa4d80bce27a004c2699985"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p5-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p5-echo.mp3.b64",
+    "bytes": 52283,
+    "sha256": "68a7ef2ac670763e2d48b2060be366e0bf210215a72baf1875dede5d54d88704"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p5-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p5-goodnight.mp3.b64",
+    "bytes": 36203,
+    "sha256": "708f5d5acf2bb60b4fe7e6cf79c220c724089264570b2e3a0d29f030b7ab105b"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p5-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p5-narrator.mp3.b64",
+    "bytes": 43206,
+    "sha256": "98de678e82448b0e4820841e9bd45562d6098467a44e5196de0301bca064c6c9"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p6-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p6-echo.mp3.b64",
+    "bytes": 50987,
+    "sha256": "80c1aa61fcee7565ece08b105c1ca74ca5bd64606fd8c9dbae8d664f04b711f7"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p6-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p6-goodnight.mp3.b64",
+    "bytes": 59027,
+    "sha256": "132b67dfc8ded9d1edb5d3df91efa1767212bc6f9a806e0e181ab0b9e41493cf"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p6-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p6-narrator.mp3.b64",
+    "bytes": 58768,
+    "sha256": "524b95a9d8e1a2c7cae2a8c4e3f1c7015133f52fd3a8823fb23ecf2d1cbf7aea"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p7-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p7-echo.mp3.b64",
+    "bytes": 44762,
+    "sha256": "6cd8924c420b7aa018b2d55c9c96ed85e80b1effc47ab66c7917e605263128cf"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p7-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p7-goodnight.mp3.b64",
+    "bytes": 19344,
+    "sha256": "69a97564764ded696ff267166f5040e591738dc42a40173b29a19e204e9abd3e"
+  },
+  "little-star-goes-to-sleep/audio/mixed/ar/p7-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/ar/p7-narrator.mp3.b64",
+    "bytes": 52024,
+    "sha256": "06ee1502ad7f43374fe8d5a98e320d11adc0d28d234190844dc906494942e2a5"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p1-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p1-echo.mp3.b64",
+    "bytes": 34646,
+    "sha256": "ee7c0357b9bbf170e0cd46cd3d267df40b7a6f3ebd6f8bde46937864391535ee"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p1-hello.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p1-hello.mp3.b64",
+    "bytes": 9747,
+    "sha256": "42bc80dccce60ed8e33278082407bdea8edb56af00a79e26dce39e3bc9ce33cd"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p1-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p1-narrator.mp3.b64",
+    "bytes": 42687,
+    "sha256": "6abd47b4cd0dc49dc7e8aceb408543f3b48ca02c711a50025c6d29bd0184ad8b"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p2-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p2-echo.mp3.b64",
+    "bytes": 40353,
+    "sha256": "463b8b89b18bea6fadf1dcb48d7001d7dd9bdfebec8a46169384f20453fdd6d0"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p2-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p2-goodnight.mp3.b64",
+    "bytes": 32831,
+    "sha256": "37b087466f8caf6f20965e13951939e908ce13ea1319d5cc243c9135fbe6c803"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p2-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p2-narrator.mp3.b64",
+    "bytes": 31793,
+    "sha256": "a8b83646a566b5acc7f47471b73faa7b1a0aae8cb3f8b4a2e16443efc3a87c36"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p3-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p3-echo.mp3.b64",
+    "bytes": 37499,
+    "sha256": "2b4810618647e6212aa9708ed7d1af13dcb761378d486872f45fd7428f0152c6"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p3-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p3-goodnight.mp3.b64",
+    "bytes": 30237,
+    "sha256": "d2f68d1fd0472dc4fcf7df277e9a3b0ff6ed3339c7e36e5faad09b866d0b0b2c"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p3-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p3-narrator.mp3.b64",
+    "bytes": 32831,
+    "sha256": "766a10deaeb1dafb08a05bbd588f34a3ecd068f23a35ef5f43357e959971619d"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p4-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p4-echo.mp3.b64",
+    "bytes": 42687,
+    "sha256": "59e3fc56447cad77a4cf45cff851cc081d049432a79808dccada7e4b36ba46b9"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p4-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p4-goodnight.mp3.b64",
+    "bytes": 26347,
+    "sha256": "4bae2d424191228781e452f7ad4b5ad37174ed94fb7f2339da3559c264301b74"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p4-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p4-narrator.mp3.b64",
+    "bytes": 36203,
+    "sha256": "81eac7f2f0b6a6b8e31dafef03619ded674f57cf0e1b34d2aef47d3d936fbd56"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p5-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p5-echo.mp3.b64",
+    "bytes": 37499,
+    "sha256": "ff47c9f2fc1d443a54c8f8098001ccc33c2c1de45c657cd5bddac1fcd7f70299"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p5-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p5-goodnight.mp3.b64",
+    "bytes": 26347,
+    "sha256": "01971b19c96c475e547c00994525746a4ddf50459916a02048878a180a6c1200"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p5-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p5-narrator.mp3.b64",
+    "bytes": 36981,
+    "sha256": "6429cbc5b4d6bee9e2fb9a5c2dbf31e1a60a25f7dbf93f61cd3cf6e44153e251"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p6-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p6-echo.mp3.b64",
+    "bytes": 35684,
+    "sha256": "645b0a42fcdbba0bc91040b3e2d8cea1d97dde22955c166e94cd194aec74b999"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p6-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p6-goodnight.mp3.b64",
+    "bytes": 35684,
+    "sha256": "11243ed6dd740ab797028ef0c8c128ee35350112ad8a7daf94b3b166c59a08f6"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p6-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p6-narrator.mp3.b64",
+    "bytes": 41909,
+    "sha256": "c03f86a675666333e5e6cc434dc2d4e205c159301f38a7cebcd477083b27b253"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p7-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p7-echo.mp3.b64",
+    "bytes": 40871,
+    "sha256": "389ebec9317019a4903d1d85224252e3fff41da500251108531b3335ea33281a"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p7-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p7-goodnight.mp3.b64",
+    "bytes": 19344,
+    "sha256": "52fd1af521bf06a01555f7b0185431ba34aa0f2a3f86508de286ba850632f129"
+  },
+  "little-star-goes-to-sleep/audio/mixed/en/p7-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/en/p7-narrator.mp3.b64",
+    "bytes": 39056,
+    "sha256": "f80a146c958b6111f701f9953be3f0be15c0b50489ac84bd6187672600dd14a4"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p1-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p1-echo.mp3.b64",
+    "bytes": 33090,
+    "sha256": "e150accc686a404607430717911875ba545eaa0de95cb323eb5aa1f01621bd58"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p1-hello.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p1-hello.mp3.b64",
+    "bytes": 11563,
+    "sha256": "2a902066d588e7fb28a891e346bf1dc83bacfedcbf4d55791cc6809c38ac1268"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p1-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p1-narrator.mp3.b64",
+    "bytes": 52283,
+    "sha256": "cc9a72f0ce5db79f2a8e02aa1b716ed494af27ff1103f976f15d99d94ad55ef6"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p2-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p2-echo.mp3.b64",
+    "bytes": 44243,
+    "sha256": "f7347d75301acbf61fe631ca56cf35e049224b6682fcb340bbb5e3556d4320b6"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p2-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p2-goodnight.mp3.b64",
+    "bytes": 28940,
+    "sha256": "96bfa94a1edeace1073b42f79510e73642caf83f47831882b550951ce561f8c0"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p2-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p2-narrator.mp3.b64",
+    "bytes": 44762,
+    "sha256": "44a64e2441fe7fdef1e2073ca2a711c7f16e01c945c75cc7a8f2b7efde76f804"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p3-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p3-echo.mp3.b64",
+    "bytes": 43724,
+    "sha256": "3495498809eb324dc494ffcc74b3f79fe2de2d48c42469360e49f1e85ffafd6f"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p3-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p3-goodnight.mp3.b64",
+    "bytes": 29718,
+    "sha256": "13f6db472e99ceae9b69abe3bc507d45cc72983eb122a6d1434ef54f9243f956"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p3-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p3-narrator.mp3.b64",
+    "bytes": 44243,
+    "sha256": "51e876bfd6d3d742a084ba03b90c6108b54de87b6961b73f9133bd93aa5bd0e3"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p4-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p4-echo.mp3.b64",
+    "bytes": 43206,
+    "sha256": "25cbfde46bf7a1f78e89f2701d4ddca7e95884d78473f0b6819d1eaacb224c32"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p4-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p4-goodnight.mp3.b64",
+    "bytes": 27384,
+    "sha256": "6094345d243d444d4ccd87a488a71714b854b1256a01aac3552dc48b2f68b29d"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p4-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p4-narrator.mp3.b64",
+    "bytes": 52283,
+    "sha256": "9d2dbd7e323c86b4a9f657ecdfefc20bd8992aec038873565bbe14d93232e3a2"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p5-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p5-echo.mp3.b64",
+    "bytes": 47096,
+    "sha256": "9e4a89db5fa70d30a4d702824ac5fa7a8d8771ee26c9e61844d9ba856ee8cef4"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p5-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p5-goodnight.mp3.b64",
+    "bytes": 30237,
+    "sha256": "5e6203d0d25b906df9457c29ad71fe47f270fcd3ef22005989ef9b9fa633707a"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p5-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p5-narrator.mp3.b64",
+    "bytes": 46577,
+    "sha256": "a96765026442b34bc970a67f3958f25b7188c63fae0b895953ebfabd6345d7e1"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p6-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p6-echo.mp3.b64",
+    "bytes": 42687,
+    "sha256": "b0f1668d0ee63062b221cc35d02c5e593e0abd15fe2c7cceebbd8602005359d6"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p6-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p6-goodnight.mp3.b64",
+    "bytes": 40871,
+    "sha256": "ec48c97917150bd6d51091b63ab69528a31565b122df55dafcbe1ad66d162baf"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p6-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p6-narrator.mp3.b64",
+    "bytes": 56693,
+    "sha256": "fd37c9d3c1c963537c43bcda722fb688ad6f8ce5045ccc47efd0ecc1703b7246"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p7-echo.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p7-echo.mp3.b64",
+    "bytes": 41390,
+    "sha256": "27595ce7c73a9951158b9b463b196d76bffb70785de40416b71dd9aa3819555a"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p7-goodnight.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p7-goodnight.mp3.b64",
+    "bytes": 12600,
+    "sha256": "90826a09c371e703ea0cf4b366d026aae631fcb4baeebbf3351fddcd6bc9f825"
+  },
+  "little-star-goes-to-sleep/audio/mixed/he/p7-narrator.mp3": {
+    "source": "public/stories/little-star-goes-to-sleep/audio/mixed/he/p7-narrator.mp3.b64",
+    "bytes": 44762,
+    "sha256": "b5be8eae34949be974b5f88e0329bfb4330fe96a211948fe5b2246f9e8f1bc9c"
+  },
+  "little-star-goes-to-sleep/cover.svg": {
+    "source": "public/stories/little-star-goes-to-sleep/cover.svg",
+    "bytes": 2693,
+    "sha256": "4da59ac2f79a2b4a70eb5dfca185aaa9a9a56c86a329724d8f7674559ae7a82c"
+  },
+  "little-star-goes-to-sleep/page-01.svg": {
+    "source": "public/stories/little-star-goes-to-sleep/page-01.svg",
+    "bytes": 1652,
+    "sha256": "001d973d2097f73cb4f230c148a74a6a8d64d9196c2e64d5ba2b55d832eca49b"
+  },
+  "little-star-goes-to-sleep/page-02.svg": {
+    "source": "public/stories/little-star-goes-to-sleep/page-02.svg",
+    "bytes": 1921,
+    "sha256": "5ca152eb22c7ea7c6916aab3c681552e61dda5234d3a20e15ae6f3d7d5dfeddc"
+  },
+  "little-star-goes-to-sleep/page-03.svg": {
+    "source": "public/stories/little-star-goes-to-sleep/page-03.svg",
+    "bytes": 2215,
+    "sha256": "54a3ec853ae2f6c4a8e68648a4bcc756e01fe02f35cd291895c6c614f2dec85f"
+  },
+  "little-star-goes-to-sleep/page-04.svg": {
+    "source": "public/stories/little-star-goes-to-sleep/page-04.svg",
+    "bytes": 2702,
+    "sha256": "2692e52625cfa36a66cc67c7231b9b6926c4371ce7c71a7045f66f985c9310ab"
+  },
+  "little-star-goes-to-sleep/page-05.svg": {
+    "source": "public/stories/little-star-goes-to-sleep/page-05.svg",
+    "bytes": 2725,
+    "sha256": "e43742e6afa67c4a6a9b2769c722234a12293cab5b6d2541d620bcfe551635d0"
+  },
+  "little-star-goes-to-sleep/page-06.svg": {
+    "source": "public/stories/little-star-goes-to-sleep/page-06.svg",
+    "bytes": 2402,
+    "sha256": "3b06bbaf9ebb9a3f0fb47fd83f6ee4c4a4b30fb539f692c8cdd047c4dc15a806"
+  },
+  "little-star-goes-to-sleep/page-07.svg": {
+    "source": "public/stories/little-star-goes-to-sleep/page-07.svg",
+    "bytes": 2476,
+    "sha256": "19be8ad65d63b11a9bb522c76d33f235d779ae6f133a0c5cb64d5289590bac1d"
+  },
+  "the-snail-who-was-late/audio/en/page-01.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/en/page-01.mp3.b64",
+    "bytes": 101304,
+    "sha256": "f5eab5db80950d4f060e7da162703c8f3c698f589ef0a36356f246c1d2902975"
+  },
+  "the-snail-who-was-late/audio/en/page-02.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/en/page-02.mp3.b64",
+    "bytes": 91189,
+    "sha256": "b9637ab5687a13b835b9f403412e5e4286fdcffc6c3578da9da8647d619c7a4e"
+  },
+  "the-snail-who-was-late/audio/en/page-03.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/en/page-03.mp3.b64",
+    "bytes": 128797,
+    "sha256": "61d042f3a1e73e12cdb20ca494e8065f06c6c3425fcfcde5b77b15ad5ab52e44"
+  },
+  "the-snail-who-was-late/audio/en/page-04.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/en/page-04.mp3.b64",
+    "bytes": 132688,
+    "sha256": "a00f232e65a991412ebb8f7d12b61a52842485d72bd16b56a884d58691c2fbce"
+  },
+  "the-snail-who-was-late/audio/en/page-05.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/en/page-05.mp3.b64",
+    "bytes": 119201,
+    "sha256": "ec025cfb83d0f5c332b5b81afffb407fed8b55190ee48c333ef4347ce72f8188"
+  },
+  "the-snail-who-was-late/audio/en/page-06.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/en/page-06.mp3.b64",
+    "bytes": 101304,
+    "sha256": "9b793bbface3497d403829686ab157a051cfdc5321b52d31242481ebdd7c4d7b"
+  },
+  "the-snail-who-was-late/audio/en/page-07.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/en/page-07.mp3.b64",
+    "bytes": 83667,
+    "sha256": "4dfd717e9748ec2f59b514fb0fd9077dfdcb02db0aa926bf4589317c0fa17cfd"
+  },
+  "the-snail-who-was-late/audio/en/page-08.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/en/page-08.mp3.b64",
+    "bytes": 100526,
+    "sha256": "8397ff09877c4bb6ac00949cc3245f40b363a3eab7d1d76f45708c95666d8d09"
+  },
+  "the-snail-who-was-late/audio/es/page-01.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/es/page-01.mp3.b64",
+    "bytes": 114273,
+    "sha256": "2830cf0fdd3891d02c790ee4d7eaf2fac0081f997a7492dfd043ba6907081cfe"
+  },
+  "the-snail-who-was-late/audio/es/page-02.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/es/page-02.mp3.b64",
+    "bytes": 92226,
+    "sha256": "be38db25a7045316c175fa461b3cb27a47450ff5dadb220fec787460bc468fca"
+  },
+  "the-snail-who-was-late/audio/es/page-03.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/es/page-03.mp3.b64",
+    "bytes": 135022,
+    "sha256": "c1a7bf1b7bcbab42e4565f9cc3acc440e68512cf351bf01c9243088a7e7ae4f2"
+  },
+  "the-snail-who-was-late/audio/es/page-04.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/es/page-04.mp3.b64",
+    "bytes": 134503,
+    "sha256": "a0abc0e557bb6a58ba86b3c1142ffd58d00b45439c86ce8903cd661bc74e066c"
+  },
+  "the-snail-who-was-late/audio/es/page-05.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/es/page-05.mp3.b64",
+    "bytes": 121535,
+    "sha256": "ab9eebf8381c33af5787361f7e8ba6fb1d8aee7181c5865681d54f6922a5d689"
+  },
+  "the-snail-who-was-late/audio/es/page-06.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/es/page-06.mp3.b64",
+    "bytes": 103898,
+    "sha256": "39319296c7dc8ec866a6edb1187b4844d0f72341f092a53a9342018542daade6"
+  },
+  "the-snail-who-was-late/audio/es/page-07.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/es/page-07.mp3.b64",
+    "bytes": 103379,
+    "sha256": "c8f8966aad2e4c7ab8c4ee27b171eded61b5f6d26acb899b5967d0b0ea60a097"
+  },
+  "the-snail-who-was-late/audio/es/page-08.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/es/page-08.mp3.b64",
+    "bytes": 111419,
+    "sha256": "d39bd022bb8fcd8c905a3f259ee230a473c98f9a3eadaff9f2ebbd0a9bd23252"
+  },
+  "the-snail-who-was-late/audio/fr/page-01.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/fr/page-01.mp3.b64",
+    "bytes": 114273,
+    "sha256": "5af666054882e42addc4fbeec9067881c440a00f6d7693f3886daa0c0d1e0128"
+  },
+  "the-snail-who-was-late/audio/fr/page-02.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/fr/page-02.mp3.b64",
+    "bytes": 84964,
+    "sha256": "6eef4fbda52890d72b62f028f03e46deb87048a3452827780b39dabc773ee655"
+  },
+  "the-snail-who-was-late/audio/fr/page-03.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/fr/page-03.mp3.b64",
+    "bytes": 125425,
+    "sha256": "9fe275c31c706eaa9b4be09ff41093411e6e432f61ab79af83a16b35957eb0f7"
+  },
+  "the-snail-who-was-late/audio/fr/page-04.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/fr/page-04.mp3.b64",
+    "bytes": 129316,
+    "sha256": "12bcf053c6c4cc808540c68f6c5ab41b9602bd1ff09c6503dabf684bb1fba345"
+  },
+  "the-snail-who-was-late/audio/fr/page-05.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/fr/page-05.mp3.b64",
+    "bytes": 109085,
+    "sha256": "eb16f90dc0c3f90183551453b160b6504a0f057b62e3871ded137c3da5cdeb07"
+  },
+  "the-snail-who-was-late/audio/fr/page-06.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/fr/page-06.mp3.b64",
+    "bytes": 98451,
+    "sha256": "7fcd1a55e3e75fa1ec02af4c3727e0d1c1bc932ca24853519cc11485922c6065"
+  },
+  "the-snail-who-was-late/audio/fr/page-07.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/fr/page-07.mp3.b64",
+    "bytes": 95598,
+    "sha256": "4a384cdd167ae5849f9678287dc7545127e40f0b5899a5007ce05870b6df3b2f"
+  },
+  "the-snail-who-was-late/audio/fr/page-08.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/fr/page-08.mp3.b64",
+    "bytes": 105195,
+    "sha256": "f33b43208590a592e4131b28c49b39c8196989b21df174b2db836b1e14410df3"
+  },
+  "the-snail-who-was-late/audio/he/page-01.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/he/page-01.mp3.b64",
+    "bytes": 78650,
+    "sha256": "455c9765186d357b4a0cc347e3430ee9dc42c1d4daae4a406bca9b266b019e9e"
+  },
+  "the-snail-who-was-late/audio/he/page-02.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/he/page-02.mp3.b64",
+    "bytes": 116777,
+    "sha256": "fb8087444f407f79ed33afb28f71e9f9a59ef9a19e9a3dfc2c9cd4af19b214e8"
+  },
+  "the-snail-who-was-late/audio/he/page-03.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/he/page-03.mp3.b64",
+    "bytes": 156201,
+    "sha256": "b136cafc759356271348bea5547d560de9fee5a29c29569a9b3ff396f84fbd6a"
+  },
+  "the-snail-who-was-late/audio/he/page-04.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/he/page-04.mp3.b64",
+    "bytes": 114961,
+    "sha256": "de39d8e999a594e4daf7a19675cecf3f261db0ddb5888eafe4db8808fa2a8e4e"
+  },
+  "the-snail-who-was-late/audio/he/page-05.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/he/page-05.mp3.b64",
+    "bytes": 103290,
+    "sha256": "b59bde99ef93c86e134ad5869eb0daa2a635ed79f7926baf562a252fd5ed95e0"
+  },
+  "the-snail-who-was-late/audio/he/page-06.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/he/page-06.mp3.b64",
+    "bytes": 100696,
+    "sha256": "35f9802c5fc90f62f5d68b5ab70d9ea1d30e1bc6f021a40b1964efa4b38a39bd"
+  },
+  "the-snail-who-was-late/audio/he/page-07.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/he/page-07.mp3.b64",
+    "bytes": 78650,
+    "sha256": "baaea9a46165821f13b1335c3bd2fb6c7667968645a87110bea7ee5d15b252cb"
+  },
+  "the-snail-who-was-late/audio/he/page-08.mp3": {
+    "source": "public/stories/the-snail-who-was-late/audio/he/page-08.mp3.b64",
+    "bytes": 100177,
+    "sha256": "9a0cdfdfb3643b4d9d72ac1e746cf0b0fd1dac074911335659dab4472f5e5f1f"
+  },
+  "the-snail-who-was-late/cover.svg": {
+    "source": "public/stories/the-snail-who-was-late/cover.svg",
+    "bytes": 7407,
+    "sha256": "4e0c56debb56153a8eb101521b0e9a68d107cdd6e8c9dd5c6b3e301dce55ae56"
+  },
+  "the-snail-who-was-late/page-01.svg": {
+    "source": "public/stories/the-snail-who-was-late/page-01.svg",
+    "bytes": 7793,
+    "sha256": "dac8853320185e001f6661dc44263792b13f1082b0447e57417ec0e20b4e8e11"
+  },
+  "the-snail-who-was-late/page-02.svg": {
+    "source": "public/stories/the-snail-who-was-late/page-02.svg",
+    "bytes": 3829,
+    "sha256": "6fb64121323be1476b9b8da91735b099a6cbbf21ee994cb1e4ad801fec815e86"
+  },
+  "the-snail-who-was-late/page-03.svg": {
+    "source": "public/stories/the-snail-who-was-late/page-03.svg",
+    "bytes": 4258,
+    "sha256": "7799713c6891e85bfe7a1d4289db47b6cb5d0f4ef32c735d4b315f27bcf5ca61"
+  },
+  "the-snail-who-was-late/page-04.svg": {
+    "source": "public/stories/the-snail-who-was-late/page-04.svg",
+    "bytes": 5246,
+    "sha256": "8ca0a312d9af62fd5d6ca3da80bb0856f1fd01f20b6f9c2ca31abc79a019922e"
+  },
+  "the-snail-who-was-late/page-05.svg": {
+    "source": "public/stories/the-snail-who-was-late/page-05.svg",
+    "bytes": 2673,
+    "sha256": "816d094cd31c81022760fceae9694a535ed09a24c804f8b4de5909a30c16554b"
+  },
+  "the-snail-who-was-late/page-06.svg": {
+    "source": "public/stories/the-snail-who-was-late/page-06.svg",
+    "bytes": 3196,
+    "sha256": "42a052aa1707b0e42565f1717cab4cedd75772b08adecd08fe028fd69006883a"
+  },
+  "the-snail-who-was-late/page-07.svg": {
+    "source": "public/stories/the-snail-who-was-late/page-07.svg",
+    "bytes": 4802,
+    "sha256": "6869a533921b7847e93abc4a4a4275ed75cd93f391eed3634b49d71eca08bdc4"
+  },
+  "the-snail-who-was-late/page-08.svg": {
+    "source": "public/stories/the-snail-who-was-late/page-08.svg",
+    "bytes": 5326,
+    "sha256": "44b75f42fa0505385c9c02a4f9176d37ecf70b8373f5307e479a2c3dcc8b144e"
+  },
+  "tamars-yellow-boots/audio/en/page-01.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/en/page-01.mp3.b64",
+    "bytes": 52024,
+    "sha256": "e621b62b3bc4ea555ce57fd5f03272ccf9ca9f7d6cdc78abe40b3e22990c8f8d"
+  },
+  "tamars-yellow-boots/audio/en/page-02.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/en/page-02.mp3.b64",
+    "bytes": 81592,
+    "sha256": "5489a2a15f2ea1c88ae42f9d8aa2b0bb3ec8cd5a166dc5674ad1fb33d51b7490"
+  },
+  "tamars-yellow-boots/audio/en/page-03.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/en/page-03.mp3.b64",
+    "bytes": 113494,
+    "sha256": "ad03cb7c2ec117939ddd223a4f80702b0199a68553a7f669e9bd3beedc57e8d3"
+  },
+  "tamars-yellow-boots/audio/en/page-04.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/en/page-04.mp3.b64",
+    "bytes": 88854,
+    "sha256": "29a6ad0052c70a6324c2784f61707a41111097092da75d1670d22e369a7f824a"
+  },
+  "tamars-yellow-boots/audio/en/page-05.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/en/page-05.mp3.b64",
+    "bytes": 108048,
+    "sha256": "cd9bc7bdbfc3408028a85386269008c48b4f6e5a66d31ab1a2b57de3cc5176b9"
+  },
+  "tamars-yellow-boots/audio/en/page-06.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/en/page-06.mp3.b64",
+    "bytes": 100007,
+    "sha256": "17453220ae1f73f6832ff3a911ffcb267e591cd74ef44825b55c8a25c5ffa5e3"
+  },
+  "tamars-yellow-boots/audio/en/page-07.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/en/page-07.mp3.b64",
+    "bytes": 100007,
+    "sha256": "602fe48b1df9b52d9c96ef3dcd9c8b73e119bb9e5b41d9a1f1ba62e20f2b3ad9"
+  },
+  "tamars-yellow-boots/audio/en/page-08.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/en/page-08.mp3.b64",
+    "bytes": 112976,
+    "sha256": "d73518ee958b97c7af8a025c82e82196719377847a41053310e61918bd7f7ce6"
+  },
+  "tamars-yellow-boots/audio/es/page-01.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/es/page-01.mp3.b64",
+    "bytes": 61102,
+    "sha256": "3ec34188e6c2a3dff6b06cbd01e09a630595adeee2b777b2cc97c5c2c8389853"
+  },
+  "tamars-yellow-boots/audio/es/page-02.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/es/page-02.mp3.b64",
+    "bytes": 93782,
+    "sha256": "cd2c0625c7250ad8151c7833f49bbf1ed0212ce607fc1e7c4bd6c5c740290d14"
+  },
+  "tamars-yellow-boots/audio/es/page-03.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/es/page-03.mp3.b64",
+    "bytes": 106232,
+    "sha256": "1d3d99c1bb60e2499dfeaf6925f5b85d5197ad04a68adeee27f70013fe138a38"
+  },
+  "tamars-yellow-boots/audio/es/page-04.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/es/page-04.mp3.b64",
+    "bytes": 86001,
+    "sha256": "d1a5466fc55a1113772e2d43a713af8d3ad220bd85a2624a8ae6a066d32a8bea"
+  },
+  "tamars-yellow-boots/audio/es/page-05.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/es/page-05.mp3.b64",
+    "bytes": 108048,
+    "sha256": "3f73901306ab56ae56921d5919eb84697bb2684c4ac63fe9f6174d9e767fd999"
+  },
+  "tamars-yellow-boots/audio/es/page-06.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/es/page-06.mp3.b64",
+    "bytes": 99489,
+    "sha256": "549e5df94767d503ec94427d2eda601e15f14a24c08745e75fcc1e5b527e2141"
+  },
+  "tamars-yellow-boots/audio/es/page-07.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/es/page-07.mp3.b64",
+    "bytes": 103379,
+    "sha256": "debf645cef4a078b3c6b219121672098df89e3c2bcd7c790718eb825b906dc89"
+  },
+  "tamars-yellow-boots/audio/es/page-08.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/es/page-08.mp3.b64",
+    "bytes": 108048,
+    "sha256": "b3dc9dd080f319d678aadf59676435e3e15226531cd3ea68b0e3e5a848a26609"
+  },
+  "tamars-yellow-boots/audio/fr/page-01.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/fr/page-01.mp3.b64",
+    "bytes": 58768,
+    "sha256": "8aef1a226e31b3d302433e1c038e7fdf6e73ebb7a6523582c0e014a204a15340"
+  },
+  "tamars-yellow-boots/audio/fr/page-02.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/fr/page-02.mp3.b64",
+    "bytes": 84964,
+    "sha256": "4ffde25e34e641b71cf22f16d5cc5ba1b252cc236500fcf1159980fca4f7a663"
+  },
+  "tamars-yellow-boots/audio/fr/page-03.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/fr/page-03.mp3.b64",
+    "bytes": 111419,
+    "sha256": "88d2d0298d084a13cbf05b0720e301d662c533250823bdf935c80629a85355e1"
+  },
+  "tamars-yellow-boots/audio/fr/page-04.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/fr/page-04.mp3.b64",
+    "bytes": 95598,
+    "sha256": "01bf6f646a7bd54bb007300d4e19b51e348fb69b6b7192cb7bd5ff87af84a206"
+  },
+  "tamars-yellow-boots/audio/fr/page-05.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/fr/page-05.mp3.b64",
+    "bytes": 114273,
+    "sha256": "2f07d48019a290bc71e35752dec805a242e9f02d4a261ee4a0e12137b630412a"
+  },
+  "tamars-yellow-boots/audio/fr/page-06.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/fr/page-06.mp3.b64",
+    "bytes": 98451,
+    "sha256": "ea75bcfe887c56515cc0102bf2043cca603333925dbd0650b334f218d8e2d951"
+  },
+  "tamars-yellow-boots/audio/fr/page-07.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/fr/page-07.mp3.b64",
+    "bytes": 91707,
+    "sha256": "d5a38b1c508fa1a0a3d7e5b83c691966b2342bd9abdf021607e9cd70a28e0d91"
+  },
+  "tamars-yellow-boots/audio/fr/page-08.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/fr/page-08.mp3.b64",
+    "bytes": 100007,
+    "sha256": "e6dcfe219d679c5aff8c064d4fc100c78bec991f0951454849b793c4de188288"
+  },
+  "tamars-yellow-boots/audio/he/page-01.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/he/page-01.mp3.b64",
+    "bytes": 57122,
+    "sha256": "b97edcc88677f690834c96f0d0199ac838b497d27cf709ba267e6e752c06e9df"
+  },
+  "tamars-yellow-boots/audio/he/page-02.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/he/page-02.mp3.b64",
+    "bytes": 82540,
+    "sha256": "e1a62fda47808923afe8fa36675d6eff31914b8382a800b6c2f094eea5d96656"
+  },
+  "tamars-yellow-boots/audio/he/page-03.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/he/page-03.mp3.b64",
+    "bytes": 115740,
+    "sha256": "82a64856e675f14240562160fe476815e5f098be3e8d4ec9e2135d031eb1bf2b"
+  },
+  "tamars-yellow-boots/audio/he/page-04.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/he/page-04.mp3.b64",
+    "bytes": 101993,
+    "sha256": "6a39e590adb6f501528da4c82d8badf0ac371de2d630b5eaf578e03d4130eb9d"
+  },
+  "tamars-yellow-boots/audio/he/page-05.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/he/page-05.mp3.b64",
+    "bytes": 127930,
+    "sha256": "c31f8a3f359a5934c7e32aea137eb0295aec24503bad6d84c9f0cc12a6e76ca2"
+  },
+  "tamars-yellow-boots/audio/he/page-06.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/he/page-06.mp3.b64",
+    "bytes": 98103,
+    "sha256": "c58e9a51d115e858764ac4a155faeb04b843ab30028779a4debf76876dc73cca"
+  },
+  "tamars-yellow-boots/audio/he/page-07.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/he/page-07.mp3.b64",
+    "bytes": 105624,
+    "sha256": "cd4b80bd70812abdb25f3131ac32f0bea39f975313cc06f9b8668cf61b6e01d3"
+  },
+  "tamars-yellow-boots/audio/he/page-08.mp3": {
+    "source": "public/stories/tamars-yellow-boots/audio/he/page-08.mp3.b64",
+    "bytes": 105884,
+    "sha256": "0139379fe5ed9a309cf0be23c55fccab7b51da377649c28edf1197a1b1af84b5"
+  },
+  "tamars-yellow-boots/cover.svg": {
+    "source": "public/stories/tamars-yellow-boots/cover.svg",
+    "bytes": 3335,
+    "sha256": "355c514c3abb39166d6f47df8d015da8eaa1699cceb6af0ec65ea0c9ff42251b"
+  },
+  "tamars-yellow-boots/page-01.svg": {
+    "source": "public/stories/tamars-yellow-boots/page-01.svg",
+    "bytes": 2228,
+    "sha256": "c8d2b8730868095bf0d73ac7b486a1646814f1974fa9293942bd4062ab5bfbc3"
+  },
+  "tamars-yellow-boots/page-02.svg": {
+    "source": "public/stories/tamars-yellow-boots/page-02.svg",
+    "bytes": 4111,
+    "sha256": "204dccb67cc711b27fa4ea51a841d64b5828ed0fa75ae895630495430e0c44b6"
+  },
+  "tamars-yellow-boots/page-03.svg": {
+    "source": "public/stories/tamars-yellow-boots/page-03.svg",
+    "bytes": 6471,
+    "sha256": "17dbfb98d71ca1664c82f4d1d6cef5874e51411efe98fc5ce711acf8c4f0bd66"
+  },
+  "tamars-yellow-boots/page-04.svg": {
+    "source": "public/stories/tamars-yellow-boots/page-04.svg",
+    "bytes": 5139,
+    "sha256": "eea2c72c54acd87da3b400692ad6383be3bf224902892abce47d5a77b8ec647a"
+  },
+  "tamars-yellow-boots/page-05.svg": {
+    "source": "public/stories/tamars-yellow-boots/page-05.svg",
+    "bytes": 6451,
+    "sha256": "de03a82955b7c29820b527ddc161b1a5eb13323ff6930e01c892697120d4d618"
+  },
+  "tamars-yellow-boots/page-06.svg": {
+    "source": "public/stories/tamars-yellow-boots/page-06.svg",
+    "bytes": 5486,
+    "sha256": "c8965b36ac887db66706a7b10437c5e15a545463cb46022c7abb1fe5aea25f8d"
+  },
+  "tamars-yellow-boots/page-07.svg": {
+    "source": "public/stories/tamars-yellow-boots/page-07.svg",
+    "bytes": 5036,
+    "sha256": "847e80691e606158d7778c24315d9098c1d1471c641e411582fdd60f8cc9b8ce"
+  },
+  "tamars-yellow-boots/page-08.svg": {
+    "source": "public/stories/tamars-yellow-boots/page-08.svg",
+    "bytes": 2620,
+    "sha256": "325d7112ef38854161767b1abb9ec39d0e3733e1ab0874f5e5d5e74a5d268492"
+  },
+  "noas-red-ball/audio/en/page-01.mp3": {
+    "source": "public/stories/noas-red-ball/audio/en/page-01.mp3.b64",
+    "bytes": 51505,
+    "sha256": "5445a3816459acdc05d8a5c0e53b66120984fb7ed9931189e19245e563b06e61"
+  },
+  "noas-red-ball/audio/en/page-02.mp3": {
+    "source": "public/stories/noas-red-ball/audio/en/page-02.mp3.b64",
+    "bytes": 41909,
+    "sha256": "d5bb65dd3fbf58f9d25ec9cec2f684a73c4e1348e80fbf34dbbd203f5e4251c4"
+  },
+  "noas-red-ball/audio/en/page-03.mp3": {
+    "source": "public/stories/noas-red-ball/audio/en/page-03.mp3.b64",
+    "bytes": 46577,
+    "sha256": "aa1413f819e10ee47b4c33f7b301634cf5cf14023724aaeffeec16039c72e387"
+  },
+  "noas-red-ball/audio/en/page-04.mp3": {
+    "source": "public/stories/noas-red-ball/audio/en/page-04.mp3.b64",
+    "bytes": 49171,
+    "sha256": "deccc95faaa5991452cb3d54a14520e4f70b94c7f56013de9632cdd06feb92f1"
+  },
+  "noas-red-ball/audio/en/page-05.mp3": {
+    "source": "public/stories/noas-red-ball/audio/en/page-05.mp3.b64",
+    "bytes": 39056,
+    "sha256": "e594e9562c452c2fe4d70187c9d33b836173f33bac4a0fb63110d7c938ad8ee2"
+  },
+  "noas-red-ball/audio/en/page-06.mp3": {
+    "source": "public/stories/noas-red-ball/audio/en/page-06.mp3.b64",
+    "bytes": 29459,
+    "sha256": "d407f7ffb543a914e41df5861fb616e3f4e24a4311ae42b825da745c50f434b4"
+  },
+  "noas-red-ball/audio/en/page-07.mp3": {
+    "source": "public/stories/noas-red-ball/audio/en/page-07.mp3.b64",
+    "bytes": 37499,
+    "sha256": "32d2b073e9dcdc7b8ec380eff8b95c81633d1b21135d97a2cb1ab853e958621c"
+  },
+  "noas-red-ball/audio/es/page-01.mp3": {
+    "source": "public/stories/noas-red-ball/audio/es/page-01.mp3.b64",
+    "bytes": 60583,
+    "sha256": "787cd46d76fb1e7a4e68acd321a6ce2e5dce6195bd3ee01f0c821261c7f0d58e"
+  },
+  "noas-red-ball/audio/es/page-02.mp3": {
+    "source": "public/stories/noas-red-ball/audio/es/page-02.mp3.b64",
+    "bytes": 50468,
+    "sha256": "9634c3496cba7d9c1a71146d12e0d5fb8417efbb32b09a49f413d06cd4487147"
+  },
+  "noas-red-ball/audio/es/page-03.mp3": {
+    "source": "public/stories/noas-red-ball/audio/es/page-03.mp3.b64",
+    "bytes": 53840,
+    "sha256": "4c603fa8bcf173dd8be477acc1b9b4b8ee4ed59716adec160263590e374e9e0b"
+  },
+  "noas-red-ball/audio/es/page-04.mp3": {
+    "source": "public/stories/noas-red-ball/audio/es/page-04.mp3.b64",
+    "bytes": 53321,
+    "sha256": "fd3bf54c19d60063d31b2effe31a371eae9c470f3bfa6e63ef9c573051dbb38a"
+  },
+  "noas-red-ball/audio/es/page-05.mp3": {
+    "source": "public/stories/noas-red-ball/audio/es/page-05.mp3.b64",
+    "bytes": 58249,
+    "sha256": "aa6cda748c518c015cb1cd103d27093d5710349fbd7f3dfdc111aba0576d41da"
+  },
+  "noas-red-ball/audio/es/page-06.mp3": {
+    "source": "public/stories/noas-red-ball/audio/es/page-06.mp3.b64",
+    "bytes": 38018,
+    "sha256": "f614c8c32ec621af905fc6f1be254a60a8b8fc927c6829e60eedc2d00d107948"
+  },
+  "noas-red-ball/audio/es/page-07.mp3": {
+    "source": "public/stories/noas-red-ball/audio/es/page-07.mp3.b64",
+    "bytes": 41390,
+    "sha256": "92e0242585aeaacfa822dc400bfc9bd0219d704d61ab6f84dc377daeff2dc15c"
+  },
+  "noas-red-ball/audio/fr/page-01.mp3": {
+    "source": "public/stories/noas-red-ball/audio/fr/page-01.mp3.b64",
+    "bytes": 57730,
+    "sha256": "dda76bce5e8eb6b5f9dae14b8bdcaceadff0e143a9fc99b25ab67baa7d93fd99"
+  },
+  "noas-red-ball/audio/fr/page-02.mp3": {
+    "source": "public/stories/noas-red-ball/audio/fr/page-02.mp3.b64",
+    "bytes": 50468,
+    "sha256": "328bf245738cc95376f5a8a1efeff3295ee7bab0a5f5ee3fdd1f5dab715e7e52"
+  },
+  "noas-red-ball/audio/fr/page-03.mp3": {
+    "source": "public/stories/noas-red-ball/audio/fr/page-03.mp3.b64",
+    "bytes": 50468,
+    "sha256": "fabd5f6a95c5e36f3146dbccb719789f420da8bc4dfd87ee0c0b586af8585b3d"
+  },
+  "noas-red-ball/audio/fr/page-04.mp3": {
+    "source": "public/stories/noas-red-ball/audio/fr/page-04.mp3.b64",
+    "bytes": 51505,
+    "sha256": "8c3cec2f573a3029da89fb537603c8e904be8e0034e8ada0574e10cd2f4ac567"
+  },
+  "noas-red-ball/audio/fr/page-05.mp3": {
+    "source": "public/stories/noas-red-ball/audio/fr/page-05.mp3.b64",
+    "bytes": 47615,
+    "sha256": "4439fd1235b13f673c7cf7b9674152a6caefb312d28564cf0f61c298d8203746"
+  },
+  "noas-red-ball/audio/fr/page-06.mp3": {
+    "source": "public/stories/noas-red-ball/audio/fr/page-06.mp3.b64",
+    "bytes": 38537,
+    "sha256": "445326613901de407c28ac3b5adba0ad13a5366de85d08cd14eda8368901c438"
+  },
+  "noas-red-ball/audio/fr/page-07.mp3": {
+    "source": "public/stories/noas-red-ball/audio/fr/page-07.mp3.b64",
+    "bytes": 42687,
+    "sha256": "e4c9f29008b9c44f3519b029eb989a1ce3d9c84e3e497e3042598488d3daec6a"
+  },
+  "noas-red-ball/audio/he/page-01.mp3": {
+    "source": "public/stories/noas-red-ball/audio/he/page-01.mp3.b64",
+    "bytes": 67846,
+    "sha256": "48ac18f7acde1b31d10e3445ef6688ebd87d311a9fe5485889a9b7d0be915498"
+  },
+  "noas-red-ball/audio/he/page-02.mp3": {
+    "source": "public/stories/noas-red-ball/audio/he/page-02.mp3.b64",
+    "bytes": 61102,
+    "sha256": "d04787ca95b23bd00675203a15f71393226f2d66aa3fe25158d2f3cd10034a58"
+  },
+  "noas-red-ball/audio/he/page-03.mp3": {
+    "source": "public/stories/noas-red-ball/audio/he/page-03.mp3.b64",
+    "bytes": 53321,
+    "sha256": "c4bba528967be3cad3aca6e30b2431dca60842f7fa605d5742c2b639c1d000ed"
+  },
+  "noas-red-ball/audio/he/page-04.mp3": {
+    "source": "public/stories/noas-red-ball/audio/he/page-04.mp3.b64",
+    "bytes": 61102,
+    "sha256": "8c4c9b6d10f6079e5187b7c040d6e9def32eace7f5cc8ce6740eecce2699b2da"
+  },
+  "noas-red-ball/audio/he/page-05.mp3": {
+    "source": "public/stories/noas-red-ball/audio/he/page-05.mp3.b64",
+    "bytes": 63436,
+    "sha256": "2d3ee26d802757a0e7650f6d40bfe288411bb155daacc72e444d29bebe8e34c4"
+  },
+  "noas-red-ball/audio/he/page-06.mp3": {
+    "source": "public/stories/noas-red-ball/audio/he/page-06.mp3.b64",
+    "bytes": 43724,
+    "sha256": "c3f9b2422bbc338e8e28b4c82c61cbfc2093b55bea23e0944334e72a371f1ecf"
+  },
+  "noas-red-ball/audio/he/page-07.mp3": {
+    "source": "public/stories/noas-red-ball/audio/he/page-07.mp3.b64",
+    "bytes": 40871,
+    "sha256": "db1635ef32fff3e4d751be0fab325a8616ecb1e2348c115e146351fcbc6ec746"
+  },
+  "noas-red-ball/cover.svg": {
+    "source": "public/stories/noas-red-ball/cover.svg",
+    "bytes": 8413,
+    "sha256": "b7e3c5abae40bc2fbb3279c175204c5c62bce3b21d41e8867f96f3def0c387c6"
+  },
+  "noas-red-ball/page-01.svg": {
+    "source": "public/stories/noas-red-ball/page-01.svg",
+    "bytes": 6782,
+    "sha256": "b1c2cb9fbc20430a1cb9c359a90094e58f1b1e48339c94778c41cba1671922ef"
+  },
+  "noas-red-ball/page-02.svg": {
+    "source": "public/stories/noas-red-ball/page-02.svg",
+    "bytes": 7304,
+    "sha256": "079977d173fb5ac08572475eae44c0b070a631edfa452523a9983102620743d1"
+  },
+  "noas-red-ball/page-03.svg": {
+    "source": "public/stories/noas-red-ball/page-03.svg",
+    "bytes": 6823,
+    "sha256": "5151f496067261ebb22bb829ddb4378b9e11e07d1fd9d739214288b48aec00e1"
+  },
+  "noas-red-ball/page-04.svg": {
+    "source": "public/stories/noas-red-ball/page-04.svg",
+    "bytes": 5822,
+    "sha256": "9786b8b941341c4d60e06a57c1b0b895a5f05b64708cd2e79b9d657cb3126515"
+  },
+  "noas-red-ball/page-05.svg": {
+    "source": "public/stories/noas-red-ball/page-05.svg",
+    "bytes": 8062,
+    "sha256": "92aacb85551300d3293b55af82d69e9bd63a4dcfd86296548db16b7bc5a171c2"
+  },
+  "noas-red-ball/page-06.svg": {
+    "source": "public/stories/noas-red-ball/page-06.svg",
+    "bytes": 8742,
+    "sha256": "11a083704d90c13b2f62bb47c61bc6bd196a7d671a3242a57d5575a0aaaf6efa"
+  },
+  "noas-red-ball/page-07.svg": {
+    "source": "public/stories/noas-red-ball/page-07.svg",
+    "bytes": 7833,
+    "sha256": "edc11e87c55530b396ce15652a14ea86a9aefe0931c51b3c6a2b12abe3d309f3"
+  },
+  "pip-learns-to-fly/audio/en/page-01.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/en/page-01.mp3.b64",
+    "bytes": 83667,
+    "sha256": "9da1c298e25bcd6e9020cea3e99a7288e1b56d09f68c07884f28c00c7a54ed40"
+  },
+  "pip-learns-to-fly/audio/en/page-02.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/en/page-02.mp3.b64",
+    "bytes": 77442,
+    "sha256": "3e75f5110afafdb8fbe6622d44bda54c0eb4364fe2f3a84b27bfbd5c73da1195"
+  },
+  "pip-learns-to-fly/audio/en/page-03.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/en/page-03.mp3.b64",
+    "bytes": 73033,
+    "sha256": "4ed10eedbe467dfc39c014aa96f3970a90ed47ac2f54c4451073bf6d316c3019"
+  },
+  "pip-learns-to-fly/audio/en/page-04.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/en/page-04.mp3.b64",
+    "bytes": 58768,
+    "sha256": "9a3e2305096c2875b94075debe06baef22a2dd57fd39818a2ebe28c6eb3401c2"
+  },
+  "pip-learns-to-fly/audio/en/page-05.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/en/page-05.mp3.b64",
+    "bytes": 40353,
+    "sha256": "e60ced9dee0cb0ef4579f6eb92d93dae6c448707e33787bcfc5a78ca502ea6c1"
+  },
+  "pip-learns-to-fly/audio/en/page-06.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/en/page-06.mp3.b64",
+    "bytes": 69142,
+    "sha256": "2f99c72c5deb805419fac89c54e5662bde48fc9c5a35113fecf998734fbb3651"
+  },
+  "pip-learns-to-fly/audio/en/page-07.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/en/page-07.mp3.b64",
+    "bytes": 56174,
+    "sha256": "e182bba76c9af6708aa7f6dddf86bb25c405d9f34cbf5133311fe85006e2f353"
+  },
+  "pip-learns-to-fly/audio/en/page-08.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/en/page-08.mp3.b64",
+    "bytes": 81333,
+    "sha256": "911199a302b02164075866ab30026fe95c831ccfb04f22a6eb5e4f0e7e86165c"
+  },
+  "pip-learns-to-fly/audio/es/page-01.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/es/page-01.mp3.b64",
+    "bytes": 105713,
+    "sha256": "287c8defbe15cbc94b252d253ae4aedd069932c98f270dc5e3c86f2f2d7e10e8"
+  },
+  "pip-learns-to-fly/audio/es/page-02.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/es/page-02.mp3.b64",
+    "bytes": 93264,
+    "sha256": "3115e27e8c8a71fda5ad2d5ce82f1463f48a548e3a576bf1e29e26d0090585af"
+  },
+  "pip-learns-to-fly/audio/es/page-03.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/es/page-03.mp3.b64",
+    "bytes": 86520,
+    "sha256": "9713cd0f610ea7cab6b1d51573b38c176e8d76d08c0a7f8452b6534dffec6982"
+  },
+  "pip-learns-to-fly/audio/es/page-04.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/es/page-04.mp3.b64",
+    "bytes": 69661,
+    "sha256": "0c11bd487a869bc1085e2dbac7a8309539e17fce4e8611340630a82f9b6ef880"
+  },
+  "pip-learns-to-fly/audio/es/page-05.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/es/page-05.mp3.b64",
+    "bytes": 41909,
+    "sha256": "bd2274ed6f704ec63c88b23097eb29d761f2e504079fa5a55116c6003bf32eab"
+  },
+  "pip-learns-to-fly/audio/es/page-06.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/es/page-06.mp3.b64",
+    "bytes": 75367,
+    "sha256": "78735b9e25a652875cb862c02ec497d07fb9d358f1d3c53cd755a89e0add4ed9"
+  },
+  "pip-learns-to-fly/audio/es/page-07.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/es/page-07.mp3.b64",
+    "bytes": 59027,
+    "sha256": "1932b653e1de03aae4dfcbb84dba9acdc4673093833a4869bdbe0f53ab86f638"
+  },
+  "pip-learns-to-fly/audio/es/page-08.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/es/page-08.mp3.b64",
+    "bytes": 76405,
+    "sha256": "df78072293df43ac9f175381bc05f329876dd22bcc61635b10510c96c1c7165d"
+  },
+  "pip-learns-to-fly/audio/fr/page-01.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/fr/page-01.mp3.b64",
+    "bytes": 101045,
+    "sha256": "f1d3d13763313e391d8685a73c34d025e0964f3dfbf41b9085950548cdc41ee6"
+  },
+  "pip-learns-to-fly/audio/fr/page-02.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/fr/page-02.mp3.b64",
+    "bytes": 87039,
+    "sha256": "7a999dbcea1041fb8464843834a1a09d506ad275d31274f3c0e239f5b0622296"
+  },
+  "pip-learns-to-fly/audio/fr/page-03.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/fr/page-03.mp3.b64",
+    "bytes": 75367,
+    "sha256": "d1efc4675326f75c3c6f2546f8410b106e7c3b7c2c3a7dd021189172780ade66"
+  },
+  "pip-learns-to-fly/audio/fr/page-04.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/fr/page-04.mp3.b64",
+    "bytes": 69142,
+    "sha256": "fd520367addb7b8b47dd91869ccf29e4d983bfc3b5400c7b22127ef6578d7594"
+  },
+  "pip-learns-to-fly/audio/fr/page-05.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/fr/page-05.mp3.b64",
+    "bytes": 37499,
+    "sha256": "ef99ddb61d369411fe89d36f047e9c6d77734a91e78183c0384d5704975c9ad4"
+  },
+  "pip-learns-to-fly/audio/fr/page-06.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/fr/page-06.mp3.b64",
+    "bytes": 74070,
+    "sha256": "76378413e3880bf2036b4510fe0da949254f03ca83d983e05ac37a31812adfb0"
+  },
+  "pip-learns-to-fly/audio/fr/page-07.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/fr/page-07.mp3.b64",
+    "bytes": 56693,
+    "sha256": "5e3315d2eda22794969f41b9d6ce209a020647c3f89d58bb5ccd7acc4ab2b95f"
+  },
+  "pip-learns-to-fly/audio/fr/page-08.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/fr/page-08.mp3.b64",
+    "bytes": 83667,
+    "sha256": "de5397b82c4b3f43c8db9c8b58ad87a506f7c6f79a1767fb61947a111b5ecbf5"
+  },
+  "pip-learns-to-fly/audio/he/page-01.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/he/page-01.mp3.b64",
+    "bytes": 82630,
+    "sha256": "ef4f9f67d051d55f8e42b9237d6c16fabe60b03c146bfae914a9cb4f9b9604bb"
+  },
+  "pip-learns-to-fly/audio/he/page-02.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/he/page-02.mp3.b64",
+    "bytes": 80814,
+    "sha256": "59e63c7685bcfedff0cb70dfeffe7c4dc6585ac27f0884277c174e56a8960a7b"
+  },
+  "pip-learns-to-fly/audio/he/page-03.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/he/page-03.mp3.b64",
+    "bytes": 92745,
+    "sha256": "55ee3ff1d9d5dfe507865eb010907b535f72e1a6a18379a11ffcd4b796c9d989"
+  },
+  "pip-learns-to-fly/audio/he/page-04.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/he/page-04.mp3.b64",
+    "bytes": 70180,
+    "sha256": "787a873720c77ad6f2f1f60b5d344e8a16bcec67466f472e0030cce5f2251f12"
+  },
+  "pip-learns-to-fly/audio/he/page-05.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/he/page-05.mp3.b64",
+    "bytes": 48134,
+    "sha256": "932aeeffad4513a9c638e8bb49da474a0c6272b47817b6a8c8b38bde73dc1058"
+  },
+  "pip-learns-to-fly/audio/he/page-06.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/he/page-06.mp3.b64",
+    "bytes": 78220,
+    "sha256": "6467f2eaf1e13b9e57ca7e5aa71481013d08c1db4d19e2b5124e473ce21b5ab9"
+  },
+  "pip-learns-to-fly/audio/he/page-07.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/he/page-07.mp3.b64",
+    "bytes": 59546,
+    "sha256": "db07a8e16f60dc5ecd8c6fac27dbe74a5541b54c24c4f43b6f92bd6f46b8453a"
+  },
+  "pip-learns-to-fly/audio/he/page-08.mp3": {
+    "source": "public/stories/pip-learns-to-fly/audio/he/page-08.mp3.b64",
+    "bytes": 77961,
+    "sha256": "a20b733a0fbfd4a372da2cd011884d3c08c06b9fe95b9d080e5f2d59d15da899"
+  },
+  "pip-learns-to-fly/cover.svg": {
+    "source": "public/stories/pip-learns-to-fly/cover.svg",
+    "bytes": 5004,
+    "sha256": "6bcf05f8304d1a166e5c22dd35b7b8bc4e2656dea35e581034ef36300835d59b"
+  },
+  "pip-learns-to-fly/page-01.svg": {
+    "source": "public/stories/pip-learns-to-fly/page-01.svg",
+    "bytes": 4146,
+    "sha256": "260e296332f68cd5ce6398d492434db02a68392809636830ba42c663b5ed9a0f"
+  },
+  "pip-learns-to-fly/page-02.svg": {
+    "source": "public/stories/pip-learns-to-fly/page-02.svg",
+    "bytes": 5657,
+    "sha256": "6426e6af6df3b7a3e65e7bd76853f3f8e246520d4c08f1e506a9140acb989298"
+  },
+  "pip-learns-to-fly/page-03.svg": {
+    "source": "public/stories/pip-learns-to-fly/page-03.svg",
+    "bytes": 7253,
+    "sha256": "2d3fcbfddf84297fd1348df15c0b5588506a5e994746483e86b99a7241e4ab55"
+  },
+  "pip-learns-to-fly/page-04.svg": {
+    "source": "public/stories/pip-learns-to-fly/page-04.svg",
+    "bytes": 3823,
+    "sha256": "44d452bd54e20cd81809f13d8452d7e85e177ad2ddfa926fdc23238192ef837d"
+  },
+  "pip-learns-to-fly/page-05.svg": {
+    "source": "public/stories/pip-learns-to-fly/page-05.svg",
+    "bytes": 5505,
+    "sha256": "bd6c27c99573eff7f330df25e429e5861da894c2284a50591e57324cc9f8d009"
+  },
+  "pip-learns-to-fly/page-06.svg": {
+    "source": "public/stories/pip-learns-to-fly/page-06.svg",
+    "bytes": 6905,
+    "sha256": "966f5cfb28c9a1461aa146e3281d26394c2e8100a9d6473b1c60db7bdb017386"
+  },
+  "pip-learns-to-fly/page-07.svg": {
+    "source": "public/stories/pip-learns-to-fly/page-07.svg",
+    "bytes": 7485,
+    "sha256": "5eb5db026d15fa6a068150ea2a581fbe9b8a4c71848709eaebc1677bc05d3e0a"
+  },
+  "pip-learns-to-fly/page-08.svg": {
+    "source": "public/stories/pip-learns-to-fly/page-08.svg",
+    "bytes": 3882,
+    "sha256": "716c505f3c2824f0c2c1d15bc718b335ff3314f94921052db6aac16c35bc6e7d"
+  },
+  "the-night-baker/audio/en/sentence-01.mp3": {
+    "source": "public/stories/the-night-baker/audio/en/sentence-01.mp3.b64",
+    "bytes": 53321,
+    "sha256": "65e1ace6848fe08d39499c95592e568341afbfed555d0eee32f9cd026b3504a7"
+  },
+  "the-night-baker/audio/en/sentence-02.mp3": {
+    "source": "public/stories/the-night-baker/audio/en/sentence-02.mp3.b64",
+    "bytes": 58249,
+    "sha256": "81ce6f202c2d2aece5085e0919d266ce9664a208444daea20ee76930cd3cfc78"
+  },
+  "the-night-baker/audio/en/sentence-03.mp3": {
+    "source": "public/stories/the-night-baker/audio/en/sentence-03.mp3.b64",
+    "bytes": 55655,
+    "sha256": "5258581b30bd80968492a0628e1196a05b4f5b125d4b9853d652f262e679acca"
+  },
+  "the-night-baker/audio/en/sentence-04.mp3": {
+    "source": "public/stories/the-night-baker/audio/en/sentence-04.mp3.b64",
+    "bytes": 63436,
+    "sha256": "3db26de29242f735a9a7bfe72ecfb00eeafb728f1a1cea8e82d5b8e7ecd66c41"
+  },
+  "the-night-baker/audio/en/sentence-05.mp3": {
+    "source": "public/stories/the-night-baker/audio/en/sentence-05.mp3.b64",
+    "bytes": 52283,
+    "sha256": "79e56af48493fd651e7e633f86aff145027d13e7b0f5810fd89a58017b2896d4"
+  },
+  "the-night-baker/audio/en/sentence-06.mp3": {
+    "source": "public/stories/the-night-baker/audio/en/sentence-06.mp3.b64",
+    "bytes": 55396,
+    "sha256": "193d51380a8d55e29b376a87cb348076b696a4883c5635ed40e59a8bbfc4d87d"
+  },
+  "the-night-baker/audio/en/sentence-07.mp3": {
+    "source": "public/stories/the-night-baker/audio/en/sentence-07.mp3.b64",
+    "bytes": 67327,
+    "sha256": "3d5a4474d8d2a7ed46e65ca86bff045d11a8befd83f1c15dcd8ec9d6c6e80b1e"
+  },
+  "the-night-baker/audio/en/sentence-08.mp3": {
+    "source": "public/stories/the-night-baker/audio/en/sentence-08.mp3.b64",
+    "bytes": 65252,
+    "sha256": "08fa31880e397f80e0a562d8f7006079d793fdf1992178da3a0e32928179d728"
+  },
+  "the-night-baker/audio/en/sentence-09.mp3": {
+    "source": "public/stories/the-night-baker/audio/en/sentence-09.mp3.b64",
+    "bytes": 66808,
+    "sha256": "6ceacf1aa5dbaeeea0b2dbd6ae24826f3c9502032ef37efdba73d18d0f88db39"
+  },
+  "the-night-baker/audio/en/sentence-10.mp3": {
+    "source": "public/stories/the-night-baker/audio/en/sentence-10.mp3.b64",
+    "bytes": 51505,
+    "sha256": "0b3e6e5c46514443cda46d20014a5b6b7192cd4fd370a75e040c351ab2e7e762"
+  },
+  "the-night-baker/audio/en/sentence-11.mp3": {
+    "source": "public/stories/the-night-baker/audio/en/sentence-11.mp3.b64",
+    "bytes": 51505,
+    "sha256": "aa2753260a895cc1c123bc4e08154dc6b26bf861605e81ed3e485dc6d97bb777"
+  },
+  "the-night-baker/audio/es/sentence-01.mp3": {
+    "source": "public/stories/the-night-baker/audio/es/sentence-01.mp3.b64",
+    "bytes": 60065,
+    "sha256": "bd2633d5c371e991c4d644c933d558de195fbbd9d401feb7809b7d3afdd9344d"
+  },
+  "the-night-baker/audio/es/sentence-02.mp3": {
+    "source": "public/stories/the-night-baker/audio/es/sentence-02.mp3.b64",
+    "bytes": 63436,
+    "sha256": "5d63e691ca0a3c7ab5cb00854ab54e353775d0fdc47341093f4a1fdfd3a170b5"
+  },
+  "the-night-baker/audio/es/sentence-03.mp3": {
+    "source": "public/stories/the-night-baker/audio/es/sentence-03.mp3.b64",
+    "bytes": 67327,
+    "sha256": "517b612588445a9f7371055b3ee99b78264eb070538d40bf34dc568946434dfc"
+  },
+  "the-night-baker/audio/es/sentence-04.mp3": {
+    "source": "public/stories/the-night-baker/audio/es/sentence-04.mp3.b64",
+    "bytes": 64993,
+    "sha256": "0951523a5e6ea8a60ccd377ccf290915bc9f990bb6fe5fdbe2a0718f4a3beffa"
+  },
+  "the-night-baker/audio/es/sentence-05.mp3": {
+    "source": "public/stories/the-night-baker/audio/es/sentence-05.mp3.b64",
+    "bytes": 62139,
+    "sha256": "fefa391c8ad91a1a931c4ec033c4003da77deb86784722d56eee77a95bacd6b2"
+  },
+  "the-night-baker/audio/es/sentence-06.mp3": {
+    "source": "public/stories/the-night-baker/audio/es/sentence-06.mp3.b64",
+    "bytes": 59546,
+    "sha256": "42362fcade5f2ebd0efb7a83d799f8ef017dc6fc5bd6e56b8e9b641a5912fe9b"
+  },
+  "the-night-baker/audio/es/sentence-07.mp3": {
+    "source": "public/stories/the-night-baker/audio/es/sentence-07.mp3.b64",
+    "bytes": 72514,
+    "sha256": "b387770e60e25abb3d17e8e9df3cf1698fc76aeae10a62b235b178b85cfb5edd"
+  },
+  "the-night-baker/audio/es/sentence-08.mp3": {
+    "source": "public/stories/the-night-baker/audio/es/sentence-08.mp3.b64",
+    "bytes": 69142,
+    "sha256": "566412981aa511d897cedceaad23e285b3e439b47055a263eddfec677332a0e6"
+  },
+  "the-night-baker/audio/es/sentence-09.mp3": {
+    "source": "public/stories/the-night-baker/audio/es/sentence-09.mp3.b64",
+    "bytes": 70180,
+    "sha256": "4c8a069e0478ae9b1d16e2e15bd5dc40a99c40c6973221cba35226e827c84cdb"
+  },
+  "the-night-baker/audio/es/sentence-10.mp3": {
+    "source": "public/stories/the-night-baker/audio/es/sentence-10.mp3.b64",
+    "bytes": 54358,
+    "sha256": "24ab590711a9989838c6e3e608bfafb567afe562afbbc3840dd4b00471a832af"
+  },
+  "the-night-baker/audio/es/sentence-11.mp3": {
+    "source": "public/stories/the-night-baker/audio/es/sentence-11.mp3.b64",
+    "bytes": 49949,
+    "sha256": "0c5654561532f75b23220ae547dc4758c2a8a29593907474d0a5a1e9f3ab945e"
+  },
+  "the-night-baker/audio/fr/sentence-01.mp3": {
+    "source": "public/stories/the-night-baker/audio/fr/sentence-01.mp3.b64",
+    "bytes": 51505,
+    "sha256": "a5e82db271ffd08effc27090dbf1ea45d6b8f26aa01ff030efa0436f0130af18"
+  },
+  "the-night-baker/audio/fr/sentence-02.mp3": {
+    "source": "public/stories/the-night-baker/audio/fr/sentence-02.mp3.b64",
+    "bytes": 64993,
+    "sha256": "7da8c0a5965a7e9b88650e9a12241a9f1b078bf1634c7941ec0005ecf3b15dcc"
+  },
+  "the-night-baker/audio/fr/sentence-03.mp3": {
+    "source": "public/stories/the-night-baker/audio/fr/sentence-03.mp3.b64",
+    "bytes": 55396,
+    "sha256": "d6edca7be18985c3fb9959dce6229b14bd457acd4bc6bdaaa8601350de45ccd5"
+  },
+  "the-night-baker/audio/fr/sentence-04.mp3": {
+    "source": "public/stories/the-night-baker/audio/fr/sentence-04.mp3.b64",
+    "bytes": 59027,
+    "sha256": "70ac335e1183522e17316b77bf1f6d99dcaa6d9d8980c368cfa4b0f844ce1b37"
+  },
+  "the-night-baker/audio/fr/sentence-05.mp3": {
+    "source": "public/stories/the-night-baker/audio/fr/sentence-05.mp3.b64",
+    "bytes": 56693,
+    "sha256": "98415c4aebbfb2589304b4a62b2aceaf0a3bc2cc35511deb57e0f510afb32f2a"
+  },
+  "the-night-baker/audio/fr/sentence-06.mp3": {
+    "source": "public/stories/the-night-baker/audio/fr/sentence-06.mp3.b64",
+    "bytes": 56174,
+    "sha256": "c45176ce01566530e8522abc84e8ce8a0bd6d30cab90408553e0274b36feab98"
+  },
+  "the-night-baker/audio/fr/sentence-07.mp3": {
+    "source": "public/stories/the-night-baker/audio/fr/sentence-07.mp3.b64",
+    "bytes": 74070,
+    "sha256": "4b2ade584dffa27926394041de8df818177ad5063be6b075a3f6b2a9d980c794"
+  },
+  "the-night-baker/audio/fr/sentence-08.mp3": {
+    "source": "public/stories/the-night-baker/audio/fr/sentence-08.mp3.b64",
+    "bytes": 64474,
+    "sha256": "e71649f6a23a61686996fba43112119d72b46b9a9efcd690e0f72dd5ece6f4e1"
+  },
+  "the-night-baker/audio/fr/sentence-09.mp3": {
+    "source": "public/stories/the-night-baker/audio/fr/sentence-09.mp3.b64",
+    "bytes": 70699,
+    "sha256": "f8d6a8dc2455768bc85d3bf6351959f6a272474b411d921314a511b8bf18fe52"
+  },
+  "the-night-baker/audio/fr/sentence-10.mp3": {
+    "source": "public/stories/the-night-baker/audio/fr/sentence-10.mp3.b64",
+    "bytes": 50987,
+    "sha256": "18ad02e1549c18b30fa13565459e0ac2812c50c82eec8d352ba76750e70e487f"
+  },
+  "the-night-baker/audio/fr/sentence-11.mp3": {
+    "source": "public/stories/the-night-baker/audio/fr/sentence-11.mp3.b64",
+    "bytes": 46059,
+    "sha256": "ccf011f107ce946946d857cd92789e6df4d2ec220bbdc5ce663df446d69b890e"
+  },
+  "the-night-baker/audio/he/sentence-01.mp3": {
+    "source": "public/stories/the-night-baker/audio/he/sentence-01.mp3.b64",
+    "bytes": 62399,
+    "sha256": "8e4c02a8e653d9576c2a419137b5a38b1691e3fb6b0fa8a0ade3817fcdc4144a"
+  },
+  "the-night-baker/audio/he/sentence-02.mp3": {
+    "source": "public/stories/the-night-baker/audio/he/sentence-02.mp3.b64",
+    "bytes": 73552,
+    "sha256": "6ef86d22b56175353cafcfdfdfe510e914b7698e523e95fbf926e253d896602d"
+  },
+  "the-night-baker/audio/he/sentence-03.mp3": {
+    "source": "public/stories/the-night-baker/audio/he/sentence-03.mp3.b64",
+    "bytes": 60583,
+    "sha256": "dc5460ed10819d5d0ed3c9e74f1db0058abbb0b9eda7ef4e02662db7afc10239"
+  },
+  "the-night-baker/audio/he/sentence-04.mp3": {
+    "source": "public/stories/the-night-baker/audio/he/sentence-04.mp3.b64",
+    "bytes": 62139,
+    "sha256": "d1036b8d183be173483f0ee7aa4adcb738619d63419069261929564ff856f4b3"
+  },
+  "the-night-baker/audio/he/sentence-05.mp3": {
+    "source": "public/stories/the-night-baker/audio/he/sentence-05.mp3.b64",
+    "bytes": 59546,
+    "sha256": "5e6317eda93d3b40ccd3043a27d175ee7038465b10511ae6c58791ae3e11d392"
+  },
+  "the-night-baker/audio/he/sentence-06.mp3": {
+    "source": "public/stories/the-night-baker/audio/he/sentence-06.mp3.b64",
+    "bytes": 62139,
+    "sha256": "29ee1ebe34d684bced3699d741a6b4f8921231a149c920268483dcac3aeca01c"
+  },
+  "the-night-baker/audio/he/sentence-07.mp3": {
+    "source": "public/stories/the-night-baker/audio/he/sentence-07.mp3.b64",
+    "bytes": 70699,
+    "sha256": "7d5b6a4ead127f85d532653ea05378d521954a654d186c11858da3b034895b2a"
+  },
+  "the-night-baker/audio/he/sentence-08.mp3": {
+    "source": "public/stories/the-night-baker/audio/he/sentence-08.mp3.b64",
+    "bytes": 75108,
+    "sha256": "5fb076e3d261d96e7c99ec2b437d671bdcc4c1c4fd858d44278074a768ef6c85"
+  },
+  "the-night-baker/audio/he/sentence-09.mp3": {
+    "source": "public/stories/the-night-baker/audio/he/sentence-09.mp3.b64",
+    "bytes": 72514,
+    "sha256": "974d9adfe200faf2166acbbc7e4c6c76a7729a4339ba5c2cc40869fbde6d38c3"
+  },
+  "the-night-baker/audio/he/sentence-10.mp3": {
+    "source": "public/stories/the-night-baker/audio/he/sentence-10.mp3.b64",
+    "bytes": 65771,
+    "sha256": "b87232d154ada2e9b393f6d1a4640dad87f61fff4d97de4058ce5ab2c31836ed"
+  },
+  "the-night-baker/audio/he/sentence-11.mp3": {
+    "source": "public/stories/the-night-baker/audio/he/sentence-11.mp3.b64",
+    "bytes": 59546,
+    "sha256": "4291bc0a4f9c9fdb1472fcb0ba65c042fbe56851442c22a4b1b27848341650f8"
+  },
+  "davids-guest-1-hello/audio/en/page-01.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/en/page-01.mp3.b64",
+    "bytes": 71995,
+    "sha256": "8b7e50e71e8ae2973ace48cbb2f6ce511c9e3b7052c3e13ed6bec9f9b5d568f0"
+  },
+  "davids-guest-1-hello/audio/en/page-02.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/en/page-02.mp3.b64",
+    "bytes": 78739,
+    "sha256": "43637ba038a7442bb4e56c2dce8f9148e687a876f2524ed0ff609e425367c280"
+  },
+  "davids-guest-1-hello/audio/en/page-03.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/en/page-03.mp3.b64",
+    "bytes": 72903,
+    "sha256": "c2a65f3c7597acb601facc8e9410ffa6cbe5a892230ba51193b865c81078183c"
+  },
+  "davids-guest-1-hello/audio/en/page-04.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/en/page-04.mp3.b64",
+    "bytes": 60972,
+    "sha256": "bf098b4fa334c1f3963c4f9bf55769207099abdbbb79b138fed000b7a2907027"
+  },
+  "davids-guest-1-hello/audio/en/page-05.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/en/page-05.mp3.b64",
+    "bytes": 67197,
+    "sha256": "3250ebc05669acbc0fabe6bae83fad0c8f95ed76e88f8fff0ab84356bfa03ba7"
+  },
+  "davids-guest-1-hello/audio/en/page-06.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/en/page-06.mp3.b64",
+    "bytes": 82241,
+    "sha256": "ccb4fbb511e2cc3dabcb1643a1d6291d77d317c2167ab67932b121f6c17cc085"
+  },
+  "davids-guest-1-hello/audio/en/page-07.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/en/page-07.mp3.b64",
+    "bytes": 91189,
+    "sha256": "e3ed56ebb7b2ecc588d8b59cb8c017112a9b90114ea38fa1f2b7ff212db3bcfd"
+  },
+  "davids-guest-1-hello/audio/en/page-08.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/en/page-08.mp3.b64",
+    "bytes": 85353,
+    "sha256": "193d6bd404574889fd8e1374996020c0aaaa672ad787804c4b7c7351427cfc5e"
+  },
+  "davids-guest-1-hello/audio/es/page-01.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/es/page-01.mp3.b64",
+    "bytes": 76275,
+    "sha256": "13a92a02c9192610eb06002abf5d3347d891dafbbb2cde3a7784e72ada28f8ec"
+  },
+  "davids-guest-1-hello/audio/es/page-02.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/es/page-02.mp3.b64",
+    "bytes": 91189,
+    "sha256": "8254f90a4cab00cabc93a6a48134835b5d11246857fc0f07ad5bc0cb97bb6390"
+  },
+  "davids-guest-1-hello/audio/es/page-03.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/es/page-03.mp3.b64",
+    "bytes": 73163,
+    "sha256": "9a89eb4f9c095ebddaa345936dbf1fa82df2238983b25f5f7a26baa1db0828e2"
+  },
+  "davids-guest-1-hello/audio/es/page-04.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/es/page-04.mp3.b64",
+    "bytes": 69142,
+    "sha256": "bcd9eb111e4713b266820fc6ed0d3e6fceffb3a60e34be7853907a3c6dd99f6e"
+  },
+  "davids-guest-1-hello/audio/es/page-05.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/es/page-05.mp3.b64",
+    "bytes": 70050,
+    "sha256": "d1fef3194de9b7a40dd9bc227ccc39abb3211fd15b1ece725fd74e0917a64b43"
+  },
+  "davids-guest-1-hello/audio/es/page-06.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/es/page-06.mp3.b64",
+    "bytes": 89762,
+    "sha256": "3c79822e3a5835dbbaca07fb66962c11c671d0c5ebef2a10e9cc6bfcaabf5f70"
+  },
+  "davids-guest-1-hello/audio/es/page-07.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/es/page-07.mp3.b64",
+    "bytes": 88076,
+    "sha256": "a779c96cdef1170dab488fd9f9653e36accd250c1f5d2319d8b910dc24729e99"
+  },
+  "davids-guest-1-hello/audio/es/page-08.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/es/page-08.mp3.b64",
+    "bytes": 83926,
+    "sha256": "e0221bc3aef6bba1253407c1529a0f7fffcf49fa5c37b2c1afe61d6f2765e643"
+  },
+  "davids-guest-1-hello/audio/fr/page-01.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/fr/page-01.mp3.b64",
+    "bytes": 69791,
+    "sha256": "8587eba487fb720351b985135c93039552fce2f49047f845fc558354ab9e41cc"
+  },
+  "davids-guest-1-hello/audio/fr/page-02.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/fr/page-02.mp3.b64",
+    "bytes": 78739,
+    "sha256": "5aff802a2ca286aa398bfadb4929fed1f72fe3ccba4dfe033f60771e75d861b5"
+  },
+  "davids-guest-1-hello/audio/fr/page-03.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/fr/page-03.mp3.b64",
+    "bytes": 72385,
+    "sha256": "6f56902e82efa5ed610c82db88898f93223b10dd09a5bf894c43426531b59f70"
+  },
+  "davids-guest-1-hello/audio/fr/page-04.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/fr/page-04.mp3.b64",
+    "bytes": 65511,
+    "sha256": "638f80e25daf4b712963497033b4a4f34ae16072ee34452ca9e1013c6b3e0951"
+  },
+  "davids-guest-1-hello/audio/fr/page-05.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/fr/page-05.mp3.b64",
+    "bytes": 68364,
+    "sha256": "11691b6306f55abfaa8538339bdea25dc622254571a317da2895531ad2cfb611"
+  },
+  "davids-guest-1-hello/audio/fr/page-06.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/fr/page-06.mp3.b64",
+    "bytes": 85872,
+    "sha256": "943eea613f33f45ee6d972568ec94e610eb346cfd6761726dff2e034a088d2c8"
+  },
+  "davids-guest-1-hello/audio/fr/page-07.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/fr/page-07.mp3.b64",
+    "bytes": 95079,
+    "sha256": "879a1295783cf4cb03f4c8a2f4d7c2422a0ce04a2bc2d76d0fa7e80c020b7be1"
+  },
+  "davids-guest-1-hello/audio/fr/page-08.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/fr/page-08.mp3.b64",
+    "bytes": 96895,
+    "sha256": "f73e10e4564005755ca71bdecb75c187bddc6a56141d0b50a194b5f1ed92859e"
+  },
+  "davids-guest-1-hello/audio/he/page-01.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/he/page-01.mp3.b64",
+    "bytes": 75627,
+    "sha256": "f299be759b50b2cc114bce409e0f94da208f95ec0d10fc7796bfc07296b09fd3"
+  },
+  "davids-guest-1-hello/audio/he/page-02.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/he/page-02.mp3.b64",
+    "bytes": 77313,
+    "sha256": "a313f443ae1ac3fe0b4b0d9188eb7b47b7bc6e80e66e8706e20c386be27b5e19"
+  },
+  "davids-guest-1-hello/audio/he/page-03.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/he/page-03.mp3.b64",
+    "bytes": 69272,
+    "sha256": "c1e7692655d8123bd9c66cdf41574a86d9803f1c96f647cb8a865c7fc15ec79d"
+  },
+  "davids-guest-1-hello/audio/he/page-04.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/he/page-04.mp3.b64",
+    "bytes": 64474,
+    "sha256": "ca3c30bb278629a9de7dbdeb27b651e264263b7c8976d3d00fca742db14e96d7"
+  },
+  "davids-guest-1-hello/audio/he/page-05.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/he/page-05.mp3.b64",
+    "bytes": 64474,
+    "sha256": "b2ff379b21ccd7fa5249936d4fe59193ce27e6fdcfaedce8047e6bdcffe27788"
+  },
+  "davids-guest-1-hello/audio/he/page-06.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/he/page-06.mp3.b64",
+    "bytes": 79906,
+    "sha256": "97754636cd1e22ddd28217d2458632bac74d9f3b9d651247ce64c675a72b905a"
+  },
+  "davids-guest-1-hello/audio/he/page-07.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/he/page-07.mp3.b64",
+    "bytes": 102731,
+    "sha256": "1cc25c3236f8f2f90955efe197ff5c40dda21b8d25c0dff5f8809c8aa7a0e356"
+  },
+  "davids-guest-1-hello/audio/he/page-08.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/he/page-08.mp3.b64",
+    "bytes": 85612,
+    "sha256": "cf0d39c5af98e9c499022c9d5a494d7819649f78d9eccf45d250a10004319978"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p1-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p1-echo.mp3.b64",
+    "bytes": 27384,
+    "sha256": "5621547a3f951ba3c2ab93bf8d15e9cbfb16d9f63214e7cce9a665ad70a906ae"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p1-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p1-guest.mp3.b64",
+    "bytes": 13897,
+    "sha256": "3bf282bdce98290a758715a550f4a6940e2f3a8a467c0ee1992d460584d5e8e5"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p1-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p1-narrator.mp3.b64",
+    "bytes": 35814,
+    "sha256": "8a9784a1afe1f2f5cbcdf5d45d673a2c69372309740deb32f7c097ffa6c637f9"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p2-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p2-echo.mp3.b64",
+    "bytes": 29589,
+    "sha256": "d621aa2ceaceab0438ec6f550c30785beca22474bda5b169956d7f3a0b875250"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p2-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p2-guest.mp3.b64",
+    "bytes": 18825,
+    "sha256": "a06342844adb20ea6c91d2225f00a08dfd11f88cfeddefcace560c4a51042097"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p2-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p2-narrator.mp3.b64",
+    "bytes": 44502,
+    "sha256": "9facb44f88681bd2802e1c000f7e0ba2951c440facc69514b1fac31c0fbaf65c"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p3-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p3-echo.mp3.b64",
+    "bytes": 22197,
+    "sha256": "8accfd8872a3af75bc633a09263bdba2804af3caf7eabd44f2beff5abaa84780"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p3-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p3-guest.mp3.b64",
+    "bytes": 21548,
+    "sha256": "f8a25d0cab5f327efec7ec8e11ad531a6b912f25a2c9399d8b77b0c673cf3100"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p3-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p3-narrator.mp3.b64",
+    "bytes": 26865,
+    "sha256": "ff333750401f069eaa6048b65d6abd7977b4a6343635a8571ec9e7f4ca875ee6"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p4-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p4-echo.mp3.b64",
+    "bytes": 27773,
+    "sha256": "866c9fb49394850806cf69a69b7189c66811547a107be29dddc4c38af575ba2f"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p4-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p4-guest.mp3.b64",
+    "bytes": 15194,
+    "sha256": "a7e18135f2937c93269fa492e7c49b961456179237f56b2462f01b110a31d671"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p4-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p4-narrator.mp3.b64",
+    "bytes": 23494,
+    "sha256": "d70e132831dc036a31299afe535bfdeaf3f3a0fef89f49df84f033fbebbcc67c"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p5-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p5-echo.mp3.b64",
+    "bytes": 31664,
+    "sha256": "393359cf06ce3b24ef9ed05166e2903912bd8b14691a173915a4316c90432b5d"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p5-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p5-guest.mp3.b64",
+    "bytes": 25698,
+    "sha256": "fdb569172286c1ab242995a856a08350391a7b87b10e0c2a039253921ea546d3"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p5-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p5-narrator.mp3.b64",
+    "bytes": 28422,
+    "sha256": "fa647d9dd5b74bdf7bd1e3260a766dc93f7d742997e728473635fded61fa36f4"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p6-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p6-echo.mp3.b64",
+    "bytes": 37759,
+    "sha256": "4eaf9701258c6a5fab2ee6ffc3e65ff56c8d7d3158580ea94a07bb28e112995b"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p6-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p6-guest.mp3.b64",
+    "bytes": 30237,
+    "sha256": "3ebf29c38d6acda8f484b451d64db5025f8c246a33fc713425778f54f6877182"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p6-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p6-narrator.mp3.b64",
+    "bytes": 18306,
+    "sha256": "1cbadf12c35d011f6f46ab589712956dea7e0a53f2af765659cb8e6c46876be9"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p7-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p7-echo.mp3.b64",
+    "bytes": 34387,
+    "sha256": "54e29b3031cebef4a1ac528c19b2a1986e3e43cf02e99756b47cee8b8fea48b0"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p7-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p7-guest.mp3.b64",
+    "bytes": 45410,
+    "sha256": "6ae8634935ad955a2884a5efcd92e7d3343b7e7dd5179862bf5b27694df556da"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p7-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p7-narrator.mp3.b64",
+    "bytes": 31534,
+    "sha256": "c1b8887fadf1af87e76467b262cd5cf5d22874fc5fe1946e756b6f3ff99f2f6a"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p8-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p8-echo.mp3.b64",
+    "bytes": 33479,
+    "sha256": "60da8b611f9a50e72b35765e0c187a6dffbaf1d1a0efc54b8a4761052abfaf3f"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p8-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p8-guest.mp3.b64",
+    "bytes": 30367,
+    "sha256": "30c4cb1935786f79d28e3e19df871e29aaa9a8a4ba77f8ce0950393041162fc1"
+  },
+  "davids-guest-1-hello/audio/mixed/ar/p8-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/ar/p8-narrator.mp3.b64",
+    "bytes": 33350,
+    "sha256": "415878280e3db0401eea5d17cfb8d21ebff80b4b88ef304b07d9abf8870f48a1"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p1-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p1-echo.mp3.b64",
+    "bytes": 26606,
+    "sha256": "046059012858e5ee7a84bf337482491d7ab9ac8049e16d5f414c9aa5f4ee2a7d"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p1-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p1-guest.mp3.b64",
+    "bytes": 10914,
+    "sha256": "f78b7525860870e407f9d3406ffd0c8ef4085295f1e6e9ea7fdff929493ae8c8"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p1-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p1-narrator.mp3.b64",
+    "bytes": 34906,
+    "sha256": "226c9e13c6ee619e53a38e22a7b74b22b16ff0e74cd23027c5545c5c1307bf5c"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p2-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p2-echo.mp3.b64",
+    "bytes": 23105,
+    "sha256": "23bdce6203182dec8ebc311424a23b5385b9e0f516121e3774aff7a995b5b019"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p2-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p2-guest.mp3.b64",
+    "bytes": 10785,
+    "sha256": "994262073cacc3c0da9b87c4665faac18ba859b786b81590d96e38335c91079c"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p2-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p2-narrator.mp3.b64",
+    "bytes": 36721,
+    "sha256": "dd0822416d24f31b3cab03b831d33e264c3ac995e5f0c056080b52ca93a05e5d"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p3-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p3-echo.mp3.b64",
+    "bytes": 21808,
+    "sha256": "fff8129483d32928b1e926101970d359ae2e3ae32731c2c49649c9647df0d99e"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p3-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p3-guest.mp3.b64",
+    "bytes": 20381,
+    "sha256": "a91058b986c915bab619478bd5641c1600cfbac0366e7899ecbed54cf2cd0dae"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p3-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p3-narrator.mp3.b64",
+    "bytes": 23234,
+    "sha256": "2661bcbd84e778edfa159519d504bf105eca4f08360aa21216b5fe7449355881"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p4-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p4-echo.mp3.b64",
+    "bytes": 23753,
+    "sha256": "d326cf36ca07bb0933f71a7f9f33e997986ada35c531f026d96b6b99d0ab26d7"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p4-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p4-guest.mp3.b64",
+    "bytes": 12081,
+    "sha256": "9cd013c05edc7a4a03b7942fda7108a029ee008adf56932db1b8b74b1a8cf3c7"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p4-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p4-narrator.mp3.b64",
+    "bytes": 19862,
+    "sha256": "4a25de3c1d7c0cc6ab22adfb4b32c15144b2c46f1626b962dde06dbd14b5a0a4"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p5-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p5-echo.mp3.b64",
+    "bytes": 20511,
+    "sha256": "3ad1924ad8a0135a3bbfab91a53932e715eef9fcf07ac35e32b7e5523d891de5"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p5-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p5-guest.mp3.b64",
+    "bytes": 20251,
+    "sha256": "fa305d7b66e7b564eebfc24a3fae559d5f432baedfc0d3498bea18b401dd94e1"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p5-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p5-narrator.mp3.b64",
+    "bytes": 21159,
+    "sha256": "e0a7f06154e827661a5ff1f2aca941d1e838b4917f56dda40b505595c65b5d72"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p6-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p6-echo.mp3.b64",
+    "bytes": 30237,
+    "sha256": "55b38043a822de425c21d1e890c6d76ea85c9e55332d24b2fab604d4161b47e3"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p6-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p6-guest.mp3.b64",
+    "bytes": 27903,
+    "sha256": "2720a1ba0af0ebf6da3633e1c57a7431ece66934d6d0bc1dbd9af2cbc69404d2"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p6-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p6-narrator.mp3.b64",
+    "bytes": 17787,
+    "sha256": "99ea8500f7d5760cd612027ba532e35f0c1ed06b825c88af12d36135166ae63a"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p7-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p7-echo.mp3.b64",
+    "bytes": 30886,
+    "sha256": "009ac7f4187744a3471a386d0b5bf778d53b33ef83352593660b3b1a841ba330"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p7-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p7-guest.mp3.b64",
+    "bytes": 30367,
+    "sha256": "41d954dfdd72a12d8465123c61182e0ef08b32b200a1c52bddac1c06c3bec54a"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p7-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p7-narrator.mp3.b64",
+    "bytes": 22067,
+    "sha256": "dba42d02d5ce8c430a169e22eb084da2800bb78bb22796c6fd84b8d2de568fa6"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p8-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p8-echo.mp3.b64",
+    "bytes": 26347,
+    "sha256": "22f0da8577d605736d7c24c9b3dedf512ea5af0ea5276a7dccfa27b7e9b4343f"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p8-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p8-guest.mp3.b64",
+    "bytes": 22975,
+    "sha256": "5a762b497f216bf86483b8b8db15c5389eda6a4419ced878b9135b27fba59f1d"
+  },
+  "davids-guest-1-hello/audio/mixed/en/p8-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/en/p8-narrator.mp3.b64",
+    "bytes": 29718,
+    "sha256": "1b2456180967cd277b1ff7d676209ed61dd278e671bb178b324f7cb16566c324"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p1-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p1-echo.mp3.b64",
+    "bytes": 24142,
+    "sha256": "481d9fbf590f315f3b83b2b9dad273e08de475deb83a962470bab8d541094a88"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p1-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p1-guest.mp3.b64",
+    "bytes": 12989,
+    "sha256": "6277c3c7b9b5b35e8ad070cc397c02e608d3505c5d7a6e871de8c238a6977da9"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p1-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p1-narrator.mp3.b64",
+    "bytes": 32182,
+    "sha256": "61700b029f2b71a89a95bc69e5cc33a3e404e353763c715be0b558ef65adcf83"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p2-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p2-echo.mp3.b64",
+    "bytes": 23494,
+    "sha256": "c5e2be34786d9bbf2c35fc71907e5c1b494d889ffd9c04733b7fb74a3dad3da3"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p2-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p2-guest.mp3.b64",
+    "bytes": 12470,
+    "sha256": "3c3768da6de9eb5ddbb698bfb22e93d2f5f150415394d4d0b322d37429fd162e"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p2-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p2-narrator.mp3.b64",
+    "bytes": 37499,
+    "sha256": "405e44dbb3872a8f92b0cf5f6ee7a7e9665f5a9f096c823390e044c85dc5e45e"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p3-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p3-echo.mp3.b64",
+    "bytes": 22715,
+    "sha256": "c12e4325da3ff7047de110d17104f1367526158a453a0da681f4dd2c38d94027"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p3-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p3-guest.mp3.b64",
+    "bytes": 22456,
+    "sha256": "a5614bea03363c8d0c5f47fff56c8b9a40a8a03fce83670b66d698e1ff6f4570"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p3-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p3-narrator.mp3.b64",
+    "bytes": 26865,
+    "sha256": "7fa6b831d88eab927d82936f59d7bdec1ec99beaffecc2a309bd18e249f1060e"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p4-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p4-echo.mp3.b64",
+    "bytes": 26995,
+    "sha256": "7876a051283f2f3086c02bba442e4c236b0c25c4ff50d450d33f64633d4ce649"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p4-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p4-guest.mp3.b64",
+    "bytes": 16880,
+    "sha256": "c730fdba45227b3f28afeb31c0f582647eb2ce137fa3a7e1946ddc3901a5ec1c"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p4-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p4-narrator.mp3.b64",
+    "bytes": 21808,
+    "sha256": "820845766e37c6909b306e14e658a0f0d505b273eec17af70698b3a858205666"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p5-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p5-echo.mp3.b64",
+    "bytes": 29718,
+    "sha256": "878a67c1b0c939a523cb241e7a4fd3f6670d0c6741c54b7a20a21668259f1945"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p5-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p5-guest.mp3.b64",
+    "bytes": 19733,
+    "sha256": "7f63b6a6fa10d2aefdf2d3f5eff5eb0be94276d63b3a30e3c53369069d64568c"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p5-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p5-narrator.mp3.b64",
+    "bytes": 22067,
+    "sha256": "8c01ae061718e783c4b525e5fb577972f67eac21c45b177cfd7779384f3b13e0"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p6-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p6-echo.mp3.b64",
+    "bytes": 33220,
+    "sha256": "0099a35b1180215412985e0d2a4bc1b9fc9abdf774974821aee6064e6eae1bde"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p6-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p6-guest.mp3.b64",
+    "bytes": 25698,
+    "sha256": "6a8a91aef6b67ad54527fb6ee71f041c0e6275ea402ca4ba0c309037bbc70a19"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p6-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p6-narrator.mp3.b64",
+    "bytes": 17528,
+    "sha256": "8c56b999e7cf851d5417af96d6b1b1d1173211155581f4619dbb9b95e17a1dec"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p7-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p7-echo.mp3.b64",
+    "bytes": 27125,
+    "sha256": "623a29e721bd8f85681db7647f49bc01df3ff58852e483a685666d70a5b74bbe"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p7-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p7-guest.mp3.b64",
+    "bytes": 42557,
+    "sha256": "dd76f37d07981ac97add9a7fb36eca9aa97a8e1721f79ae79e8719dd48e84f63"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p7-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p7-narrator.mp3.b64",
+    "bytes": 24272,
+    "sha256": "3ded134b68ec6b78cda8855ac2604159a2a52f3e5e8e59263a9d4d3abe906314"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p8-echo.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p8-echo.mp3.b64",
+    "bytes": 28551,
+    "sha256": "9b5ffee2b01ffd07f5a3dcd083013448d02734465d643db297c082dbdfb11349"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p8-guest.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p8-guest.mp3.b64",
+    "bytes": 26606,
+    "sha256": "cdea8e5be3c321a5527440b8026975d11059a7345bf240db81a9cda7fdba9ed7"
+  },
+  "davids-guest-1-hello/audio/mixed/he/p8-narrator.mp3": {
+    "source": "public/stories/davids-guest-1-hello/audio/mixed/he/p8-narrator.mp3.b64",
+    "bytes": 32053,
+    "sha256": "0b573ad9ec2c1ddba1cd30c7b2a9f3e4b34e6a312988f3e9f337e1901a4c088d"
+  },
+  "davids-guest-1-hello/cover.svg": {
+    "source": "public/stories/davids-guest-1-hello/cover.svg",
+    "bytes": 8474,
+    "sha256": "027e6f6e7698f92afa281f68b6299ae1e193162e98a3273ae8e091ab2d7a0e1d"
+  },
+  "davids-guest-1-hello/page-01.svg": {
+    "source": "public/stories/davids-guest-1-hello/page-01.svg",
+    "bytes": 8253,
+    "sha256": "15125d50a69991998657a28e66c1347e713e271d3c68b2d3ec0ac5d43cdd560e"
+  },
+  "davids-guest-1-hello/page-02.svg": {
+    "source": "public/stories/davids-guest-1-hello/page-02.svg",
+    "bytes": 8722,
+    "sha256": "8e1afe505e5ff2c9976a1a93e62954d512d5eb6e2b7d08dc143b58420b0615b7"
+  },
+  "davids-guest-1-hello/page-03.svg": {
+    "source": "public/stories/davids-guest-1-hello/page-03.svg",
+    "bytes": 8805,
+    "sha256": "1dae6e5b44281e2a9e8b174368bc48add2bedffb2243665cc5dffa10c96acf27"
+  },
+  "davids-guest-1-hello/page-04.svg": {
+    "source": "public/stories/davids-guest-1-hello/page-04.svg",
+    "bytes": 9008,
+    "sha256": "4a1e8ebceb6e8608915dd81543e37c8bc15c354eeae9a61054526ae52d6c06c9"
+  },
+  "davids-guest-1-hello/page-05.svg": {
+    "source": "public/stories/davids-guest-1-hello/page-05.svg",
+    "bytes": 6409,
+    "sha256": "1168f63c1149e529cf5dce6f834881648933350bc0db4b785ffd650006e4e57a"
+  },
+  "davids-guest-1-hello/page-06.svg": {
+    "source": "public/stories/davids-guest-1-hello/page-06.svg",
+    "bytes": 6916,
+    "sha256": "f7df68d29e1177f6babb2e11323a01a4d87a2f1a3ac5759c274f01c6bd0d20fc"
+  },
+  "davids-guest-1-hello/page-07.svg": {
+    "source": "public/stories/davids-guest-1-hello/page-07.svg",
+    "bytes": 9017,
+    "sha256": "8f68ea43a2ca1fdf31fccb92e0832a226b01383933a40530a19687326dd2881c"
+  },
+  "davids-guest-1-hello/page-08.svg": {
+    "source": "public/stories/davids-guest-1-hello/page-08.svg",
+    "bytes": 8812,
+    "sha256": "54856220e80b72d0d6a6de75310b2c73a16f49f6645668ac23899c283c0d1042"
+  },
+  "davids-guest-2-market/audio/en/page-01.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/en/page-01.mp3.b64",
+    "bytes": 83278,
+    "sha256": "1b7451f540a79dbf8d733a5169cbacafe58aa2b6179a17b480d0da7ce5a42bc7"
+  },
+  "davids-guest-2-market/audio/en/page-02.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/en/page-02.mp3.b64",
+    "bytes": 78869,
+    "sha256": "fe92be0eebc4e616129f7b04d65c300f3fecaa6a453fde53af286a7a6831bf64"
+  },
+  "davids-guest-2-market/audio/en/page-03.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/en/page-03.mp3.b64",
+    "bytes": 71217,
+    "sha256": "0e7500df1006e022d0e4126d00e6050b98f59362b5202959af8cb5b982f2dabc"
+  },
+  "davids-guest-2-market/audio/en/page-04.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/en/page-04.mp3.b64",
+    "bytes": 83537,
+    "sha256": "76be9872a5909317a2bacb6a4742636b13ec85065c517d499fb887435bf1db62"
+  },
+  "davids-guest-2-market/audio/en/page-05.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/en/page-05.mp3.b64",
+    "bytes": 68105,
+    "sha256": "33c95503481af99bdb37dab2fd414185c67429ca576ef49b464a487d053f6c04"
+  },
+  "davids-guest-2-market/audio/en/page-06.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/en/page-06.mp3.b64",
+    "bytes": 88336,
+    "sha256": "f577d3ad75e3f07b8a42181ffe3ea0dea24477633a82d7fa689cd7b432aaa9e9"
+  },
+  "davids-guest-2-market/audio/en/page-07.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/en/page-07.mp3.b64",
+    "bytes": 74849,
+    "sha256": "0be069c402fa5c379491699587e73e04b20dfd2d47c1bc548ccb8431f4757101"
+  },
+  "davids-guest-2-market/audio/en/page-08.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/en/page-08.mp3.b64",
+    "bytes": 69531,
+    "sha256": "3abe9467d1a1c107d1466e58bf1476c6c9fb9dbdb8995a9c022cd1e757b827ca"
+  },
+  "davids-guest-2-market/audio/es/page-01.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/es/page-01.mp3.b64",
+    "bytes": 82111,
+    "sha256": "a570a17ea9610558b5ac066021da62e915ff0cc92b93996120c71df4720dcd98"
+  },
+  "davids-guest-2-market/audio/es/page-02.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/es/page-02.mp3.b64",
+    "bytes": 88725,
+    "sha256": "c7be391ca552beb83f00b4d647b7a472764956e715f32fc11cc5ff20182ef19e"
+  },
+  "davids-guest-2-market/audio/es/page-03.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/es/page-03.mp3.b64",
+    "bytes": 83019,
+    "sha256": "e06ab9521115fe35dff0e209d657016de0e49657f05f9a5462bd4a9bc8297a57"
+  },
+  "davids-guest-2-market/audio/es/page-04.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/es/page-04.mp3.b64",
+    "bytes": 91837,
+    "sha256": "c56e8c2fb02eda468519eb20c96559438ece4478beac592e7c5b87cdfa506694"
+  },
+  "davids-guest-2-market/audio/es/page-05.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/es/page-05.mp3.b64",
+    "bytes": 69531,
+    "sha256": "4fbf854c64c4f748016102d0f417bce5899b2418cab1230b6985d53baa34e6c6"
+  },
+  "davids-guest-2-market/audio/es/page-06.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/es/page-06.mp3.b64",
+    "bytes": 96765,
+    "sha256": "6aec816fb5d2f0ba4a9f97d94ac71e7a2b7ab968e6f6894a80ce030270c298dc"
+  },
+  "davids-guest-2-market/audio/es/page-07.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/es/page-07.mp3.b64",
+    "bytes": 87817,
+    "sha256": "0736ce1b5d7df6eb8c1251b86a1292e4c1013bb3fdd4c50fd5d901c7121cd71e"
+  },
+  "davids-guest-2-market/audio/es/page-08.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/es/page-08.mp3.b64",
+    "bytes": 82111,
+    "sha256": "37b4d1a2b4ea31dceeee283fe3175222aa4838fcb8a1171e0c2d1e7c22b7d1d1"
+  },
+  "davids-guest-2-market/audio/fr/page-01.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/fr/page-01.mp3.b64",
+    "bytes": 82500,
+    "sha256": "190d21b187678b01dc6e82c940e78bb15ff95ceb27b0b081f405ff020226aa08"
+  },
+  "davids-guest-2-market/audio/fr/page-02.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/fr/page-02.mp3.b64",
+    "bytes": 77053,
+    "sha256": "58d637830ca0d2bf14aeb564b00426e8aa188b080a529157e60d0ce0f33eac0a"
+  },
+  "davids-guest-2-market/audio/fr/page-03.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/fr/page-03.mp3.b64",
+    "bytes": 87817,
+    "sha256": "ce80c2e3d2fd9224769d79cf098053b6d38ea1cf490b5f4e592c10858e6ddb61"
+  },
+  "davids-guest-2-market/audio/fr/page-04.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/fr/page-04.mp3.b64",
+    "bytes": 88984,
+    "sha256": "68dd6172ae012c314b68134b88dbeb292a41da8cae7c155f4ddd9ef9a4fa63e7"
+  },
+  "davids-guest-2-market/audio/fr/page-05.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/fr/page-05.mp3.b64",
+    "bytes": 77053,
+    "sha256": "37d85881cea2e15ba8f02b386007ece0f6da7651563ef00b0f6b0b09c93741b4"
+  },
+  "davids-guest-2-market/audio/fr/page-06.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/fr/page-06.mp3.b64",
+    "bytes": 84186,
+    "sha256": "20a076e6bbf1ca3b716d8b58c974f2b45b1beeb69c0074ed8c2234923cac53c5"
+  },
+  "davids-guest-2-market/audio/fr/page-07.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/fr/page-07.mp3.b64",
+    "bytes": 91189,
+    "sha256": "566bc61cf6dd26d8655557fa5fc83faf0af400fae686f3063a594aeb872a8da6"
+  },
+  "davids-guest-2-market/audio/fr/page-08.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/fr/page-08.mp3.b64",
+    "bytes": 73941,
+    "sha256": "2930e07d5d9d7b3a1218fb339379ba5ea67e911e13f86dfb1d7e562392c8c6af"
+  },
+  "davids-guest-2-market/audio/he/page-01.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/he/page-01.mp3.b64",
+    "bytes": 77442,
+    "sha256": "c150ef8e2a1c2b99ef98251237afc1cd8756c01335072951a20ccde5a77461fb"
+  },
+  "davids-guest-2-market/audio/he/page-02.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/he/page-02.mp3.b64",
+    "bytes": 78869,
+    "sha256": "d34b6eb02b31790d6e9fed63dd073d6bafbb9adb96df4fc2663dffb98c975950"
+  },
+  "davids-guest-2-market/audio/he/page-03.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/he/page-03.mp3.b64",
+    "bytes": 74070,
+    "sha256": "af9dea8b4fbfe2855e8530c7ccc69d49f8cd1b8efcc3581e39f31e586f34caa5"
+  },
+  "davids-guest-2-market/audio/he/page-04.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/he/page-04.mp3.b64",
+    "bytes": 85612,
+    "sha256": "b57af54e253e8fd726597d83d8e3b645200ac196d9af3074fc54660888a6e609"
+  },
+  "davids-guest-2-market/audio/he/page-05.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/he/page-05.mp3.b64",
+    "bytes": 69531,
+    "sha256": "f957b58a531630468425134b5aee98bff146236974f8dc52f1379a4fdaa879c2"
+  },
+  "davids-guest-2-market/audio/he/page-06.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/he/page-06.mp3.b64",
+    "bytes": 87558,
+    "sha256": "104ed202bddcda122ef186bca99ced2c745b0d7934fbec5005629f6cd038ea98"
+  },
+  "davids-guest-2-market/audio/he/page-07.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/he/page-07.mp3.b64",
+    "bytes": 77702,
+    "sha256": "89347554c2ae69132778662f89088e5db6c637ae64fcace14de4dbcffb0f4ed2"
+  },
+  "davids-guest-2-market/audio/he/page-08.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/he/page-08.mp3.b64",
+    "bytes": 72255,
+    "sha256": "e61cb8c1c5a438e024d87338609b5a8f0a09e7d597738c478687696d61509cd6"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p1-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p1-echo.mp3.b64",
+    "bytes": 29718,
+    "sha256": "bd9e41ddc08311a8d2143673907dbc10a02345efa2091830a624f3e9197e5fad"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p1-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p1-guest.mp3.b64",
+    "bytes": 25958,
+    "sha256": "816a8b254e058611cca4ccb4d9ec3567d8e92db7d81def127806858607ce21b1"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p1-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p1-narrator.mp3.b64",
+    "bytes": 44373,
+    "sha256": "f5891235f7f77231ed676b683cf673ff6e3fb7df4f4ec9d4616551d497d67a58"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p2-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p2-echo.mp3.b64",
+    "bytes": 36462,
+    "sha256": "2a0f5ab03042e7068b17b35b5d0e85d82e1e3c962180c6b0ea8fd9a13bfe6a06"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p2-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p2-guest.mp3.b64",
+    "bytes": 27643,
+    "sha256": "3ee29e2b4780423efe2cf8b0ca96275f052760e183d1ea19456b8698271e0314"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p2-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p2-narrator.mp3.b64",
+    "bytes": 26736,
+    "sha256": "f7229a89e0ab2a2fa1651f4b4fa5aa060e1c206ad084bc24dc5488bac8b88ace"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p3-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p3-echo.mp3.b64",
+    "bytes": 30367,
+    "sha256": "38a4b35b28a4e0059b20292b0291233b92b7362251c3561b74e545f2ebe489b9"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p3-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p3-guest.mp3.b64",
+    "bytes": 26217,
+    "sha256": "c5e33c457a9f3964e9f972e24c2271625a43732a15e742c9b36c53cd55dd287f"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p3-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p3-narrator.mp3.b64",
+    "bytes": 26865,
+    "sha256": "d3297e94fe056fcb42f3ad42c91b1688e32816482ed1031de8c47efd8d4b9bdc"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p4-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p4-echo.mp3.b64",
+    "bytes": 38407,
+    "sha256": "651a782ab52991cac7f722832115d6f2836b512423552f1bf00ff1a0d6c7bd5e"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p4-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p4-guest.mp3.b64",
+    "bytes": 36592,
+    "sha256": "0a4dd92ecd905a0b0a1d7b16e5ae80e3547580d933f5168c9f584d0589293ba2"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p4-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p4-narrator.mp3.b64",
+    "bytes": 26865,
+    "sha256": "2ea09d3426ddd488e578519b80c6959073906d368ecca2ac70dc5a1ab5bce485"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p5-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p5-echo.mp3.b64",
+    "bytes": 29589,
+    "sha256": "13ea1ab5e19f9015fc753e4d9bda2915029d327561212c61d717ea54f655e131"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p5-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p5-guest.mp3.b64",
+    "bytes": 26736,
+    "sha256": "82a3163f8fdfca18cb867691f6e77627d3ab5acf99c5e15ea479a45dc2c33e98"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p5-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p5-narrator.mp3.b64",
+    "bytes": 30237,
+    "sha256": "e344ebec8231205a27514c66f20c183f35eebdd4f7647d7cbddc9db1634ebf19"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p6-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p6-echo.mp3.b64",
+    "bytes": 31793,
+    "sha256": "4142fd06a9e01499eb2cd8c07026d727d0f85692cd4da1a78a680b1480f9a979"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p6-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p6-guest.mp3.b64",
+    "bytes": 41131,
+    "sha256": "86d918d01053aa2c6e15861579281e46e3c8f05a17a5eb025fc711d104430d95"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p6-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p6-narrator.mp3.b64",
+    "bytes": 37110,
+    "sha256": "ce964548ca76243dc0e38951b6ff09b20411ce36e7ff970003bd0645e9617668"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p7-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p7-echo.mp3.b64",
+    "bytes": 30237,
+    "sha256": "fb27a1d821439067adc1c6133c547c9677f12e1c80bfab10244c0616d58ffc4a"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p7-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p7-guest.mp3.b64",
+    "bytes": 30107,
+    "sha256": "c5b29434c1ad3d75aee981519b733c5848b9029fee0060eada0973de2de1f7cd"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p7-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p7-narrator.mp3.b64",
+    "bytes": 31145,
+    "sha256": "34e39264e46f1546ec42c66bc5a13190134be6c6e43663125628367ccc0235a0"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p8-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p8-echo.mp3.b64",
+    "bytes": 31145,
+    "sha256": "1f836307367c8aea1af93d17f9c423a7671ea9d0e43d59760c5310903a8b2f81"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p8-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p8-guest.mp3.b64",
+    "bytes": 19214,
+    "sha256": "5934a36d8b48ef443c0e5ad4180f7723abcaa49425f38903aa8d04d4b8e9173f"
+  },
+  "davids-guest-2-market/audio/mixed/ar/p8-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/ar/p8-narrator.mp3.b64",
+    "bytes": 30756,
+    "sha256": "1504befda92906ef45b0c34365ad2714821dd7413674778c2d7bdbfdf65f2231"
+  },
+  "davids-guest-2-market/audio/mixed/en/p1-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p1-echo.mp3.b64",
+    "bytes": 23234,
+    "sha256": "140303e6833739b5b171680d8a42c37b13023f7b4262e6fcd6f0d9543e2d3b2e"
+  },
+  "davids-guest-2-market/audio/mixed/en/p1-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p1-guest.mp3.b64",
+    "bytes": 20900,
+    "sha256": "b8e13daef852f9e0ecaeeb30e613bf306a3d98419b897f7e538c9edf05b2bbcb"
+  },
+  "davids-guest-2-market/audio/mixed/en/p1-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p1-narrator.mp3.b64",
+    "bytes": 35165,
+    "sha256": "ac6d3d1f280127717702ad9d39448065b533b5e8eeec5f3d472022cbca5a3b2a"
+  },
+  "davids-guest-2-market/audio/mixed/en/p2-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p2-echo.mp3.b64",
+    "bytes": 28292,
+    "sha256": "6ac4f256c5d4f78c9792f1fecb51e749cd9f5f4076c2470192f1094eb9dc4839"
+  },
+  "davids-guest-2-market/audio/mixed/en/p2-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p2-guest.mp3.b64",
+    "bytes": 25698,
+    "sha256": "2e5ab7689a23726cff0f538197cbad1f592ab50295ef940eb7e383beae35dffb"
+  },
+  "davids-guest-2-market/audio/mixed/en/p2-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p2-narrator.mp3.b64",
+    "bytes": 25439,
+    "sha256": "938c77334e16f38baeb5de7a27853e1a77b2b81864a35e083ec7025966ab914c"
+  },
+  "davids-guest-2-market/audio/mixed/en/p3-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p3-echo.mp3.b64",
+    "bytes": 29718,
+    "sha256": "295a74c32ec4f0bb2e4d52bc5eec42aabaf5f417e660334db8b91bf6e6c87de8"
+  },
+  "davids-guest-2-market/audio/mixed/en/p3-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p3-guest.mp3.b64",
+    "bytes": 18566,
+    "sha256": "94d768f2607a147a9940030928eeb75d2cd2a7d5f28be6c0b14d61e4dc2d9dc0"
+  },
+  "davids-guest-2-market/audio/mixed/en/p3-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p3-narrator.mp3.b64",
+    "bytes": 23623,
+    "sha256": "e946e0ac38d0279a82f4cd012e4be815a00564adf0086c8d9dc555fbf3fa6b4e"
+  },
+  "davids-guest-2-market/audio/mixed/en/p4-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p4-echo.mp3.b64",
+    "bytes": 29848,
+    "sha256": "ecbb56d365c04806841e5799fe542bb256f4da6a891dabe88a79ff83ebe865db"
+  },
+  "davids-guest-2-market/audio/mixed/en/p4-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p4-guest.mp3.b64",
+    "bytes": 23623,
+    "sha256": "056c94645cf53700bc4b1c8e07c6e27a97fa095bb612c6e5e84376305d2882e2"
+  },
+  "davids-guest-2-market/audio/mixed/en/p4-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p4-narrator.mp3.b64",
+    "bytes": 21419,
+    "sha256": "c3470dcd3511af5f925838943b172157252235e3f338fd6836db13fc8d49e7a4"
+  },
+  "davids-guest-2-market/audio/mixed/en/p5-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p5-echo.mp3.b64",
+    "bytes": 22067,
+    "sha256": "90d43971bd35c3012c91943f4b4b140a023f16c24b1d985f67e69462770cbe9e"
+  },
+  "davids-guest-2-market/audio/mixed/en/p5-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p5-guest.mp3.b64",
+    "bytes": 26865,
+    "sha256": "2cb11b46bafcf5581a4437ebd819889dd8a6d8a9cb652eea17bfdc3566178186"
+  },
+  "davids-guest-2-market/audio/mixed/en/p5-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p5-narrator.mp3.b64",
+    "bytes": 24401,
+    "sha256": "892d0e267605f07b8260adfecc81799869afd854ab30d1e17f564ee9eb7bd3df"
+  },
+  "davids-guest-2-market/audio/mixed/en/p6-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p6-echo.mp3.b64",
+    "bytes": 26476,
+    "sha256": "7db480f128453ee3c593a09a608d59a7db502c6da3d5e539b6ad1e121fc3f0dc"
+  },
+  "davids-guest-2-market/audio/mixed/en/p6-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p6-guest.mp3.b64",
+    "bytes": 28811,
+    "sha256": "fa028827727b7f7771c21e47591dcbf0e3de24ddb19b0a0874b703c475d94497"
+  },
+  "davids-guest-2-market/audio/mixed/en/p6-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p6-narrator.mp3.b64",
+    "bytes": 26606,
+    "sha256": "fcb196bf114d4c965e65c98ee8a3ecfe7b867f624519624e4a9bf93654b30d5b"
+  },
+  "davids-guest-2-market/audio/mixed/en/p7-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p7-echo.mp3.b64",
+    "bytes": 22586,
+    "sha256": "72cf6904f9e8044ab68bde8fea9d2b2014df5550687e0945f6b026b6a48eaad4"
+  },
+  "davids-guest-2-market/audio/mixed/en/p7-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p7-guest.mp3.b64",
+    "bytes": 21678,
+    "sha256": "8529d7d8734124cdc9e3443819ee83e832a199cde25556ace1e7e67018bab0bb"
+  },
+  "davids-guest-2-market/audio/mixed/en/p7-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p7-narrator.mp3.b64",
+    "bytes": 26606,
+    "sha256": "fd2b70bccc72c758aca82756513f15f4e5b3b88b6b27b2ab9b23d587b3696346"
+  },
+  "davids-guest-2-market/audio/mixed/en/p8-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p8-echo.mp3.b64",
+    "bytes": 27254,
+    "sha256": "68514911785e9b0bbb64b091973c5771a912af85172db5788aded9fc8730d346"
+  },
+  "davids-guest-2-market/audio/mixed/en/p8-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p8-guest.mp3.b64",
+    "bytes": 16620,
+    "sha256": "0e0e0e95e83500ef41d7f67f2bfde113c6aedc3247cb384b1282654859ef61a6"
+  },
+  "davids-guest-2-market/audio/mixed/en/p8-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/en/p8-narrator.mp3.b64",
+    "bytes": 23105,
+    "sha256": "809d5c7f2269b3c5af66b099dceffa43ed308e5592c67aa8dc9cb56282d19903"
+  },
+  "davids-guest-2-market/audio/mixed/he/p1-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p1-echo.mp3.b64",
+    "bytes": 26995,
+    "sha256": "80be6a7e7a6321e3e29af51a6302113ef8a29184bfc61cc48356e8e929bb8f5c"
+  },
+  "davids-guest-2-market/audio/mixed/he/p1-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p1-guest.mp3.b64",
+    "bytes": 19992,
+    "sha256": "e106ee0612c4f95f7ee6f5af22c847e3cc34a9c48f506ee4f6bc8a57eab427da"
+  },
+  "davids-guest-2-market/audio/mixed/he/p1-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p1-narrator.mp3.b64",
+    "bytes": 38148,
+    "sha256": "51f863ec8a38d05190af48678cf24f95a895d73248e6b7d1453124a206ddebc7"
+  },
+  "davids-guest-2-market/audio/mixed/he/p2-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p2-echo.mp3.b64",
+    "bytes": 31664,
+    "sha256": "2af0905ed6828e1969b0300529f7de9c95a6968b4b901bb7bddf572564274075"
+  },
+  "davids-guest-2-market/audio/mixed/he/p2-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p2-guest.mp3.b64",
+    "bytes": 25309,
+    "sha256": "996539ebc52906afd571cabb2fae933552532e807586cf347730266dda451548"
+  },
+  "davids-guest-2-market/audio/mixed/he/p2-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p2-narrator.mp3.b64",
+    "bytes": 24790,
+    "sha256": "0164949bb1fa05a411b225c5f6d1504d47921be28d6d901440d3d626334ea77c"
+  },
+  "davids-guest-2-market/audio/mixed/he/p3-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p3-echo.mp3.b64",
+    "bytes": 31664,
+    "sha256": "5fed53ab0734e58d93b3e7d124a1386121612f762286da4aa52f54436a2e86ae"
+  },
+  "davids-guest-2-market/audio/mixed/he/p3-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p3-guest.mp3.b64",
+    "bytes": 21159,
+    "sha256": "a58abaa0e3b0030c3093705da1d663c980af53ae276a7c906631e485eef8d8f7"
+  },
+  "davids-guest-2-market/audio/mixed/he/p3-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p3-narrator.mp3.b64",
+    "bytes": 26736,
+    "sha256": "6434ac5b75582ed5e74ae16e179b2d6b5e33ea7134b383ec935246e72eeb8fae"
+  },
+  "davids-guest-2-market/audio/mixed/he/p4-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p4-echo.mp3.b64",
+    "bytes": 34906,
+    "sha256": "907846cfd2b67fd0203db848f6ea94a89927cb00b3bb0ad7f18ee2c954f7b6ff"
+  },
+  "davids-guest-2-market/audio/mixed/he/p4-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p4-guest.mp3.b64",
+    "bytes": 27125,
+    "sha256": "c1bb40ef3e02529a05b418e0b3454c6a415b54f859878c098afdabfe048e3bf8"
+  },
+  "davids-guest-2-market/audio/mixed/he/p4-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p4-narrator.mp3.b64",
+    "bytes": 27125,
+    "sha256": "20d69b9a46b49d4072734eb09f602f8625ff7a4cf7616f4903c1eea88d968f30"
+  },
+  "davids-guest-2-market/audio/mixed/he/p5-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p5-echo.mp3.b64",
+    "bytes": 24012,
+    "sha256": "b408ef6f0a6f0c3b5a38307437e0630c3dea1b016feb94d57503b59b2cd6ca6f"
+  },
+  "davids-guest-2-market/audio/mixed/he/p5-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p5-guest.mp3.b64",
+    "bytes": 22586,
+    "sha256": "7aa3916d3f3f79abc374c5772e223211151223af8a4e7527d9907cb6162b27ce"
+  },
+  "davids-guest-2-market/audio/mixed/he/p5-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p5-narrator.mp3.b64",
+    "bytes": 25569,
+    "sha256": "a6f2000dda5eb90eaf3b41a0fd67b9f9fc33670389c43a5e34e131a466efc581"
+  },
+  "davids-guest-2-market/audio/mixed/he/p6-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p6-echo.mp3.b64",
+    "bytes": 29848,
+    "sha256": "03b6bca8231e49e5650cd61c911422c01cbce4141d0df142430e5c743242eb50"
+  },
+  "davids-guest-2-market/audio/mixed/he/p6-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p6-guest.mp3.b64",
+    "bytes": 31015,
+    "sha256": "45a4988b9bfc7abca153b727de3faa6191ff67ba8157300cb4dd7ba2648efbaf"
+  },
+  "davids-guest-2-market/audio/mixed/he/p6-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p6-narrator.mp3.b64",
+    "bytes": 33739,
+    "sha256": "607846257e89a4dbc3ff2773bd3883add9e4ac13bc34a6feaf9fc1df6d07861b"
+  },
+  "davids-guest-2-market/audio/mixed/he/p7-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p7-echo.mp3.b64",
+    "bytes": 27125,
+    "sha256": "979b400974987298c1997464d2d5087347e8c9fb6ed4553e32e36e25451dff83"
+  },
+  "davids-guest-2-market/audio/mixed/he/p7-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p7-guest.mp3.b64",
+    "bytes": 27125,
+    "sha256": "365b108194d329ddfb37d9ba1c3dd655dd433a5bb1218407bc337036fd80d2e2"
+  },
+  "davids-guest-2-market/audio/mixed/he/p7-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p7-narrator.mp3.b64",
+    "bytes": 31664,
+    "sha256": "17eac23c5e12dbe959d0442c7bb7a6fc098831600dfe37d2b429bc32d97ff33c"
+  },
+  "davids-guest-2-market/audio/mixed/he/p8-echo.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p8-echo.mp3.b64",
+    "bytes": 28940,
+    "sha256": "43685d60f992e4cad84661defaaee4d17d28d83a5fab280060361e8e5373f6e2"
+  },
+  "davids-guest-2-market/audio/mixed/he/p8-guest.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p8-guest.mp3.b64",
+    "bytes": 19473,
+    "sha256": "62b58c2e5e90fb2095fde086849fe53d1f2d10535e3f9a6eb62c5615fd6c33f8"
+  },
+  "davids-guest-2-market/audio/mixed/he/p8-narrator.mp3": {
+    "source": "public/stories/davids-guest-2-market/audio/mixed/he/p8-narrator.mp3.b64",
+    "bytes": 28162,
+    "sha256": "947bdd7b8efb936e491f4daa7dee81fad5694a45cba507fff4f5121591e9431f"
+  },
+  "davids-guest-2-market/cover.svg": {
+    "source": "public/stories/davids-guest-2-market/cover.svg",
+    "bytes": 10097,
+    "sha256": "3d7eeaa7ffe4c7bb97d5ed5e7021a1733b0bf9ab559abb7127e92a8f8607adfa"
+  },
+  "davids-guest-2-market/page-01.svg": {
+    "source": "public/stories/davids-guest-2-market/page-01.svg",
+    "bytes": 9144,
+    "sha256": "bed487ef27db7bd439dd5d3d59d390378c4fca8a8a99171ecc9b4e7e389b6e83"
+  },
+  "davids-guest-2-market/page-02.svg": {
+    "source": "public/stories/davids-guest-2-market/page-02.svg",
+    "bytes": 11692,
+    "sha256": "e67c094e4299f076918538b88f553e278df367ed599982240a9817cc6e50ca3b"
+  },
+  "davids-guest-2-market/page-03.svg": {
+    "source": "public/stories/davids-guest-2-market/page-03.svg",
+    "bytes": 9959,
+    "sha256": "9f3195d41338072f1eed995ca9666adae18e6ca2ef4b9dca54e55514a1a98133"
+  },
+  "davids-guest-2-market/page-04.svg": {
+    "source": "public/stories/davids-guest-2-market/page-04.svg",
+    "bytes": 7994,
+    "sha256": "5c50282494918bcf5b5360279af4982ce0411bed257764ab3b707322265a21d0"
+  },
+  "davids-guest-2-market/page-05.svg": {
+    "source": "public/stories/davids-guest-2-market/page-05.svg",
+    "bytes": 8566,
+    "sha256": "c0c6914ea45aa02fe9a8fab0fb18a67809b1ea8403739ad343bc81193facce61"
+  },
+  "davids-guest-2-market/page-06.svg": {
+    "source": "public/stories/davids-guest-2-market/page-06.svg",
+    "bytes": 7005,
+    "sha256": "97c984625be2cc2a201251aec9783bab714eaacd8238af8ba1d176a643eb8308"
+  },
+  "davids-guest-2-market/page-07.svg": {
+    "source": "public/stories/davids-guest-2-market/page-07.svg",
+    "bytes": 6936,
+    "sha256": "b9db5bde4ada02c7fc8354bf033da05d5fe45564a13de011c31879c2d04e240e"
+  },
+  "davids-guest-2-market/page-08.svg": {
+    "source": "public/stories/davids-guest-2-market/page-08.svg",
+    "bytes": 6539,
+    "sha256": "95be646da81ebe73dd81c6adfa1cee03368e82a2a899badaf3493e89aa15b4ca"
+  },
+  "davids-guest-3-colors/audio/en/page-01.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/en/page-01.mp3.b64",
+    "bytes": 79906,
+    "sha256": "2f89554e6821cb72d3dba56afccfaa85f7358a4ce8b74148aeb0a4b6720e6092"
+  },
+  "davids-guest-3-colors/audio/en/page-02.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/en/page-02.mp3.b64",
+    "bytes": 59286,
+    "sha256": "6d16622cb58bab6ab41e5b245c72fb4ed030158d74a6d000cba4fe406da619dd"
+  },
+  "davids-guest-3-colors/audio/en/page-03.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/en/page-03.mp3.b64",
+    "bytes": 73163,
+    "sha256": "bebc334d0ba0dcc68618ec7f35454da8deecf682c4c20635a3b08ffe8dbddb2b"
+  },
+  "davids-guest-3-colors/audio/en/page-04.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/en/page-04.mp3.b64",
+    "bytes": 67197,
+    "sha256": "07a5ecd0d7f6979fefea5a479847d2342d0c6c6ca2ae18f5bd14646460de91d2"
+  },
+  "davids-guest-3-colors/audio/en/page-05.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/en/page-05.mp3.b64",
+    "bytes": 62788,
+    "sha256": "c894fcf6f36dc94695006107ddf1169581f50f7cb5f94b3972066527f3b0d663"
+  },
+  "davids-guest-3-colors/audio/en/page-06.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/en/page-06.mp3.b64",
+    "bytes": 72903,
+    "sha256": "576896adc64bf6baefa45dcf5d2624d3f8ce9f6bb83c3a1f82dcb55269c2c6e1"
+  },
+  "davids-guest-3-colors/audio/en/page-07.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/en/page-07.mp3.b64",
+    "bytes": 85223,
+    "sha256": "be6c278a126769a1916a4014acadd998d2279d9062f1bc650f850d9f515d32d9"
+  },
+  "davids-guest-3-colors/audio/en/page-08.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/en/page-08.mp3.b64",
+    "bytes": 68105,
+    "sha256": "a7e5c7b416b781759eac61a2d8b991e4fe043cda1c2b3e47aeea3fda1da931d1"
+  },
+  "davids-guest-3-colors/audio/es/page-01.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/es/page-01.mp3.b64",
+    "bytes": 76534,
+    "sha256": "2d2b715d9d284299fec11bb66f194bec04a1bac7a82e38150603c569a3b645a2"
+  },
+  "davids-guest-3-colors/audio/es/page-02.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/es/page-02.mp3.b64",
+    "bytes": 71736,
+    "sha256": "33f09a3f5db9ec69436fffd2c6858fdd9c11f7214def4a08973199fde068e44f"
+  },
+  "davids-guest-3-colors/audio/es/page-03.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/es/page-03.mp3.b64",
+    "bytes": 82111,
+    "sha256": "3683958ed9047d8afd37433df023d95c10f37874ccab25764153cab3d4dd4d15"
+  },
+  "davids-guest-3-colors/audio/es/page-04.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/es/page-04.mp3.b64",
+    "bytes": 72903,
+    "sha256": "05798e2b658707dd00dbd1e1db9088d21689794b3e534f301e1e239ca8d70d2a"
+  },
+  "davids-guest-3-colors/audio/es/page-05.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/es/page-05.mp3.b64",
+    "bytes": 71995,
+    "sha256": "5a5d702c93f73823262b014c8b9bcef9e157e27b25aeb06835c8fa8805026a90"
+  },
+  "davids-guest-3-colors/audio/es/page-06.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/es/page-06.mp3.b64",
+    "bytes": 84186,
+    "sha256": "e85e1e88339b005d06d60bd4c9343731fef3fc29240b737b72098ba5a9c61ec5"
+  },
+  "davids-guest-3-colors/audio/es/page-07.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/es/page-07.mp3.b64",
+    "bytes": 99359,
+    "sha256": "5485c682e39da7ea6cbbbbe9a54aa2538c1043e373b537b5a0a61309d45febab"
+  },
+  "davids-guest-3-colors/audio/es/page-08.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/es/page-08.mp3.b64",
+    "bytes": 79647,
+    "sha256": "1d74a912e3c9100e5d037b3cde58cde794f95eace133c76e95694daef817b6fc"
+  },
+  "davids-guest-3-colors/audio/fr/page-01.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/fr/page-01.mp3.b64",
+    "bytes": 80555,
+    "sha256": "7d21f6f197b7785665f9614508a598d904dcaf32aa86405446f75a644c0f50f3"
+  },
+  "davids-guest-3-colors/audio/fr/page-02.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/fr/page-02.mp3.b64",
+    "bytes": 64993,
+    "sha256": "b919a85a23d8f575e0ad986a4ab291e1d5fd68b08f96bc6d0ea405f896b684a1"
+  },
+  "davids-guest-3-colors/audio/fr/page-03.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/fr/page-03.mp3.b64",
+    "bytes": 77313,
+    "sha256": "1ece8a7fa8b2440b1dab72811239f2b775c6c4e2033b5e8ebda85d6acae0d444"
+  },
+  "davids-guest-3-colors/audio/fr/page-04.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/fr/page-04.mp3.b64",
+    "bytes": 66938,
+    "sha256": "5cb4ef02f7c3570b67108774d315d1dc6fb4e09c4387fc9960d472546ca22b0a"
+  },
+  "davids-guest-3-colors/audio/fr/page-05.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/fr/page-05.mp3.b64",
+    "bytes": 61361,
+    "sha256": "bddded85d1742f5e6b49ec600ad692b3a18aab8d238756216dd6ef2bbdc9e764"
+  },
+  "davids-guest-3-colors/audio/fr/page-06.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/fr/page-06.mp3.b64",
+    "bytes": 74330,
+    "sha256": "a2d9d68f459a948b993f506ec212c69dfbf952b617e9211fb0f1e9f5e1594a0d"
+  },
+  "davids-guest-3-colors/audio/fr/page-07.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/fr/page-07.mp3.b64",
+    "bytes": 95468,
+    "sha256": "8c1c2558aeb6e836eb5649fa63864072b89c5cdf83a26e5b3f87871e4fcd9bdb"
+  },
+  "davids-guest-3-colors/audio/fr/page-08.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/fr/page-08.mp3.b64",
+    "bytes": 83019,
+    "sha256": "7e1ab774b445e31f0da35a9a197887faca70b68da868a4af60c72f6041012bb0"
+  },
+  "davids-guest-3-colors/audio/he/page-01.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/he/page-01.mp3.b64",
+    "bytes": 83537,
+    "sha256": "9ec06516edb569f348fb26e79ec555fba6c69f0dcbaf8993e6faa9244f8031b6"
+  },
+  "davids-guest-3-colors/audio/he/page-02.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/he/page-02.mp3.b64",
+    "bytes": 62788,
+    "sha256": "9aecbd4ca67e1e0cd71d4292184a1b3ee14ed27dc091f8265a6347f47e0ace0c"
+  },
+  "davids-guest-3-colors/audio/he/page-03.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/he/page-03.mp3.b64",
+    "bytes": 69791,
+    "sha256": "ffa5d9272a024b17ef458d8e753e021c8d62aafaf8af7519f4e5c602fd726ced"
+  },
+  "davids-guest-3-colors/audio/he/page-04.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/he/page-04.mp3.b64",
+    "bytes": 68883,
+    "sha256": "6b8e6a6e9d6f2e3e96a3fccf8623cadbcf92ae6d8a3a2d06e34038f635f2ba8a"
+  },
+  "davids-guest-3-colors/audio/he/page-05.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/he/page-05.mp3.b64",
+    "bytes": 72644,
+    "sha256": "1415a37cf4bf8495e4f222104fc2cb64ca30fa95c0e077671bd2d17227f084dc"
+  },
+  "davids-guest-3-colors/audio/he/page-06.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/he/page-06.mp3.b64",
+    "bytes": 78739,
+    "sha256": "19dc8bc0aa5c89aa4493e2a01c403ff4ec46e32ca7121aa802799bc1590f634b"
+  },
+  "davids-guest-3-colors/audio/he/page-07.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/he/page-07.mp3.b64",
+    "bytes": 79387,
+    "sha256": "f0c248f2a5c621ce0045319190a78d036c9be2dc5a4621cf09d806f00ddd0992"
+  },
+  "davids-guest-3-colors/audio/he/page-08.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/he/page-08.mp3.b64",
+    "bytes": 81333,
+    "sha256": "fd51c6c45d89d214e8cfcb06a08cde288a800f1df5279f6f0da2a918af4aaead"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p1-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p1-echo.mp3.b64",
+    "bytes": 26995,
+    "sha256": "3607b49989d448f95d6b28cbff61850edcbe4f14c016a807de55313097aa4566"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p1-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p1-guest.mp3.b64",
+    "bytes": 21937,
+    "sha256": "44e0ae2f87a61c6262776a2d6cacf903e290a22c27ec208c6957ebc177078aac"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p1-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p1-narrator.mp3.b64",
+    "bytes": 42427,
+    "sha256": "3441d363b583bc82852b340a79133a20e41bf72d1af8cfaa80aca7abf3bf1a53"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p2-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p2-echo.mp3.b64",
+    "bytes": 18047,
+    "sha256": "135b58dcc13f45ca38f0954ca2200e402c6b6881bc26ef10cd2172ee60f2a0a1"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p2-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p2-guest.mp3.b64",
+    "bytes": 27903,
+    "sha256": "9c156ec8de8393fd18b02d1d7abc9372fb3b18b12bf2be779166f0336a31babf"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p2-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p2-narrator.mp3.b64",
+    "bytes": 21937,
+    "sha256": "5b1993629dcf54e98f5f77565acb52e1947c8b14de870e92bd1e3087a009863f"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p3-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p3-echo.mp3.b64",
+    "bytes": 35295,
+    "sha256": "aebc00893f744efeaf6045f5f2e8f6b7e73e9438626ebfdb271e88f8a3a8777e"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p3-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p3-guest.mp3.b64",
+    "bytes": 20641,
+    "sha256": "606859b9a4d0503627e104ddc11dea826fe9527a64142b08a73609c2fa6c60dc"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p3-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p3-narrator.mp3.b64",
+    "bytes": 28422,
+    "sha256": "7241d5511221b94e499f6b1e19b3ee8872a5b7733f4c499dd6089af38b75847f"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p4-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p4-echo.mp3.b64",
+    "bytes": 30107,
+    "sha256": "aa5c28eb593fd993374ebb2f5e6e0609e4f1bd4ca08709c4e4ccaa00920b8110"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p4-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p4-guest.mp3.b64",
+    "bytes": 21159,
+    "sha256": "506a1ce09e04deccfb64d909c2e6a8946bd1406c341916b58540843860301a52"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p4-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p4-narrator.mp3.b64",
+    "bytes": 27643,
+    "sha256": "df43b66c5ab1c1a9bffea2bdcd91c46282d3634ede844a79bfd8b2cb6c339e54"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p5-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p5-echo.mp3.b64",
+    "bytes": 26476,
+    "sha256": "5dc867d11b39a8b68e8b04d8fd96bf7b05f808006bd6714fda0d3f2a63dae483"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p5-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p5-guest.mp3.b64",
+    "bytes": 21419,
+    "sha256": "fcd079bb5d007c2488ebf52d5d4f1c919b4e4f75a333a8a6909d46cb34c43554"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p5-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p5-narrator.mp3.b64",
+    "bytes": 23364,
+    "sha256": "87eb635c3607f58d9fbff80e96f81cfc285a385e3961e4207cb7549cdb701638"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p6-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p6-echo.mp3.b64",
+    "bytes": 28162,
+    "sha256": "9813231c880388112850bcb1ba615d7c0a38337761832cefc382fea06fcf4562"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p6-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p6-guest.mp3.b64",
+    "bytes": 29070,
+    "sha256": "9aeb2555873195a7e3c5df625353216cee60f1100d71b57c66985ffd81833e94"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p6-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p6-narrator.mp3.b64",
+    "bytes": 28422,
+    "sha256": "569eabaee4f3537a5486731c9502aa2e2b2cd6a2415dfba77bd36332c5fa922a"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p7-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p7-echo.mp3.b64",
+    "bytes": 38018,
+    "sha256": "abce250a4d405a32b9911c9b10538b2b7b319774af7d5efa5366a8d3cb9405a2"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p7-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p7-guest.mp3.b64",
+    "bytes": 33609,
+    "sha256": "5e63db424d7822f656278c98181b1e4a3351ec7d7f08c0c5f843ab8feaff9a8e"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p7-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p7-narrator.mp3.b64",
+    "bytes": 27125,
+    "sha256": "cfb1aa0bf9d7daa3723d8e5fc745a89c04c9d9a3305c7226ee3ae7dfeb20a658"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p8-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p8-echo.mp3.b64",
+    "bytes": 35684,
+    "sha256": "827433bf9555a1b9ebc391ff8eeab1a3242ae52dac03c6028886ba7180664720"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p8-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p8-guest.mp3.b64",
+    "bytes": 19214,
+    "sha256": "5934a36d8b48ef443c0e5ad4180f7723abcaa49425f38903aa8d04d4b8e9173f"
+  },
+  "davids-guest-3-colors/audio/mixed/ar/p8-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/ar/p8-narrator.mp3.b64",
+    "bytes": 27125,
+    "sha256": "9cf81ba9d26eb083c716bde7748b9537f78c6196faf3d1f25b0dbd785ff8df54"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p1-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p1-echo.mp3.b64",
+    "bytes": 20122,
+    "sha256": "c50b9ce1d963a20a1e2657b9758fa99f1b8c6797341e00c36680d9aeed943a50"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p1-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p1-guest.mp3.b64",
+    "bytes": 20900,
+    "sha256": "1a3c071bac33a0b84e99214f9b85863651ed555b788f22233808b1203938cec1"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p1-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p1-narrator.mp3.b64",
+    "bytes": 33739,
+    "sha256": "252ea1171dd6ae6694aba62abbdc86efc1e6e02be178e2359c3a7a8d8abcb390"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p2-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p2-echo.mp3.b64",
+    "bytes": 15842,
+    "sha256": "7bf3dc46a5777ace2dac42c73bd33569e83ddd61d4dc8c18fa36ba8b3688941d"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p2-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p2-guest.mp3.b64",
+    "bytes": 22326,
+    "sha256": "97552cf411e1640b644317921afa73e6f202d806fef3c0fa469c7406790c3aa8"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p2-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p2-narrator.mp3.b64",
+    "bytes": 19992,
+    "sha256": "34095d8638feb0064271f0dad023e72d2ea7836c2882701c02ce78368769090a"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p3-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p3-echo.mp3.b64",
+    "bytes": 23105,
+    "sha256": "ae4194dff2db16f3d78eb0aeef65f54110fec5da758de0f87d490c2fac184cf0"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p3-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p3-guest.mp3.b64",
+    "bytes": 19992,
+    "sha256": "baa9ebc7ce8e897158600f67e84fc7bd765c434e6a6959dab9f91ea7308b1067"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p3-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p3-narrator.mp3.b64",
+    "bytes": 26865,
+    "sha256": "8c4f99e4980fb249ccb807d4f96190d5aa969f1531b511cb6d122bcecb55cc22"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p4-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p4-echo.mp3.b64",
+    "bytes": 24531,
+    "sha256": "cf381a14906cfb143232339c9818bc1836ca3116d8a64c491b89701503cf5e3b"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p4-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p4-guest.mp3.b64",
+    "bytes": 22067,
+    "sha256": "c81a6590d10e8cc4300d23f0b61f5532f531fbe3598b629b1f40f47c888606d7"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p4-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p4-narrator.mp3.b64",
+    "bytes": 22067,
+    "sha256": "bc01af4b9313a62856d0965288993314c213d5cb5278b38f399a33fc1ff24c71"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p5-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p5-echo.mp3.b64",
+    "bytes": 18047,
+    "sha256": "04d83ea2f5b77cacd0f323addfe00d275eaf3610af1d985ba3e76117daab2d91"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p5-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p5-guest.mp3.b64",
+    "bytes": 18955,
+    "sha256": "7312e50db64af68ba0201053558535c9e4be11e65f68a3df1d1e25b3835379c9"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p5-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p5-narrator.mp3.b64",
+    "bytes": 21678,
+    "sha256": "a82e366dbeef402b1455f94e307be602ad1aaf18d839868ef22b420871d79d01"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p6-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p6-echo.mp3.b64",
+    "bytes": 21159,
+    "sha256": "5cc77915715ca499a25fac46b12c24b9bef90b445acecfee39f27ba2367e7579"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p6-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p6-guest.mp3.b64",
+    "bytes": 28551,
+    "sha256": "3c12d5000658b080961035301f4e2fe61abeed9fd31edab486d6ce3235848fa3"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p6-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p6-narrator.mp3.b64",
+    "bytes": 23105,
+    "sha256": "0736b19c14808d0977d9682b276e96569c60bce52db78aaf4509d30f6a71752a"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p7-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p7-echo.mp3.b64",
+    "bytes": 35554,
+    "sha256": "760994846c0f359a88184bef5aa22988cf114403d764bbbf37d2564f712df03e"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p7-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p7-guest.mp3.b64",
+    "bytes": 27643,
+    "sha256": "b591b8f38349cc02d665598dcef7e7e3d2659258c120554ae399e47fee234ae1"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p7-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p7-narrator.mp3.b64",
+    "bytes": 20251,
+    "sha256": "8cb479b1714c9938898270b1204d3e722e1a4956dd4044adf252916527d147a6"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p8-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p8-echo.mp3.b64",
+    "bytes": 28940,
+    "sha256": "c47958ca5685403f2c2341e9a95641b2d70c1ef78fdc3b2c6ce2496e7b933390"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p8-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p8-guest.mp3.b64",
+    "bytes": 16620,
+    "sha256": "0e0e0e95e83500ef41d7f67f2bfde113c6aedc3247cb384b1282654859ef61a6"
+  },
+  "davids-guest-3-colors/audio/mixed/en/p8-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/en/p8-narrator.mp3.b64",
+    "bytes": 21159,
+    "sha256": "8fd8ee7c559b02ac5d3ff903dbf790911495d41140481643cd04f87e824de2dd"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p1-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p1-echo.mp3.b64",
+    "bytes": 23753,
+    "sha256": "4f688e7c2f39419e935685da01f29326295375e489f116b547c4953e9b669c18"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p1-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p1-guest.mp3.b64",
+    "bytes": 22586,
+    "sha256": "cd68ce18378a3fd9cb32fb9b321d941a2f2a79f16085d079d07ac2e14c5b5ecd"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p1-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p1-narrator.mp3.b64",
+    "bytes": 35035,
+    "sha256": "8c6470a2c7fd196560b2418eb9a5195973e6f018348935b46e1aa2e130d06860"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p2-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p2-echo.mp3.b64",
+    "bytes": 20251,
+    "sha256": "41738f0a349fd7a435935cd23a37ad1952d2ed507bcb1a79b5e44e7d66b89b7e"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p2-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p2-guest.mp3.b64",
+    "bytes": 22326,
+    "sha256": "9fbd0c66378022904e0d6e8fcc80f59af08d595c997f0cc68ddb8c45c82fc7c7"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p2-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p2-narrator.mp3.b64",
+    "bytes": 23753,
+    "sha256": "be6fc6fd16bbf4ec2e6a6476ec4e4753b58c8c30285177f372038ffe656144c3"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p3-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p3-echo.mp3.b64",
+    "bytes": 27384,
+    "sha256": "bba76d9a3b723e63239c5d9e422d765df0157d1161f899e2d6753a6d3c4c829f"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p3-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p3-guest.mp3.b64",
+    "bytes": 18955,
+    "sha256": "fc605f3d506805820b650f8f64b6c42c89aa56b853497de75b5110d5076762a5"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p3-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p3-narrator.mp3.b64",
+    "bytes": 28811,
+    "sha256": "a13c4ad18dca61e5f439552739ef2b01a8ddcf7c944288061bbf9fb648e97d49"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p4-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p4-echo.mp3.b64",
+    "bytes": 27384,
+    "sha256": "917fa0624895d7716380748b6d2aed47de45bff5e65056d59b1bb4098c06ebc6"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p4-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p4-guest.mp3.b64",
+    "bytes": 20900,
+    "sha256": "a876fe940de69a2f48346a9915f7aebbedb4e53b08510a2a564e7e4b29fe22cc"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p4-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p4-narrator.mp3.b64",
+    "bytes": 23105,
+    "sha256": "ca93eabb2d91be09bcaa94cc35166e5e8e33dbd70e3984a21a8d4bb9bc0db503"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p5-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p5-echo.mp3.b64",
+    "bytes": 22845,
+    "sha256": "94b2f40c50d8c6e86b8e7ace64153b6cb932e19a6d60eab30b230348525614de"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p5-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p5-guest.mp3.b64",
+    "bytes": 21419,
+    "sha256": "f1750e63b27f9577ca1ee1002b93425a4414287f906784263afe3fb257ba218f"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p5-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p5-narrator.mp3.b64",
+    "bytes": 23105,
+    "sha256": "e1d86609789588c956c998c4d4287eac6d3d3da1b95017307ae2021d0a0dd3b1"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p6-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p6-echo.mp3.b64",
+    "bytes": 23364,
+    "sha256": "3f86fb7ca591a2c8d70c6b2686305b8e995c370899e9bf79c34a5f7f2169361f"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p6-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p6-guest.mp3.b64",
+    "bytes": 30497,
+    "sha256": "06ac97a2b64eba0f04d029d14038fa4f0223a561bcfb98251a831ded717c7cea"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p6-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p6-narrator.mp3.b64",
+    "bytes": 26865,
+    "sha256": "aea0c3e3f8edce24346a04bb458e2868b7b172b3b007b81b4f0c5e5c702cb2e9"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p7-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p7-echo.mp3.b64",
+    "bytes": 38018,
+    "sha256": "94d6e51d786ae79dae3792b7e0aea3a1aef6904500d6070b9c82e2b1c27a19b2"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p7-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p7-guest.mp3.b64",
+    "bytes": 24272,
+    "sha256": "c53c95555a256cfee15358e8be6b9968644e1a779e465753b16488b7a3b865e1"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p7-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p7-narrator.mp3.b64",
+    "bytes": 22326,
+    "sha256": "bdf50915e3167dca6ace1755205be2a90c51bebb24753d1fdd8c51b7e819087a"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p8-echo.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p8-echo.mp3.b64",
+    "bytes": 27773,
+    "sha256": "8fa23e234eb2b0bd554564356b6c41108e51022b083209723724add1f5f803de"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p8-guest.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p8-guest.mp3.b64",
+    "bytes": 19473,
+    "sha256": "62b58c2e5e90fb2095fde086849fe53d1f2d10535e3f9a6eb62c5615fd6c33f8"
+  },
+  "davids-guest-3-colors/audio/mixed/he/p8-narrator.mp3": {
+    "source": "public/stories/davids-guest-3-colors/audio/mixed/he/p8-narrator.mp3.b64",
+    "bytes": 28551,
+    "sha256": "6e845d63f219bf005e6dac7d33152f9860b05461fb9214ce71f5c21be3c3141c"
+  },
+  "davids-guest-3-colors/cover.svg": {
+    "source": "public/stories/davids-guest-3-colors/cover.svg",
+    "bytes": 9703,
+    "sha256": "cdda9ea901b590e8edfc9025a9db6b57728399a1c8819caf12439a8696571cbd"
+  },
+  "davids-guest-3-colors/page-01.svg": {
+    "source": "public/stories/davids-guest-3-colors/page-01.svg",
+    "bytes": 9779,
+    "sha256": "44606668c47a185584bb88b8b2f403dd049597534c041b791b0a4e0fa1cde355"
+  },
+  "davids-guest-3-colors/page-02.svg": {
+    "source": "public/stories/davids-guest-3-colors/page-02.svg",
+    "bytes": 8830,
+    "sha256": "caf8027d15e49cb0f74e25a3780a4fe3bb8f86103838e6d33f641d5ffeb2f482"
+  },
+  "davids-guest-3-colors/page-03.svg": {
+    "source": "public/stories/davids-guest-3-colors/page-03.svg",
+    "bytes": 9240,
+    "sha256": "2cb8c78dcf32603ce3d5cf42b6a7791d8de8ec7efbfa921cdc52a75bca3e17a7"
+  },
+  "davids-guest-3-colors/page-04.svg": {
+    "source": "public/stories/davids-guest-3-colors/page-04.svg",
+    "bytes": 10769,
+    "sha256": "62d3c7857be85d494839538de5b19390dc4ee98d47263c10b7bbbebb2be4fff2"
+  },
+  "davids-guest-3-colors/page-05.svg": {
+    "source": "public/stories/davids-guest-3-colors/page-05.svg",
+    "bytes": 10773,
+    "sha256": "2a9cce35b9f78fac8142368fa415dd6266f9b40a93ca8bcb34980607efaa2c3e"
+  },
+  "davids-guest-3-colors/page-06.svg": {
+    "source": "public/stories/davids-guest-3-colors/page-06.svg",
+    "bytes": 10986,
+    "sha256": "e4860db25ca9cc111be04cd2448b863cbee2766e2e167917a5e43eca5b37e598"
+  },
+  "davids-guest-3-colors/page-07.svg": {
+    "source": "public/stories/davids-guest-3-colors/page-07.svg",
+    "bytes": 11934,
+    "sha256": "002050ecd35b89b2cff8429c6d2b14f461ec11b1a41fa279c0416c3ea8b10627"
+  },
+  "davids-guest-3-colors/page-08.svg": {
+    "source": "public/stories/davids-guest-3-colors/page-08.svg",
+    "bytes": 10705,
+    "sha256": "5f55c02c1999794464c4762656701431d1a4db9fec91278be85ffc69010be1c1"
+  },
+  "davids-ears/audio/en/page-01.mp3": {
+    "source": "public/stories/davids-ears/audio/en/page-01.mp3.b64",
+    "bytes": 59400,
+    "sha256": "b5eae68e1988571bf0f2269483508ee42bde1c39302f63d7e6488b07dc3c8fb5"
+  },
+  "davids-ears/audio/en/page-02.mp3": {
+    "source": "public/stories/davids-ears/audio/en/page-02.mp3.b64",
+    "bytes": 83640,
+    "sha256": "ec2faea780967163e676716faf39adcae4c0416ed945418ce1392fc2be372770"
+  },
+  "davids-ears/audio/en/page-03.mp3": {
+    "source": "public/stories/davids-ears/audio/en/page-03.mp3.b64",
+    "bytes": 55327,
+    "sha256": "d4d540811fc25101986129ca2f9bc7e004853618fb328feb42412f776c24f271"
+  },
+  "davids-ears/audio/en/page-04.mp3": {
+    "source": "public/stories/davids-ears/audio/en/page-04.mp3.b64",
+    "bytes": 61339,
+    "sha256": "4f2c3afd4b46d81d2211cca8268bca04b949d9372a615bb977de1f79296d65e7"
+  },
+  "davids-ears/audio/en/page-05.mp3": {
+    "source": "public/stories/davids-ears/audio/en/page-05.mp3.b64",
+    "bytes": 97020,
+    "sha256": "77d83484ad0d348056b4e2e1a9cd407cfd4083fa1b2d281a417aea2e5c05d568"
+  },
+  "davids-ears/audio/en/page-06.mp3": {
+    "source": "public/stories/davids-ears/audio/en/page-06.mp3.b64",
+    "bytes": 76465,
+    "sha256": "67011c38c3ca8102b66ada5241bb4a8fa3ed2c4b94a00bf52e874a439f9b23e1"
+  },
+  "davids-ears/audio/en/page-07.mp3": {
+    "source": "public/stories/davids-ears/audio/en/page-07.mp3.b64",
+    "bytes": 82476,
+    "sha256": "d5e2bef59f974f91b42c2f8bdccb8f88aea3d4b83491b16ef2a6ddf4266113c9"
+  },
+  "davids-ears/audio/en/page-08.mp3": {
+    "source": "public/stories/davids-ears/audio/en/page-08.mp3.b64",
+    "bytes": 94499,
+    "sha256": "77237799b9bc7b288c9d24456b6175006f6ded7a9d6e00f93c0c1ef7d465aa81"
+  },
+  "davids-ears/audio/es/page-01.mp3": {
+    "source": "public/stories/davids-ears/audio/es/page-01.mp3.b64",
+    "bytes": 67738,
+    "sha256": "efab482c5672d74b919ef368af6e770ea1c076c327b7a2374e31df5314966fde"
+  },
+  "davids-ears/audio/es/page-02.mp3": {
+    "source": "public/stories/davids-ears/audio/es/page-02.mp3.b64",
+    "bytes": 85579,
+    "sha256": "28a1e855b03f1516dd97915a1206616eaca8dad16a58f956088dea0eae8a02a6"
+  },
+  "davids-ears/audio/es/page-03.mp3": {
+    "source": "public/stories/davids-ears/audio/es/page-03.mp3.b64",
+    "bytes": 79761,
+    "sha256": "144fac7c681a7e2e0f084eb50f5fa29efe6bd25b6e49512240162ef046d80625"
+  },
+  "davids-ears/audio/es/page-04.mp3": {
+    "source": "public/stories/davids-ears/audio/es/page-04.mp3.b64",
+    "bytes": 70647,
+    "sha256": "7a2a5947a0c8d96d47df0a82d972ece9cb7b55825feadce93e4a4e519eee8c01"
+  },
+  "davids-ears/audio/es/page-05.mp3": {
+    "source": "public/stories/davids-ears/audio/es/page-05.mp3.b64",
+    "bytes": 109431,
+    "sha256": "6aee9ef267c4bafe188078ab46b7789eb9e64eab061cac642a296c76dbbe8eae"
+  },
+  "davids-ears/audio/es/page-06.mp3": {
+    "source": "public/stories/davids-ears/audio/es/page-06.mp3.b64",
+    "bytes": 83446,
+    "sha256": "088872eca75f828bf915faeeab36854fa9a2dcb637cae23bcd425a8d998d821f"
+  },
+  "davids-ears/audio/es/page-07.mp3": {
+    "source": "public/stories/davids-ears/audio/es/page-07.mp3.b64",
+    "bytes": 99929,
+    "sha256": "f21f3b0f44ba316b7ab6cc2ce1dda7b533842c2770c38434d33347c529d04fbb"
+  },
+  "davids-ears/audio/es/page-08.mp3": {
+    "source": "public/stories/davids-ears/audio/es/page-08.mp3.b64",
+    "bytes": 93336,
+    "sha256": "021e472691135b62f844da64f9ecbee0bf812c5702acdc5727430387ccddf77c"
+  },
+  "davids-ears/audio/fr/page-01.mp3": {
+    "source": "public/stories/davids-ears/audio/fr/page-01.mp3.b64",
+    "bytes": 63084,
+    "sha256": "6c138e800decb6864e345976560595dd60b8aa861a94bc11c91e73a80db75182"
+  },
+  "davids-ears/audio/fr/page-02.mp3": {
+    "source": "public/stories/davids-ears/audio/fr/page-02.mp3.b64",
+    "bytes": 65217,
+    "sha256": "f99e7768990303d125e7cef56e73d1efc140a4181be51155bcd82cbcd4816e7a"
+  },
+  "davids-ears/audio/fr/page-03.mp3": {
+    "source": "public/stories/davids-ears/audio/fr/page-03.mp3.b64",
+    "bytes": 83252,
+    "sha256": "74cae5eb44692e4d86a8ab7562ed6a192544a202c154ede97609a9bd43fbaf36"
+  },
+  "davids-ears/audio/fr/page-04.mp3": {
+    "source": "public/stories/davids-ears/audio/fr/page-04.mp3.b64",
+    "bytes": 72586,
+    "sha256": "835f904f347e247d32c355db20ae1b6627cde21c6371eb37564c3375ab427f90"
+  },
+  "davids-ears/audio/fr/page-05.mp3": {
+    "source": "public/stories/davids-ears/audio/fr/page-05.mp3.b64",
+    "bytes": 99735,
+    "sha256": "c10d986a97939f6c74062c882fc3fb3d2ef9ba4e40a8bf0e9ac6264f2f2027f8"
+  },
+  "davids-ears/audio/fr/page-06.mp3": {
+    "source": "public/stories/davids-ears/audio/fr/page-06.mp3.b64",
+    "bytes": 91009,
+    "sha256": "141b2c1688d4b2620d5e498c9106884449134d6a05e417149d1165770bd3c4bd"
+  },
+  "davids-ears/audio/fr/page-07.mp3": {
+    "source": "public/stories/davids-ears/audio/fr/page-07.mp3.b64",
+    "bytes": 116024,
+    "sha256": "7f4603f55783025f1cf6d58891a4bf23d945a18158055f2bb8b6eae0dd123dca"
+  },
+  "davids-ears/audio/fr/page-08.mp3": {
+    "source": "public/stories/davids-ears/audio/fr/page-08.mp3.b64",
+    "bytes": 88682,
+    "sha256": "87792b1583ca1aaff061a8f0332134061208ca1a9cfdb1cc87700cc6b2c588f0"
+  },
+  "davids-ears/audio/he/page-01.mp3": {
+    "source": "public/stories/davids-ears/audio/he/page-01.mp3.b64",
+    "bytes": 86161,
+    "sha256": "d881b916812507b0936faab95326b628b57c36cc736d5518fa25f0586de69703"
+  },
+  "davids-ears/audio/he/page-02.mp3": {
+    "source": "public/stories/davids-ears/audio/he/page-02.mp3.b64",
+    "bytes": 99347,
+    "sha256": "225368dcf554083f41a0f87e35ea11e66d495669ea4efeb7fe9d5e1e518373ad"
+  },
+  "davids-ears/audio/he/page-03.mp3": {
+    "source": "public/stories/davids-ears/audio/he/page-03.mp3.b64",
+    "bytes": 82088,
+    "sha256": "cb94ca4ba8147b541bb31b1b418a8a4dc1c06eba65b761b4f8d6f54f78628659"
+  },
+  "davids-ears/audio/he/page-04.mp3": {
+    "source": "public/stories/davids-ears/audio/he/page-04.mp3.b64",
+    "bytes": 79955,
+    "sha256": "4a161fbf534e4814ccd1d607b0fce97affc7fa8317e382e098477d14bd332e1c"
+  },
+  "davids-ears/audio/he/page-05.mp3": {
+    "source": "public/stories/davids-ears/audio/he/page-05.mp3.b64",
+    "bytes": 131150,
+    "sha256": "02a09586ea1a3ecdcd50c3e99c41bb08edbb786ac7e1e79f76d7b7fe1c0f6ebf"
+  },
+  "davids-ears/audio/he/page-06.mp3": {
+    "source": "public/stories/davids-ears/audio/he/page-06.mp3.b64",
+    "bytes": 94693,
+    "sha256": "70493e5570c8aaa38894aa810d0f02c39c405de66713ab873c4d129d3bf27c84"
+  },
+  "davids-ears/audio/he/page-07.mp3": {
+    "source": "public/stories/davids-ears/audio/he/page-07.mp3.b64",
+    "bytes": 107298,
+    "sha256": "1f3c09343b28816da387ad808fa37687e50db26b13d920065027b375abd9d234"
+  },
+  "davids-ears/audio/he/page-08.mp3": {
+    "source": "public/stories/davids-ears/audio/he/page-08.mp3.b64",
+    "bytes": 88875,
+    "sha256": "542f3b8fe93f5f30d7c263aab442262bbb31017c64214da06414a8549350df93"
+  },
+  "davids-ears/cover.svg": {
+    "source": "public/stories/davids-ears/cover.svg",
+    "bytes": 268720,
+    "sha256": "3b7728afc258dd700f72c00b727f3071c4d2b917a439ba3dc5dd458b8dc43160"
+  },
+  "davids-ears/page-01.svg": {
+    "source": "public/stories/davids-ears/page-01.svg",
+    "bytes": 284376,
+    "sha256": "851dd11f7cf48a3216932d3893355a15f137ed0271907399f436eb38da7d4f27"
+  },
+  "davids-ears/page-02.svg": {
+    "source": "public/stories/davids-ears/page-02.svg",
+    "bytes": 286140,
+    "sha256": "5743a97f5286ecab7a7a98dd6143edc8bb8877fecc8398f3700a676bd14b8e1d"
+  },
+  "davids-ears/page-03.svg": {
+    "source": "public/stories/davids-ears/page-03.svg",
+    "bytes": 281584,
+    "sha256": "d327d8d978b13c405e30a47bcbf231559588a562bdedde4b8280edafc9c00153"
+  },
+  "davids-ears/page-04.svg": {
+    "source": "public/stories/davids-ears/page-04.svg",
+    "bytes": 270076,
+    "sha256": "847e904dd13ef254af39ce35cd9bd583635d82f1e3b7eef2f567d07dd8c53d74"
+  },
+  "davids-ears/page-05.svg": {
+    "source": "public/stories/davids-ears/page-05.svg",
+    "bytes": 249720,
+    "sha256": "085d91e5d3a5bb31caf4e1f4b813d516f568bcb047d49774df8d891fa56a4d7b"
+  },
+  "davids-ears/page-06.svg": {
+    "source": "public/stories/davids-ears/page-06.svg",
+    "bytes": 272804,
+    "sha256": "4625f65523e334b66744243b5d2f957ffd61a7b4d6b82962b396d8dd432e77a3"
+  },
+  "davids-ears/page-07.svg": {
+    "source": "public/stories/davids-ears/page-07.svg",
+    "bytes": 227448,
+    "sha256": "857bdba48aa3f1a60980d39fb129b3beb436cc434ccd67d2ef2de14ae4e5f9e8"
+  },
+  "davids-ears/page-08.svg": {
+    "source": "public/stories/davids-ears/page-08.svg",
+    "bytes": 243408,
+    "sha256": "724d0faeda743c41c6b7d1d9fd393ae07f501218f5a92935ca1507388de72ca8"
+  },
+  "a-kind-word/audio/en/page-01.mp3": {
+    "source": "public/stories/a-kind-word/audio/en/page-01.mp3.b64",
+    "bytes": 89457,
+    "sha256": "c9dd36ee8f63b659b471f08012b3f77e7355af65cb5642711562fc68fdd11c0c"
+  },
+  "a-kind-word/audio/en/page-02.mp3": {
+    "source": "public/stories/a-kind-word/audio/en/page-02.mp3.b64",
+    "bytes": 90621,
+    "sha256": "e9eb3422b0b011ada0def9d69a8417a570d0e1fc273f7b23cacf91aae9a91ad0"
+  },
+  "a-kind-word/audio/en/page-03.mp3": {
+    "source": "public/stories/a-kind-word/audio/en/page-03.mp3.b64",
+    "bytes": 36517,
+    "sha256": "a08b638e5271c94de43631550a00451bc747b104966d0f94731c5d25589b448c"
+  },
+  "a-kind-word/audio/en/page-04.mp3": {
+    "source": "public/stories/a-kind-word/audio/en/page-04.mp3.b64",
+    "bytes": 88294,
+    "sha256": "eb09041d1822dcf4ecccfbaf5674d28163ddbac10407bff172ad1ab528663f8e"
+  },
+  "a-kind-word/audio/en/page-05.mp3": {
+    "source": "public/stories/a-kind-word/audio/en/page-05.mp3.b64",
+    "bytes": 78016,
+    "sha256": "5ffbfa4caa30fd8dac84fe31c7538498c1bb7aa94d1f772ae751e7752ce6116b"
+  },
+  "a-kind-word/audio/en/page-06.mp3": {
+    "source": "public/stories/a-kind-word/audio/en/page-06.mp3.b64",
+    "bytes": 69677,
+    "sha256": "ae88924cd2416470973c251b4549cc0a18006b3704fe8b744dc6a51a1851c7e0"
+  },
+  "a-kind-word/audio/en/page-07.mp3": {
+    "source": "public/stories/a-kind-word/audio/en/page-07.mp3.b64",
+    "bytes": 127078,
+    "sha256": "f134b873c4db2a9639593a6a089c5cb365c740d75c07dfd9246363a5f2364f70"
+  },
+  "a-kind-word/audio/en/page-08.mp3": {
+    "source": "public/stories/a-kind-word/audio/en/page-08.mp3.b64",
+    "bytes": 83834,
+    "sha256": "520050a76a4bea8b68ef72541f3755dfb487deb33ef56d8b1b802c3c21e4a5e6"
+  },
+  "a-kind-word/audio/es/page-01.mp3": {
+    "source": "public/stories/a-kind-word/audio/es/page-01.mp3.b64",
+    "bytes": 111176,
+    "sha256": "c8488195379b026bfca0b99253dd87cf71c84a281b4e380c8c3da79697b4fcb2"
+  },
+  "a-kind-word/audio/es/page-02.mp3": {
+    "source": "public/stories/a-kind-word/audio/es/page-02.mp3.b64",
+    "bytes": 93917,
+    "sha256": "eb8499cd9740d91fd84f8f0915dd35295a0edebe018e06e1a112650336fdda03"
+  },
+  "a-kind-word/audio/es/page-03.mp3": {
+    "source": "public/stories/a-kind-word/audio/es/page-03.mp3.b64",
+    "bytes": 41365,
+    "sha256": "d502fa8b3352eef756cc7b49493f6c280d4defdf84d6b8fafdff0708337ed233"
+  },
+  "a-kind-word/audio/es/page-04.mp3": {
+    "source": "public/stories/a-kind-word/audio/es/page-04.mp3.b64",
+    "bytes": 121454,
+    "sha256": "260ad989154a0b4e9d0e7a9715b702baa13fcbc70c3d2bcdebfcfb3d90c130ee"
+  },
+  "a-kind-word/audio/es/page-05.mp3": {
+    "source": "public/stories/a-kind-word/audio/es/page-05.mp3.b64",
+    "bytes": 74331,
+    "sha256": "44aa6f64b45ef00437c9170acb41ba48c1252cbd074e258f3c693b2a67ea5010"
+  },
+  "a-kind-word/audio/es/page-06.mp3": {
+    "source": "public/stories/a-kind-word/audio/es/page-06.mp3.b64",
+    "bytes": 82088,
+    "sha256": "4f5457ca40523937ea2e612eb23f22dced74e033c21d13793bb73cba988b77e4"
+  },
+  "a-kind-word/audio/es/page-07.mp3": {
+    "source": "public/stories/a-kind-word/audio/es/page-07.mp3.b64",
+    "bytes": 113891,
+    "sha256": "b294eb551e968b2f6089b17c266798abb3dec7e1fe60051ccedc3683982adea5"
+  },
+  "a-kind-word/audio/es/page-08.mp3": {
+    "source": "public/stories/a-kind-word/audio/es/page-08.mp3.b64",
+    "bytes": 88488,
+    "sha256": "864d22743689d10973c84f6ddf8779e7fc46ab8acfce2d3951e2ef830dba7a16"
+  },
+  "a-kind-word/audio/fr/page-01.mp3": {
+    "source": "public/stories/a-kind-word/audio/fr/page-01.mp3.b64",
+    "bytes": 97990,
+    "sha256": "cd542192ee286c7e1bc3ed8d9374e35726de8b33b3f52e0f945cae42243a80b6"
+  },
+  "a-kind-word/audio/fr/page-02.mp3": {
+    "source": "public/stories/a-kind-word/audio/fr/page-02.mp3.b64",
+    "bytes": 73556,
+    "sha256": "89df87627b73f80ce1c686cfb2a8792200f57920cc377e53345a3e1c295315c8"
+  },
+  "a-kind-word/audio/fr/page-03.mp3": {
+    "source": "public/stories/a-kind-word/audio/fr/page-03.mp3.b64",
+    "bytes": 35935,
+    "sha256": "cf10372a6b1d397556752481e5d5c30a5552170e4c36211a3937be02288f50f1"
+  },
+  "a-kind-word/audio/fr/page-04.mp3": {
+    "source": "public/stories/a-kind-word/audio/fr/page-04.mp3.b64",
+    "bytes": 91784,
+    "sha256": "23152b6baf7269cfe46b51ac5585246a632adf43c6559f6904a33dc75ef393f5"
+  },
+  "a-kind-word/audio/fr/page-05.mp3": {
+    "source": "public/stories/a-kind-word/audio/fr/page-05.mp3.b64",
+    "bytes": 71810,
+    "sha256": "92e5a3ed242a5398ff76d59e09388dbfd453ea3ac3a4216af22b6eaa19fe8b20"
+  },
+  "a-kind-word/audio/fr/page-06.mp3": {
+    "source": "public/stories/a-kind-word/audio/fr/page-06.mp3.b64",
+    "bytes": 68708,
+    "sha256": "9e08e19d4c96aeafb61e8caea7bd58324f75e0cfa164931aa509b4bcc404319b"
+  },
+  "a-kind-word/audio/fr/page-07.mp3": {
+    "source": "public/stories/a-kind-word/audio/fr/page-07.mp3.b64",
+    "bytes": 102450,
+    "sha256": "e5ceda6a0c8ce1ff816b9f584ed6e18eefdadcac64e79861a1ea804844a30301"
+  },
+  "a-kind-word/audio/fr/page-08.mp3": {
+    "source": "public/stories/a-kind-word/audio/fr/page-08.mp3.b64",
+    "bytes": 89263,
+    "sha256": "5a1d8beca34d3b28daaa4ba7ae41d4440ab27f901454ee6e61d6e6ea033d160a"
+  },
+  "a-kind-word/audio/he/page-01.mp3": {
+    "source": "public/stories/a-kind-word/audio/he/page-01.mp3.b64",
+    "bytes": 110982,
+    "sha256": "24e06e77326240f93117b4c4f0588a9090a041303f542e8b1fb905461c429e67"
+  },
+  "a-kind-word/audio/he/page-02.mp3": {
+    "source": "public/stories/a-kind-word/audio/he/page-02.mp3.b64",
+    "bytes": 91396,
+    "sha256": "ae06de364645121082e74891e5c5fafc9c4400ad68d9dddd9876a76517153783"
+  },
+  "a-kind-word/audio/he/page-03.mp3": {
+    "source": "public/stories/a-kind-word/audio/he/page-03.mp3.b64",
+    "bytes": 37487,
+    "sha256": "e78b1ce77b32434674fa0b9c92135e4eecaeba74efe3e05a19b5b6d88828752c"
+  },
+  "a-kind-word/audio/he/page-04.mp3": {
+    "source": "public/stories/a-kind-word/audio/he/page-04.mp3.b64",
+    "bytes": 96632,
+    "sha256": "6f197cd9acc3d42c68ce2dedf8c014bc2a7aa49e2b3c8cf69c0f669ab669173b"
+  },
+  "a-kind-word/audio/he/page-05.mp3": {
+    "source": "public/stories/a-kind-word/audio/he/page-05.mp3.b64",
+    "bytes": 63084,
+    "sha256": "a37c58f1ab119a48ce069fcbecf23a4f80996fb25b7e11b40165353f2b2bafb8"
+  },
+  "a-kind-word/audio/he/page-06.mp3": {
+    "source": "public/stories/a-kind-word/audio/he/page-06.mp3.b64",
+    "bytes": 94499,
+    "sha256": "b49b1d02d8d0720559b32e2f2c8c3bfda10b4226988aef97d0ae5c8b48312e75"
+  },
+  "a-kind-word/audio/he/page-07.mp3": {
+    "source": "public/stories/a-kind-word/audio/he/page-07.mp3.b64",
+    "bytes": 107104,
+    "sha256": "76ac5225a2a824c04a1d2c48a85b06f55af01f26c7b71d62bfde118c8306efd6"
+  },
+  "a-kind-word/audio/he/page-08.mp3": {
+    "source": "public/stories/a-kind-word/audio/he/page-08.mp3.b64",
+    "bytes": 105165,
+    "sha256": "3bb0f466b2299b51e667eeddedf6887fe9e665c70f6cc5461da0059496bf4723"
+  },
+  "a-kind-word/cover.svg": {
+    "source": "public/stories/a-kind-word/cover.svg",
+    "bytes": 249784,
+    "sha256": "4daa043e7172ad3d380e21344db64f40d667b760ac5ca753c34390df9b6dca0b"
+  },
+  "a-kind-word/page-01.svg": {
+    "source": "public/stories/a-kind-word/page-01.svg",
+    "bytes": 249872,
+    "sha256": "924f1e4345f238396a0ac97bef10231e7283db5e487db6a6c404aed3538e0911"
+  },
+  "a-kind-word/page-02.svg": {
+    "source": "public/stories/a-kind-word/page-02.svg",
+    "bytes": 251072,
+    "sha256": "aa36e3b2c5c1d329c5584d41863627db21b88836798d0f4c270c492594d64f13"
+  },
+  "a-kind-word/page-03.svg": {
+    "source": "public/stories/a-kind-word/page-03.svg",
+    "bytes": 248668,
+    "sha256": "4ae823361be4d3289b0c56d1fef2ab909cc884535f327d374fe61c1d1644c91c"
+  },
+  "a-kind-word/page-04.svg": {
+    "source": "public/stories/a-kind-word/page-04.svg",
+    "bytes": 247832,
+    "sha256": "6e07e0e8ea9def8a2707e96cd338a4fd6165298e7e62b5ce16f360a7c5c738ce"
+  },
+  "a-kind-word/page-05.svg": {
+    "source": "public/stories/a-kind-word/page-05.svg",
+    "bytes": 250632,
+    "sha256": "d06c25cbec5e8822d72818790e6ce723d1bb6fdae7b5c39466a3ff17b683c087"
+  },
+  "a-kind-word/page-06.svg": {
+    "source": "public/stories/a-kind-word/page-06.svg",
+    "bytes": 249688,
+    "sha256": "f7449de9f31ac84a1c7cc0697d276f111dda03642d761d2953c4b9f1ab45c276"
+  },
+  "a-kind-word/page-07.svg": {
+    "source": "public/stories/a-kind-word/page-07.svg",
+    "bytes": 251396,
+    "sha256": "96c6ddaffbd9c49fe016c63ed921f72c5a2aff5a0ab14a8dab87af2f4523c071"
+  },
+  "a-kind-word/page-08.svg": {
+    "source": "public/stories/a-kind-word/page-08.svg",
+    "bytes": 246868,
+    "sha256": "fa8550026757a95728026a486d3c5c97eaaac706d3d7cb84a3c4a789ccc852cb"
+  },
+  "whats-your-name/audio/en/page-01.mp3": {
+    "source": "public/stories/whats-your-name/audio/en/page-01.mp3.b64",
+    "bytes": 109690,
+    "sha256": "b06caf52afa1c398657c05391e7ef0eee197b4f441da666ea024eacfa1386316"
+  },
+  "whats-your-name/audio/en/page-02.mp3": {
+    "source": "public/stories/whats-your-name/audio/en/page-02.mp3.b64",
+    "bytes": 125591,
+    "sha256": "c6ccd5ac6fc2d8f93fbc5c9d945c93c9c0286f52d2b57ac0be4f491958e1d489"
+  },
+  "whats-your-name/audio/en/page-03.mp3": {
+    "source": "public/stories/whats-your-name/audio/en/page-03.mp3.b64",
+    "bytes": 82153,
+    "sha256": "f7db3ab64f77b7a8826d1a1cc89064891bdfc7209e4af7cd8d229cf9dca872ce"
+  },
+  "whats-your-name/audio/en/page-04.mp3": {
+    "source": "public/stories/whats-your-name/audio/en/page-04.mp3.b64",
+    "bytes": 129082,
+    "sha256": "427d11b4dbc75cdce40e96593d41981cd2708142767078ca55d3a18023dbaa16"
+  },
+  "whats-your-name/audio/en/page-05.mp3": {
+    "source": "public/stories/whats-your-name/audio/en/page-05.mp3.b64",
+    "bytes": 109302,
+    "sha256": "0c072407e134458da1125ebde476f689368be495cf3a0f34bc04056dcbcf2dd0"
+  },
+  "whats-your-name/audio/en/page-06.mp3": {
+    "source": "public/stories/whats-your-name/audio/en/page-06.mp3.b64",
+    "bytes": 104842,
+    "sha256": "4d724f6863b2f758985ff7aaab20702eb1fba8fbe91f124005380a05cbdd04c1"
+  },
+  "whats-your-name/audio/en/page-07.mp3": {
+    "source": "public/stories/whats-your-name/audio/en/page-07.mp3.b64",
+    "bytes": 97473,
+    "sha256": "6cedaf4f5bc0aa73423f16cc3a9b605a1bdbd5e7c473ce3758c5cf5e265d872a"
+  },
+  "whats-your-name/audio/en/page-08.mp3": {
+    "source": "public/stories/whats-your-name/audio/en/page-08.mp3.b64",
+    "bytes": 143819,
+    "sha256": "4c76b9d79e9ae03dee15b470f86301cc39e5f045accb58bbaf604ac758baaae6"
+  },
+  "whats-your-name/audio/es/page-01.mp3": {
+    "source": "public/stories/whats-your-name/audio/es/page-01.mp3.b64",
+    "bytes": 123458,
+    "sha256": "4d2f1f3defb1e3e3bf2c98a8975bc64c7bd9af5527a81cca255ce2e61c2e82b0"
+  },
+  "whats-your-name/audio/es/page-02.mp3": {
+    "source": "public/stories/whats-your-name/audio/es/page-02.mp3.b64",
+    "bytes": 117252,
+    "sha256": "32477bab8bf595aee98b9c67722ab7fce15fe333067e3357e532fe824002aafa"
+  },
+  "whats-your-name/audio/es/page-03.mp3": {
+    "source": "public/stories/whats-your-name/audio/es/page-03.mp3.b64",
+    "bytes": 93788,
+    "sha256": "bfd395ced4ce56614af4ebd936d7a9116f17b8d81c4261541664e41455dec09d"
+  },
+  "whats-your-name/audio/es/page-04.mp3": {
+    "source": "public/stories/whats-your-name/audio/es/page-04.mp3.b64",
+    "bytes": 98830,
+    "sha256": "48fb6e242dae66381ccd2b0189f60ae7ac8ef89d54ff21e9a578b9537c72929a"
+  },
+  "whats-your-name/audio/es/page-05.mp3": {
+    "source": "public/stories/whats-your-name/audio/es/page-05.mp3.b64",
+    "bytes": 90879,
+    "sha256": "f3676bac2142e43d5dc0de0fc8430f55b02b45ed90e17062388faee5694f3c43"
+  },
+  "whats-your-name/audio/es/page-06.mp3": {
+    "source": "public/stories/whats-your-name/audio/es/page-06.mp3.b64",
+    "bytes": 99606,
+    "sha256": "1d60a18db141765aa99e017de66eec868d77ba1daf4bb732c108bbd09cd2f2b7"
+  },
+  "whats-your-name/audio/es/page-07.mp3": {
+    "source": "public/stories/whats-your-name/audio/es/page-07.mp3.b64",
+    "bytes": 75947,
+    "sha256": "7ed9d4f52e7a09211dcae2c4994e7a409c639b3a39ad3f10791068ed8ee7ac1a"
+  },
+  "whats-your-name/audio/es/page-08.mp3": {
+    "source": "public/stories/whats-your-name/audio/es/page-08.mp3.b64",
+    "bytes": 164181,
+    "sha256": "6fb146c9a6ab7e2f7b16e76535ee4d53520aa9133bd96eb7082576315c92a622"
+  },
+  "whats-your-name/audio/fr/page-01.mp3": {
+    "source": "public/stories/whats-your-name/audio/fr/page-01.mp3.b64",
+    "bytes": 143819,
+    "sha256": "2ec54f0a6b873d7902c4c9c677d885dcd69fdc9ce0fbfd1411cbe459c0b97ed9"
+  },
+  "whats-your-name/audio/fr/page-02.mp3": {
+    "source": "public/stories/whats-your-name/audio/fr/page-02.mp3.b64",
+    "bytes": 118028,
+    "sha256": "ac11b6602221f3ccb9d12eebadbc08ccdc19134cfea6d400b0289a06e5909034"
+  },
+  "whats-your-name/audio/fr/page-03.mp3": {
+    "source": "public/stories/whats-your-name/audio/fr/page-03.mp3.b64",
+    "bytes": 60046,
+    "sha256": "933dec1c412a619d556ce587f9a5c62952626c11b2d2233e74576a905c7a94d7"
+  },
+  "whats-your-name/audio/fr/page-04.mp3": {
+    "source": "public/stories/whats-your-name/audio/fr/page-04.mp3.b64",
+    "bytes": 96115,
+    "sha256": "a45180d587337fee6d593a88526c1349d4ab0bd698fb2b27814ebbac2459f4b5"
+  },
+  "whats-your-name/audio/fr/page-05.mp3": {
+    "source": "public/stories/whats-your-name/audio/fr/page-05.mp3.b64",
+    "bytes": 39684,
+    "sha256": "0de13d11c02cbeb86c54e9839a86b905d5090ded78514f3cef7fb4d79b6e6e94"
+  },
+  "whats-your-name/audio/fr/page-06.mp3": {
+    "source": "public/stories/whats-your-name/audio/fr/page-06.mp3.b64",
+    "bytes": 96891,
+    "sha256": "b2e008db27f9c98710539da109816d16616497e208100550dffe309dad009d2a"
+  },
+  "whats-your-name/audio/fr/page-07.mp3": {
+    "source": "public/stories/whats-your-name/audio/fr/page-07.mp3.b64",
+    "bytes": 80989,
+    "sha256": "0fd221ba1a285281323f0f391dec773b05b31d5324c1ac4f8b3e15d8d5d6b962"
+  },
+  "whats-your-name/audio/fr/page-08.mp3": {
+    "source": "public/stories/whats-your-name/audio/fr/page-08.mp3.b64",
+    "bytes": 159721,
+    "sha256": "ffa4bc28b7dea15a71241191b9d717619b556e051cc934fc103fd744568beccd"
+  },
+  "whats-your-name/audio/he/page-01.mp3": {
+    "source": "public/stories/whats-your-name/audio/he/page-01.mp3.b64",
+    "bytes": 112017,
+    "sha256": "a8f95fe5cd10beeeca59158daf72e4890686afa3553b132d8206942a77c91a53"
+  },
+  "whats-your-name/audio/he/page-02.mp3": {
+    "source": "public/stories/whats-your-name/audio/he/page-02.mp3.b64",
+    "bytes": 112792,
+    "sha256": "4aff7fc4fd035df7baa05381aec46e2f39415cba77bac59678038e572c4a4854"
+  },
+  "whats-your-name/audio/he/page-03.mp3": {
+    "source": "public/stories/whats-your-name/audio/he/page-03.mp3.b64",
+    "bytes": 82929,
+    "sha256": "546dfa7dd7bdb322033bd7b033b9ea4cad93e5a808bb1446aafcab4f9bf10471"
+  },
+  "whats-your-name/audio/he/page-04.mp3": {
+    "source": "public/stories/whats-your-name/audio/he/page-04.mp3.b64",
+    "bytes": 112792,
+    "sha256": "e30576993d96900ee6b3817eaaaa8903de926996a1423b1e6e41991377705fb4"
+  },
+  "whats-your-name/audio/he/page-05.mp3": {
+    "source": "public/stories/whats-your-name/audio/he/page-05.mp3.b64",
+    "bytes": 108526,
+    "sha256": "3e1e4d57ac55aea4b9d0b494c3b87e1946b522ef84c5f3032ee13914aac37b47"
+  },
+  "whats-your-name/audio/he/page-06.mp3": {
+    "source": "public/stories/whats-your-name/audio/he/page-06.mp3.b64",
+    "bytes": 99800,
+    "sha256": "0f4b109400092b8beca25d291c0acd39bb383daddc524a3b981a804856998fe8"
+  },
+  "whats-your-name/audio/he/page-07.mp3": {
+    "source": "public/stories/whats-your-name/audio/he/page-07.mp3.b64",
+    "bytes": 89910,
+    "sha256": "9d1d8256ecbec0cf2ffc4f01a800310255f1dbfc1f6e6ed781eff7754940bd49"
+  },
+  "whats-your-name/audio/he/page-08.mp3": {
+    "source": "public/stories/whats-your-name/audio/he/page-08.mp3.b64",
+    "bytes": 132378,
+    "sha256": "89d628d408cc88eadd23db1a6e7d401dd0b5ad99fc87b34f517bbff2e1c14951"
+  },
+  "whats-your-name/cover.svg": {
+    "source": "public/stories/whats-your-name/cover.svg",
+    "bytes": 240744,
+    "sha256": "0feae58ab111eccfcd53fbca7f46ad50268d4cc72c6589fdbfb7e00fdbf70419"
+  },
+  "whats-your-name/page-01.svg": {
+    "source": "public/stories/whats-your-name/page-01.svg",
+    "bytes": 242504,
+    "sha256": "fd3ee58ccd3a9023487741a66c1df7f8e9fee89c87366ad20a16e822d34ce5bf"
+  },
+  "whats-your-name/page-02.svg": {
+    "source": "public/stories/whats-your-name/page-02.svg",
+    "bytes": 240736,
+    "sha256": "3a6ce9a7fc7bda4aff6197d338196c262ad4be7a86f734711b777fab294f347b"
+  },
+  "whats-your-name/page-03.svg": {
+    "source": "public/stories/whats-your-name/page-03.svg",
+    "bytes": 244124,
+    "sha256": "9fe4d7812cbfde2c923986ab815a735b31475ff8933034f3cc49fd115a1f2854"
+  },
+  "whats-your-name/page-04.svg": {
+    "source": "public/stories/whats-your-name/page-04.svg",
+    "bytes": 244044,
+    "sha256": "8343d0077e0d9055984db295ad4c2bbe1ebe51e368c0323f799fcadc527974b6"
+  },
+  "whats-your-name/page-05.svg": {
+    "source": "public/stories/whats-your-name/page-05.svg",
+    "bytes": 247368,
+    "sha256": "d8f357bc0d02b7051878ba134d1703591e8f2cabbbec3f6169debee5ca6f6aae"
+  },
+  "whats-your-name/page-06.svg": {
+    "source": "public/stories/whats-your-name/page-06.svg",
+    "bytes": 246552,
+    "sha256": "09c5b6c00c0348f66afd6bb9084b7d8a41c77134392ee9dd9759b3671e980849"
+  },
+  "whats-your-name/page-07.svg": {
+    "source": "public/stories/whats-your-name/page-07.svg",
+    "bytes": 246904,
+    "sha256": "645845a035aaceda1329949af869c42d13af499a8f03939fe078c56f48c7238e"
+  },
+  "whats-your-name/page-08.svg": {
+    "source": "public/stories/whats-your-name/page-08.svg",
+    "bytes": 242952,
+    "sha256": "dc1d66e7551667145df48673bb24cdf09fa59bc885eb4f854b367499304fb6ec"
+  }
+}
