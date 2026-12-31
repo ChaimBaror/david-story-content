@@ -1,0 +1,3248 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "id": "davids-guest-1-hello",
+  "slug": "davids-guest-1-hello",
+  "status": "approved",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-31T11:53:08.583Z",
+  "featured": false,
+  "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+  ],
+  "level": "A1",
+  "audience": "kids",
+  "ageGroup": "3-5",
+  "minutes": 3,
+  "topics": [
+    "לימודי",
+    "משפחה"
+  ],
+  "values": [
+    "כבוד",
+    "טוב־לב"
+  ],
+  "tags": [
+    "ברכות",
+    "נימוסים",
+    "אורחים",
+    "שלום"
+  ],
+  "titles": {
+    "en": "Hello, Who's There?",
+    "es": "¡Hola! ¿Quién viene?",
+    "fr": "Bonjour, qui vient ?",
+    "he": "אהלן, מי בא?"
+  },
+  "summaries": {
+    "en": "A knock at the door — Cousin Omar comes to visit David. David learns to greet, introduce themselves, and say please and thank you.",
+    "es": "Tocan a la puerta: su primo Omar viene a visitar a David. David aprende a saludar, a presentarse y a decir por favor y gracias.",
+    "fr": "On frappe à la porte : son cousin Omar vient rendre visite à David. David apprend à saluer, à se présenter et à dire s'il te plaît et merci.",
+    "he": "דפיקה בדלת — בן דוד עומר באה לבקר את דוד. דוד לומד לברך, להציג את עצמם ולהגיד בבקשה ותודה."
+  },
+  "credits": {
+    "author": "סיפור מקורי של סיפורי דוד",
+    "illustrator": "סיפורי דוד",
+    "source": "סיפור מקורי של סיפורי דוד"
+  },
+  "cover": {
+    "key": "davids-guest-1-hello/cover.svg",
+    "mime": "image/svg+xml"
+  },
+  "pages": [
+    {
+      "id": "davids-guest-1-hello-1",
+      "image": {
+        "key": "davids-guest-1-hello/page-01.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Knock knock! Someone is knocking on David's door. David asks: Who's there? Cousin Omar says: Hello! Good morning! Someone is saying hello and good morning behind the door.",
+        "es": "¡Toc, toc! Alguien llama a la puerta de David. David pregunta: ¿Quién viene? primo Omar dice: ¡Hola! ¡Buenos días! Alguien dice hola y buenos días detrás de la puerta.",
+        "fr": "Toc toc ! Quelqu'un frappe à la porte de David. David demande : Qui vient ? cousin Omar dit : Bonjour ! Bonjour ! Quelqu'un dit bonjour derrière la porte.",
+        "he": "טוק טוק! מישהו דופק בדלת של דוד. דוד שואל: מי בא? בן דוד עומר אומר: שלום! בוקר טוב! מישהו אומר שלום ובוקר טוב מאחורי הדלת."
+      },
+      "textNikud": "טוּק טוּק! מִישֶׁהוּ דּוֹפֵק בַּדֶּלֶת שֶׁל דָּוִד. דָּוִד שׁוֹאֵל: מִי בָּא? בֶּן דּוֹד עוֹמֶר אוֹמֵר: שָׁלוֹם! בֹּקֶר טוֹב! מִישֶׁהוּ אוֹמֵר שָׁלוֹם וּבֹקֶר טוֹב מֵאֲחוֹרֵי הַדֶּלֶת.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/he/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.55,
+            1.16,
+            1.77,
+            2.29,
+            2.81,
+            3.16,
+            3.76,
+            4.2,
+            4.89,
+            5.24,
+            5.76,
+            6.11,
+            6.54,
+            7.06,
+            7.75,
+            8.45,
+            8.88,
+            9.49,
+            10.1,
+            10.62,
+            11.14,
+            11.66,
+            12.09,
+            12.79
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/en/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.55,
+            1.11,
+            1.66,
+            1.91,
+            2.52,
+            2.77,
+            3.26,
+            3.76,
+            4.19,
+            4.68,
+            5.05,
+            5.6,
+            6.1,
+            6.47,
+            6.96,
+            7.51,
+            7.88,
+            8.56,
+            9.12,
+            9.36,
+            9.86,
+            10.29,
+            10.6,
+            10.97,
+            11.52,
+            12.01,
+            12.32
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/es/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.59,
+            1.06,
+            1.66,
+            2.12,
+            2.32,
+            2.59,
+            3.13,
+            3.39,
+            3.99,
+            4.46,
+            5.26,
+            5.73,
+            6.33,
+            6.8,
+            7.2,
+            7.74,
+            8.27,
+            8.8,
+            9.34,
+            9.94,
+            10.34,
+            10.74,
+            10.94,
+            11.48,
+            11.88,
+            12.41,
+            12.68,
+            12.95
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/fr/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.44,
+            0.76,
+            1.02,
+            1.66,
+            2.18,
+            2.37,
+            2.63,
+            3.08,
+            3.34,
+            3.92,
+            4.37,
+            4.95,
+            5.21,
+            5.53,
+            5.98,
+            6.24,
+            6.75,
+            7.14,
+            7.46,
+            7.72,
+            8.29,
+            8.55,
+            9.13,
+            9.39,
+            10.03,
+            10.35,
+            10.93,
+            11.58,
+            11.84
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-1-hello-2",
+      "image": {
+        "key": "davids-guest-1-hello/page-02.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "David opens the door and smiles a big smile. David says: Hello! Good morning! Cousin Omar says: Hello, David! Hello! The guest says hello to David, and hello to you too.",
+        "es": "David abre la puerta y sonríe con una gran sonrisa. David dice: ¡Hola! ¡Buenos días! primo Omar dice: ¡Hola, David! ¡Hola! El invitado dice hola a David, y hola a ti también.",
+        "fr": "David ouvre la porte et fait un grand sourire. David dit : Bonjour ! Bonjour ! cousin Omar dit : Bonjour, David ! Bonjour ! L'invité dit bonjour à David, et bonjour à toi aussi.",
+        "he": "דוד פותח את הדלת ומחייך חיוך גדול. דוד אומר: שלום! בוקר טוב! בן דוד עומר אומר: שלום, דוד! שלום! האורח אומר שלום לדוד, ושלום גם לך."
+      },
+      "textNikud": "דָּוִד פּוֹתֵחַ אֶת הַדֶּלֶת וּמְחַיֵּךְ חִיּוּךְ גָּדוֹל. דָּוִד אוֹמֵר: שָׁלוֹם! בֹּקֶר טוֹב! בֶּן דּוֹד עוֹמֶר אוֹמֵר: שָׁלוֹם, דָּוִד! שָׁלוֹם! הָאוֹרֵחַ אוֹמֵר שָׁלוֹם לְדָוִד, וְשָׁלוֹם גַּם לְךָ.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/he/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.53,
+            1.03,
+            1.36,
+            1.86,
+            2.44,
+            2.94,
+            3.6,
+            4.01,
+            4.68,
+            5.34,
+            5.75,
+            6.33,
+            6.67,
+            7.08,
+            7.58,
+            8.24,
+            8.9,
+            9.48,
+            10.15,
+            10.73,
+            11.22,
+            11.72,
+            12.38,
+            12.96,
+            13.3
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/en/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.58,
+            1.04,
+            1.38,
+            1.77,
+            2.1,
+            2.63,
+            2.83,
+            3.16,
+            3.75,
+            4.22,
+            4.74,
+            5.34,
+            5.74,
+            6.46,
+            6.99,
+            7.39,
+            7.92,
+            8.51,
+            9.1,
+            9.7,
+            10.03,
+            10.49,
+            10.89,
+            11.35,
+            11.61,
+            12.21,
+            12.54,
+            13,
+            13.27,
+            13.6
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/es/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.65,
+            1.11,
+            1.42,
+            2.03,
+            2.26,
+            2.87,
+            3.25,
+            3.63,
+            4.09,
+            4.93,
+            5.46,
+            6.07,
+            6.68,
+            7.29,
+            7.9,
+            8.44,
+            8.89,
+            9.5,
+            10.11,
+            10.8,
+            11.41,
+            11.72,
+            12.48,
+            12.94,
+            13.39,
+            13.62,
+            14.31,
+            14.54,
+            15,
+            15.23,
+            15.53
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/fr/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.56,
+            1,
+            1.25,
+            1.69,
+            1.94,
+            2.32,
+            2.57,
+            3.01,
+            3.7,
+            4.14,
+            4.45,
+            4.7,
+            5.27,
+            5.52,
+            6.08,
+            6.34,
+            6.84,
+            7.22,
+            7.53,
+            7.78,
+            8.47,
+            8.91,
+            9.16,
+            9.73,
+            9.98,
+            10.54,
+            10.86,
+            11.42,
+            11.61,
+            12.18,
+            12.43,
+            12.99,
+            13.18,
+            13.49
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-1-hello-3",
+      "image": {
+        "key": "davids-guest-1-hello/page-03.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "The guest comes into the house. He is David's cousin. Cousin Omar says: I am Cousin Omar. I am David's cousin. Cousin Omar is a good cousin of David.",
+        "es": "El invitado entra en la casa. Es el primo de David. primo Omar dice: Soy primo Omar. Soy el primo de David. primo Omar es un buen primo de David.",
+        "fr": "L'invité entre dans la maison. C'est le cousin de David. cousin Omar dit : Je suis cousin Omar. Je suis le cousin de David. cousin Omar est un bon cousin de David.",
+        "he": "האורח נכנס הביתה. הוא בן דוד של דוד. בן דוד עומר אומר: אני בן דוד עומר. אני בן דוד של דוד. בן דוד עומר הוא בן דוד טוב של דוד."
+      },
+      "textNikud": "הָאוֹרֵחַ נִכְנָס הַבַּיְתָה. הוּא בֶּן דּוֹד שֶׁל דָּוִד. בֶּן דּוֹד עוֹמֶר אוֹמֵר: אֲנִי בֶּן דּוֹד עוֹמֶר. אֲנִי בֶּן דּוֹד שֶׁל דָּוִד. בֶּן דּוֹד עוֹמֶר הוּא בֶּן דּוֹד טוֹב שֶׁל דָּוִד.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/he/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.65,
+            1.1,
+            1.78,
+            2.15,
+            2.46,
+            2.83,
+            3.13,
+            3.66,
+            3.96,
+            4.34,
+            4.79,
+            5.39,
+            5.77,
+            6.07,
+            6.45,
+            7.05,
+            7.43,
+            7.73,
+            8.11,
+            8.41,
+            8.94,
+            9.24,
+            9.61,
+            10.07,
+            10.44,
+            10.74,
+            11.12,
+            11.5,
+            11.8
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/en/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.47,
+            0.96,
+            1.46,
+            1.88,
+            2.23,
+            2.86,
+            3.14,
+            3.43,
+            3.99,
+            4.69,
+            5.25,
+            5.68,
+            6.24,
+            6.45,
+            6.73,
+            7.29,
+            7.86,
+            8.07,
+            8.35,
+            8.91,
+            9.62,
+            10.18,
+            10.6,
+            10.88,
+            11.09,
+            11.52,
+            12.08,
+            12.36
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/es/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.4,
+            1.11,
+            1.61,
+            1.89,
+            2.18,
+            2.75,
+            3.03,
+            3.31,
+            3.81,
+            4.09,
+            4.73,
+            5.23,
+            5.66,
+            6.22,
+            6.58,
+            7.08,
+            7.64,
+            8,
+            8.28,
+            8.78,
+            9.06,
+            9.7,
+            10.2,
+            10.62,
+            10.91,
+            11.19,
+            11.62,
+            12.11,
+            12.4
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/fr/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.7,
+            1.14,
+            1.53,
+            1.78,
+            2.42,
+            2.8,
+            3.06,
+            3.57,
+            3.83,
+            4.4,
+            4.91,
+            5.3,
+            5.62,
+            5.87,
+            6.13,
+            6.51,
+            7.02,
+            7.53,
+            7.79,
+            8.17,
+            8.43,
+            8.94,
+            9.2,
+            9.77,
+            10.28,
+            10.67,
+            10.99,
+            11.24,
+            11.56,
+            12.07,
+            12.33
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-1-hello-4",
+      "image": {
+        "key": "davids-guest-1-hello/page-04.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "David asks Cousin Omar: How are you? Cousin Omar says: I'm fine! How are you? Cousin Omar is fine, and he asks: How are you?",
+        "es": "David pregunta a primo Omar: ¿Cómo estás? primo Omar dice: ¡Estoy bien! ¿Cómo estás, amigo? primo Omar está bien, y pregunta: ¿Cómo estás?",
+        "fr": "David demande à cousin Omar : Comment vas-tu ? cousin Omar dit : Je vais bien ! Comment vas-tu, ami ? cousin Omar va bien, et il demande : Comment vas-tu ?",
+        "he": "דוד שואל את בן דוד עומר: מה שלומך? בן דוד עומר אומר: אני בסדר! מה שלומך? בן דוד עומר בסדר, והוא שואל: מה שלומך?"
+      },
+      "textNikud": "דָּוִד שׁוֹאֵל אֶת בֶּן דּוֹד עוֹמֶר: מַה שְׁלוֹמֵךְ? בֶּן דּוֹד עוֹמֶר אוֹמֵר: אֲנִי בְּסֵדֶר! מַה שְׁלוֹמְךָ? בֶּן דּוֹד עוֹמֶר בְּסֵדֶר, וְהוּא שׁוֹאֵל: מַה שְׁלוֹמֵךְ?",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/he/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.51,
+            0.98,
+            1.3,
+            1.61,
+            2.01,
+            2.63,
+            2.95,
+            3.66,
+            3.97,
+            4.36,
+            4.84,
+            5.46,
+            5.86,
+            6.49,
+            6.8,
+            7.51,
+            7.82,
+            8.21,
+            8.69,
+            9.31,
+            9.79,
+            10.42,
+            10.73
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/en/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.59,
+            1,
+            1.54,
+            2.09,
+            2.43,
+            2.77,
+            3.24,
+            3.78,
+            4.19,
+            4.73,
+            5,
+            5.55,
+            5.89,
+            6.23,
+            6.7,
+            7.24,
+            7.65,
+            7.92,
+            8.46,
+            8.8,
+            9.07,
+            9.62,
+            9.96,
+            10.3
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/es/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.63,
+            1.36,
+            1.58,
+            2.09,
+            2.67,
+            3.11,
+            3.76,
+            4.27,
+            4.71,
+            5.29,
+            5.8,
+            6.38,
+            6.82,
+            7.47,
+            8.13,
+            8.64,
+            9.08,
+            9.51,
+            10.1,
+            10.32,
+            11.19,
+            11.63
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/fr/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.53,
+            1.07,
+            1.25,
+            1.72,
+            2.08,
+            2.31,
+            2.85,
+            3.26,
+            3.5,
+            3.97,
+            4.33,
+            4.62,
+            4.86,
+            5.1,
+            5.45,
+            5.81,
+            6.05,
+            6.58,
+            7.11,
+            7.41,
+            7.64,
+            8.12,
+            8.47,
+            8.71,
+            9.19,
+            9.42,
+            9.66,
+            10.19,
+            10.43,
+            10.96,
+            11.38
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-1-hello-5",
+      "image": {
+        "key": "davids-guest-1-hello/page-05.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "David brings water and hot tea to the table. Cousin Omar says: Tea, please. Thank you very much, David! Cousin Omar says please, and then she says thank you.",
+        "es": "David trae agua y té caliente a la mesa. primo Omar dice: Té, por favor. ¡Muchas gracias, David! primo Omar dice por favor, y luego dice gracias.",
+        "fr": "David apporte de l'eau et du thé chaud à table. cousin Omar dit : Du thé, s'il te plaît. Merci beaucoup, David ! cousin Omar dit s'il te plaît, puis elle dit merci.",
+        "he": "דוד מביא מים ותה חם לשולחן. בן דוד עומר אומר: תה, בבקשה. תודה רבה, דוד! בן דוד עומר אומר בבקשה, ואז אומר תודה."
+      },
+      "textNikud": "דָּוִד מֵבִיא מַיִם וְתֵה חַם לַשֻּׁלְחָן. בֶּן דּוֹד עוֹמֶר אוֹמֵר: תֵּה, בְּבַקָּשָׁה. תּוֹדָה רַבָּה, דָּוִד! בֶּן דּוֹד עוֹמֶר אוֹמֵר בְּבַקָּשָׁה, וְאָז אוֹמֵר תּוֹדָה.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/he/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.52,
+            1,
+            1.4,
+            1.81,
+            2.13,
+            2.85,
+            3.17,
+            3.57,
+            4.05,
+            4.69,
+            5.18,
+            5.9,
+            6.38,
+            6.94,
+            7.5,
+            7.83,
+            8.23,
+            8.71,
+            9.19,
+            9.91,
+            10.31,
+            10.79
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/en/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.54,
+            1.03,
+            1.45,
+            1.75,
+            2.06,
+            2.36,
+            2.6,
+            2.9,
+            3.45,
+            3.93,
+            4.3,
+            4.78,
+            5.21,
+            5.81,
+            6.23,
+            6.54,
+            6.9,
+            7.39,
+            7.93,
+            8.41,
+            8.78,
+            9.14,
+            9.75,
+            10.05,
+            10.41,
+            10.71,
+            11.08,
+            11.5
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/es/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.6,
+            1.01,
+            1.42,
+            1.63,
+            1.9,
+            2.59,
+            2.79,
+            3.07,
+            3.62,
+            4.1,
+            4.51,
+            5.06,
+            5.47,
+            5.81,
+            6.43,
+            6.98,
+            7.73,
+            8.35,
+            8.83,
+            9.24,
+            9.65,
+            9.99,
+            10.61,
+            10.81,
+            11.29,
+            11.7
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/fr/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.53,
+            1.07,
+            1.31,
+            1.66,
+            1.9,
+            2.13,
+            2.43,
+            2.85,
+            3.02,
+            3.56,
+            4.03,
+            4.39,
+            4.68,
+            4.92,
+            5.16,
+            5.57,
+            5.87,
+            6.1,
+            6.64,
+            7.05,
+            7.76,
+            8.18,
+            8.42,
+            8.89,
+            9.24,
+            9.54,
+            9.84,
+            10.07,
+            10.61,
+            10.96,
+            11.32,
+            11.61
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-1-hello-6",
+      "image": {
+        "key": "davids-guest-1-hello/page-06.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Now it's your turn. Do you want water? Cousin Omar says: Ha ha! Not thank you — please! Water, please. You said thank you instead of please, and everyone laughs. Now: please!",
+        "es": "Ahora te toca a ti, amigo. ¿Quieres agua? primo Omar dice: ¡Ja, ja! No gracias: ¡por favor! Agua, por favor. Dijiste gracias en vez de por favor, y todos se ríen. Ahora: ¡por favor!",
+        "fr": "À toi maintenant, ami. Tu veux de l'eau ? cousin Omar dit : Ha ha ! Pas merci : s'il te plaît ! De l'eau, s'il te plaît. Tu as dit merci au lieu de s'il te plaît, et tout le monde rit. Maintenant : s'il te plaît !",
+        "he": "עכשיו תורך. אתה רוצה מים? בן דוד עומר אומר: חה חה! לא תודה — בבקשה! מים, בבקשה. אמרת תודה במקום בבקשה, וכולם צוחקים. עכשיו: בבקשה!"
+      },
+      "textNikud": "עַכְשָׁו תּוֹרְךָ. אַתָּה רוֹצֶה מַיִם? בֶּן דּוֹד עוֹמֶר אוֹמֵר: חָה חָה! לֹא תּוֹדָה — בְּבַקָּשָׁה! מַיִם, בְּבַקָּשָׁה. אָמַרְתָּ תּוֹדָה בִּמְקוֹם בְּבַקָּשָׁה, וְכֻלָּם צוֹחֲקִים. עַכְשָׁו: בְּבַקָּשָׁה!",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/he/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.64,
+            1.34,
+            1.77,
+            2.29,
+            2.9,
+            3.25,
+            3.68,
+            4.2,
+            4.9,
+            5.25,
+            5.77,
+            6.11,
+            6.64,
+            6.81,
+            7.59,
+            8.2,
+            8.98,
+            9.5,
+            10.02,
+            10.63,
+            11.41,
+            11.94,
+            12.8,
+            13.5
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/en/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.46,
+            0.8,
+            1.2,
+            1.74,
+            2.01,
+            2.35,
+            2.76,
+            3.37,
+            3.91,
+            4.31,
+            4.85,
+            5.12,
+            5.53,
+            5.87,
+            6.34,
+            6.68,
+            6.81,
+            7.49,
+            8.1,
+            8.78,
+            9.11,
+            9.52,
+            9.99,
+            10.33,
+            10.94,
+            11.21,
+            11.89,
+            12.22,
+            12.9,
+            13.58,
+            14.05
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/es/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.62,
+            0.9,
+            1.32,
+            1.53,
+            1.96,
+            2.6,
+            3.23,
+            3.8,
+            4.29,
+            4.72,
+            5.28,
+            5.71,
+            6.13,
+            6.41,
+            7.19,
+            7.55,
+            8.18,
+            8.75,
+            9.1,
+            9.74,
+            10.37,
+            11.01,
+            11.29,
+            11.65,
+            11.93,
+            12.28,
+            12.92,
+            13.13,
+            13.63,
+            13.91,
+            14.48,
+            15.11,
+            15.47
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/fr/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.29,
+            0.57,
+            1.36,
+            1.76,
+            1.99,
+            2.33,
+            2.55,
+            2.89,
+            3.12,
+            3.57,
+            3.91,
+            4.19,
+            4.42,
+            4.65,
+            4.87,
+            5.1,
+            5.38,
+            5.78,
+            6,
+            6.29,
+            6.51,
+            6.91,
+            7.13,
+            7.36,
+            7.81,
+            8.1,
+            8.32,
+            8.83,
+            9.06,
+            9.28,
+            9.57,
+            9.96,
+            10.19,
+            10.53,
+            10.75,
+            11.04,
+            11.26,
+            11.77,
+            12,
+            12.34,
+            12.56,
+            12.96,
+            13.36,
+            14.03,
+            14.26,
+            14.54,
+            14.77,
+            15.17
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-1-hello-7",
+      "image": {
+        "key": "davids-guest-1-hello/page-07.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Everyone greets each other, again and again, like a game. Cousin Omar says: Hello! Good morning! How are you? I'm fine! Please! Thank you! Goodbye! Hello and good morning, how are you and I'm fine — everyone smiles.",
+        "es": "Todos se saludan, una y otra vez, como un juego. primo Omar dice: ¡Hola! ¡Buenos días! ¿Cómo estás? ¡Estoy bien! ¡Por favor! ¡Gracias! ¡Adiós! Hola y buenos días, cómo estás y estoy bien: todos sonríen.",
+        "fr": "Tout le monde se salue, encore et encore, comme un jeu. cousin Omar dit : Bonjour ! Bonjour ! Comment vas-tu ? Je vais bien ! S'il te plaît ! Merci ! Au revoir ! Bonjour et bonjour, comment vas-tu et je vais bien : tout le monde sourit.",
+        "he": "כולם מברכים זה את זה, שוב ושוב, כמו משחק. בן דוד עומר אומר: שלום! בוקר טוב! מה שלומך? אני בסדר! בבקשה! תודה! להתראות! שלום ובוקר טוב, מה שלומך ואני בסדר — כולם מחייכים."
+      },
+      "textNikud": "כֻּלָּם מְבָרְכִים זֶה אֶת זֶה, שׁוּב וָשׁוּב, כְּמוֹ מִשְׂחָק. בֶּן דּוֹד עוֹמֶר אוֹמֵר: שָׁלוֹם! בֹּקֶר טוֹב! מַה שְׁלוֹמְךָ? אֲנִי בְּסֵדֶר! בְּבַקָּשָׁה! תּוֹדָה! לְהִתְרָאוֹת! שָׁלוֹם וּבֹקֶר טוֹב, מַה שְׁלוֹמְךָ וַאֲנִי בְּסֵדֶר — כֻּלָּם מְחַיְּכִים.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/he/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.56,
+            1.26,
+            1.62,
+            1.97,
+            2.49,
+            2.93,
+            3.64,
+            4.08,
+            4.78,
+            5.13,
+            5.57,
+            6.1,
+            6.8,
+            7.51,
+            7.95,
+            8.56,
+            8.92,
+            9.71,
+            10.15,
+            10.85,
+            11.64,
+            12.35,
+            13.31,
+            13.84,
+            14.37,
+            14.99,
+            15.34,
+            15.95,
+            16.48,
+            17.01,
+            17.18,
+            17.62
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/en/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.74,
+            1.23,
+            1.6,
+            2.15,
+            2.58,
+            2.89,
+            3.44,
+            3.81,
+            4,
+            4.49,
+            4.98,
+            5.35,
+            5.84,
+            6.4,
+            6.77,
+            7.44,
+            7.75,
+            8.06,
+            8.49,
+            8.74,
+            9.23,
+            9.85,
+            10.28,
+            10.71,
+            11.38,
+            11.82,
+            12.12,
+            12.49,
+            13.17,
+            13.48,
+            13.78,
+            14.09,
+            14.4,
+            14.65,
+            15.02,
+            15.14,
+            15.75
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/es/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.57,
+            0.82,
+            1.53,
+            1.85,
+            2.04,
+            2.42,
+            2.87,
+            3.25,
+            3.51,
+            4.09,
+            4.53,
+            4.92,
+            5.43,
+            5.94,
+            6.45,
+            6.96,
+            7.35,
+            7.92,
+            8.37,
+            8.88,
+            9.2,
+            9.78,
+            10.48,
+            11.06,
+            11.44,
+            11.63,
+            12.15,
+            12.66,
+            13.04,
+            13.49,
+            13.68,
+            14.13,
+            14.64,
+            15.09
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/fr/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.46,
+            0.69,
+            1.09,
+            1.32,
+            1.83,
+            2.29,
+            2.52,
+            3.09,
+            3.49,
+            3.72,
+            4.12,
+            4.57,
+            4.92,
+            5.2,
+            5.43,
+            5.95,
+            6.17,
+            6.69,
+            6.92,
+            7.43,
+            7.83,
+            8.06,
+            8.29,
+            8.63,
+            8.97,
+            9.2,
+            9.49,
+            9.71,
+            10.11,
+            10.34,
+            10.74,
+            10.97,
+            11.2,
+            11.66,
+            11.88,
+            12.4,
+            12.63,
+            13.25,
+            13.77,
+            14.17,
+            14.4,
+            14.63,
+            14.97,
+            15.31,
+            15.54,
+            15.88,
+            16.11,
+            16.51
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-1-hello-8",
+      "image": {
+        "key": "davids-guest-1-hello/page-08.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "In the afternoon. Cousin Omar goes home, and David waves his hand. Cousin Omar says: Goodbye, David! Goodbye! You are a good cousin. Goodbye, Cousin Omar! You are a good cousin. Goodbye!",
+        "es": "Por la tarde. primo Omar se va a casa, y David saluda con la mano. primo Omar dice: ¡Adiós, David! ¡Adiós! Eres un buen primo. ¡Adiós, primo Omar! Eres un buen primo. ¡Adiós!",
+        "fr": "L'après-midi. cousin Omar rentre à la maison, et David fait un signe de la main. cousin Omar dit : Au revoir, David ! Au revoir ! Tu es un bon cousin. Au revoir, cousin Omar ! Tu es un bon cousin. Au revoir !",
+        "he": "אחר הצהריים. בן דוד עומר הולך הביתה, ודוד מנופף ביד. בן דוד עומר אומר: להתראות, דוד! להתראות! אתה בן דוד טוב. להתראות, בן דוד עומר! אתה בן דוד טוב. להתראות!"
+      },
+      "textNikud": "אַחַר הַצָּהֳרַיִם. בֶּן דּוֹד עוֹמֶר הוֹלֵךְ הַבַּיְתָה, וְדָוִד מְנוֹפֵף בְּיָד. בֶּן דּוֹד עוֹמֶר אוֹמֵר: לְהִתְרָאוֹת, דָּוִד! לְהִתְרָאוֹת! אַתָּה בֶּן דּוֹד טוֹב. לְהִתְרָאוֹת, בֶּן דּוֹד עוֹמֶר! אַתָּה בֶּן דּוֹד טוֹב. לְהִתְרָאוֹת!",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/he/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.5,
+            1.27,
+            1.58,
+            1.97,
+            2.43,
+            2.89,
+            3.58,
+            4.04,
+            4.58,
+            5.12,
+            5.43,
+            5.81,
+            6.27,
+            6.89,
+            7.73,
+            8.27,
+            9.12,
+            9.5,
+            9.81,
+            10.2,
+            10.73,
+            11.58,
+            11.89,
+            12.27,
+            12.89,
+            13.27,
+            13.58,
+            13.96,
+            14.5
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/en/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.38,
+            0.71,
+            1.57,
+            2.09,
+            2.49,
+            2.88,
+            3.41,
+            3.74,
+            4.2,
+            4.66,
+            4.98,
+            5.51,
+            6.04,
+            6.43,
+            6.96,
+            7.68,
+            8.27,
+            8.99,
+            9.32,
+            9.65,
+            9.85,
+            10.24,
+            10.9,
+            11.62,
+            12.15,
+            12.67,
+            13,
+            13.33,
+            13.53,
+            13.92,
+            14.58
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/es/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.47,
+            0.74,
+            1.36,
+            1.85,
+            2.26,
+            2.54,
+            2.81,
+            3.02,
+            3.57,
+            3.78,
+            4.26,
+            4.82,
+            5.16,
+            5.44,
+            5.99,
+            6.47,
+            6.89,
+            7.44,
+            8.06,
+            8.68,
+            9.3,
+            9.72,
+            10,
+            10.41,
+            11.03,
+            11.65,
+            12.14,
+            12.69,
+            13.1,
+            13.38,
+            13.79,
+            14.42
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-1-hello/audio/fr/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            1.04,
+            1.57,
+            1.96,
+            2.49,
+            2.69,
+            2.95,
+            3.61,
+            3.87,
+            4.33,
+            4.73,
+            4.99,
+            5.45,
+            5.72,
+            5.98,
+            6.51,
+            7.03,
+            7.43,
+            7.76,
+            8.02,
+            8.28,
+            8.94,
+            9.4,
+            9.67,
+            9.93,
+            10.46,
+            10.72,
+            10.98,
+            11.25,
+            11.51,
+            11.84,
+            12.5,
+            12.76,
+            13.42,
+            13.95,
+            14.34,
+            14.61,
+            14.87,
+            15.13,
+            15.4,
+            15.72,
+            16.38,
+            16.65,
+            17.17
+          ]
+        }
+      }
+    }
+  ],
+  "sentences": [],
+  "questions": [
+    {
+      "id": "guest1-q1",
+      "prompt": {
+        "en": "Who comes to visit David?",
+        "es": "¿Quién viene a visitar a David?",
+        "fr": "Qui vient rendre visite à David ?",
+        "he": "מי בא לבקר את דוד?"
+      },
+      "options": {
+        "en": [
+          "Cousin Omar",
+          "Cousin Sam",
+          "Aunt Salma"
+        ],
+        "es": [
+          "primo Omar",
+          "primo Sam",
+          "tía Salma"
+        ],
+        "fr": [
+          "cousin Omar",
+          "cousin Sam",
+          "tante Salma"
+        ],
+        "he": [
+          "בן דוד עומר",
+          "בן דוד סאם",
+          "דודה סלמה"
+        ]
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "guest1-q2",
+      "prompt": {
+        "en": "What word do we say when we receive something?",
+        "es": "¿Qué palabra decimos cuando recibimos algo?",
+        "fr": "Quel mot dit-on quand on reçoit quelque chose ?",
+        "he": "איזו מילה אומרים כשמקבלים משהו?"
+      },
+      "options": {
+        "en": [
+          "Please",
+          "Thank you",
+          "Goodbye"
+        ],
+        "es": [
+          "Por favor",
+          "Gracias",
+          "Adiós"
+        ],
+        "fr": [
+          "S'il te plaît",
+          "Merci",
+          "Au revoir"
+        ],
+        "he": [
+          "בבקשה",
+          "תודה",
+          "להתראות"
+        ]
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "guest1-q3",
+      "prompt": {
+        "en": "Who would you like to greet today?",
+        "es": "¿A quién te gustaría saludar hoy?",
+        "fr": "Qui aimerais-tu saluer aujourd'hui ?",
+        "he": "את מי הייתם רוצים לברך היום?"
+      },
+      "options": {
+        "en": [
+          "A cousin",
+          "Mom",
+          "The teacher"
+        ],
+        "es": [
+          "Un primo",
+          "Mamá",
+          "La maestra"
+        ],
+        "fr": [
+          "Un cousin",
+          "Maman",
+          "La maîtresse"
+        ],
+        "he": [
+          "בן דוד",
+          "אמא",
+          "המורה"
+        ]
+      },
+      "correctIndex": 1
+    }
+  ],
+  "mixed": {
+    "topic": "greetings",
+    "titles": {
+      "ar": "مرحبا، من جاء؟",
+      "en": "Hello, Who's There?",
+      "es": "¡Hola! ¿Quién viene?",
+      "fr": "Bonjour, qui vient ?",
+      "he": "אהלן, מי בא?"
+    },
+    "concepts": [
+      "hello",
+      "good-morning",
+      "how-are-you",
+      "im-fine",
+      "please",
+      "thank-you",
+      "goodbye",
+      "cousin"
+    ],
+    "lines": [
+      {
+        "id": "p1-narrator",
+        "pageIndex": 0,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [],
+        "text": {
+          "ar": "طق طق! شخص ما يطرق باب {david}. يسأل {david}: من جاء؟",
+          "en": "Knock knock! Someone is knocking on {david}'s door. {david} asks: Who's there?",
+          "es": "¡Toc, toc! Alguien llama a la puerta de {david}. {david} pregunta: ¿Quién viene?",
+          "fr": "Toc toc ! Quelqu'un frappe à la porte de {david}. {david} demande : Qui vient ?",
+          "he": "טוק טוק! מישהו דופק בדלת של {david}. {david} שואל: מי בא?"
+        },
+        "audio": {
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p1-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.5,
+              1.08,
+              1.56,
+              1.94,
+              2.51,
+              2.99,
+              3.76,
+              4.33,
+              5.1,
+              5.48
+            ]
+          },
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p1-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.53,
+              1.11,
+              1.69,
+              2.18,
+              2.68,
+              3.01,
+              3.58,
+              4,
+              4.66,
+              4.99
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p1-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.58,
+              1.17,
+              1.76,
+              2.03,
+              2.68,
+              2.95,
+              3.47,
+              4,
+              4.46,
+              4.98,
+              5.38
+            ]
+          }
+        }
+      },
+      {
+        "id": "p1-guest",
+        "pageIndex": 0,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "hello",
+          "good-morning"
+        ],
+        "text": {
+          "ar": "مرحبا! صباح الخير!",
+          "en": "Hello! Good morning!",
+          "es": "¡Hola! ¡Buenos días!",
+          "fr": "Bonjour ! Bonjour !",
+          "he": "שלום! בוקר טוב!"
+        },
+        "short": {
+          "ar": "مرحبا!",
+          "en": "Hello!",
+          "es": "¡Hola!",
+          "fr": "Bonjour !",
+          "he": "שלום!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p1-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.81,
+              1.32
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p1-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.61,
+              0.93
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p1-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.86,
+              1.36
+            ]
+          }
+        }
+      },
+      {
+        "id": "p1-echo",
+        "pageIndex": 0,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "hello",
+          "good-morning"
+        ],
+        "text": {
+          "ar": "شخص ما يقول مرحبا وصباح الخير خلف الباب.",
+          "en": "Someone is saying hello and good morning behind the door.",
+          "es": "Alguien dice hola y buenos días detrás de la puerta.",
+          "fr": "Quelqu'un dit bonjour derrière la porte.",
+          "he": "מישהו אומר שלום ובוקר טוב מאחורי הדלת."
+        },
+        "audio": {
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p1-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.68,
+              0.93,
+              1.43,
+              1.86,
+              2.17,
+              2.55,
+              3.11,
+              3.61,
+              3.92
+            ]
+          },
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p1-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.69,
+              1.18,
+              1.68,
+              2.25,
+              2.66,
+              3.31
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p1-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.57,
+              0.93,
+              1.46,
+              2.09,
+              2.71,
+              3.34,
+              3.79
+            ]
+          }
+        }
+      },
+      {
+        "id": "p2-narrator",
+        "pageIndex": 1,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "hello",
+          "good-morning"
+        ],
+        "text": {
+          "ar": "يفتح {david} الباب ويبتسم ابتسامة كبيرة. يقول {david}: مرحبا! صباح الخير!",
+          "en": "{david} opens the door and smiles a big smile. {david} says: Hello! Good morning!",
+          "es": "{david} abre la puerta y sonríe con una gran sonrisa. {david} dice: ¡Hola! ¡Buenos días!",
+          "fr": "{david} ouvre la porte et fait un grand sourire. {david} dit : Bonjour ! Bonjour !",
+          "he": "{david} פותח את הדלת ומחייך חיוך גדול. {david} אומר: שלום! בוקר טוב!"
+        },
+        "audio": {
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p2-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.57,
+              1.02,
+              1.34,
+              1.72,
+              2.05,
+              2.56,
+              2.75,
+              3.07,
+              3.65,
+              4.1,
+              4.61,
+              5.19,
+              5.58
+            ]
+          },
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p2-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.53,
+              1.03,
+              1.35,
+              1.85,
+              2.51,
+              3,
+              3.66,
+              4.07,
+              4.73,
+              5.39,
+              5.88
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p2-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.67,
+              1.22,
+              1.87,
+              2.6,
+              3.43,
+              4.26,
+              4.81,
+              5.54,
+              6.37,
+              6.92
+            ]
+          }
+        }
+      },
+      {
+        "id": "p2-guest",
+        "pageIndex": 1,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "hello"
+        ],
+        "text": {
+          "ar": "مرحبا، {david}! مرحبا!",
+          "en": "Hello, {david}! Hello!",
+          "es": "¡Hola, {david}! ¡Hola!",
+          "fr": "Bonjour, {david} ! Bonjour !",
+          "he": "שלום, {david}! שלום!"
+        },
+        "short": {
+          "ar": "مرحبا!",
+          "en": "Hello!",
+          "es": "¡Hola!",
+          "fr": "Bonjour !",
+          "he": "שלום!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p2-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.72,
+              1.24
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p2-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.59,
+              1.06
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p2-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              1.11,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "id": "p2-echo",
+        "pageIndex": 1,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "hello"
+        ],
+        "text": {
+          "ar": "الضيف يقول مرحبا ل{david}، ومرحبا لك أيضا.",
+          "en": "The guest says hello to {david}, and hello to you too.",
+          "es": "El invitado dice hola a {david}, y hola a ti también.",
+          "fr": "L'invité dit bonjour à {david}, et bonjour à toi aussi.",
+          "he": "האורח אומר שלום ל{david}, ושלום גם לך."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p2-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.71,
+              1.22,
+              1.72,
+              2.4,
+              2.99,
+              3.33
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p2-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.4,
+              0.79,
+              1.12,
+              1.51,
+              1.73,
+              2.23,
+              2.51,
+              2.9,
+              3.12,
+              3.4
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p2-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.9,
+              1.48,
+              2.17,
+              3.04,
+              3.82,
+              4.21
+            ]
+          }
+        }
+      },
+      {
+        "id": "p3-narrator",
+        "pageIndex": 2,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "cousin"
+        ],
+        "text": {
+          "ar": "يدخل الضيف إلى البيت. هو ابن عم {david}.",
+          "en": "The guest comes into the house. He is {david}'s cousin.",
+          "es": "El invitado entra en la casa. Es el primo de {david}.",
+          "fr": "L'invité entre dans la maison. C'est le cousin de {david}.",
+          "he": "האורח נכנס הביתה. הוא בן דוד של {david}."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p3-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.77,
+              1.32,
+              2.15,
+              2.61,
+              2.98,
+              3.44,
+              3.81
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p3-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.66,
+              1.3,
+              1.75,
+              2.56,
+              2.92,
+              3.37,
+              3.74
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p3-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.4,
+              0.8,
+              1.19,
+              1.53,
+              1.81,
+              2.32,
+              2.55,
+              2.78,
+              3.23
+            ]
+          }
+        }
+      },
+      {
+        "id": "p3-guest",
+        "pageIndex": 2,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "cousin"
+        ],
+        "text": {
+          "ar": "أنا {omar}. أنا ابن عم {david}.",
+          "en": "I am {omar}. I am {david}'s cousin.",
+          "es": "Soy {omar}. Soy el primo de {david}.",
+          "fr": "Je suis {omar}. Je suis le cousin de {david}.",
+          "he": "אני {omar}. אני בן דוד של {david}."
+        },
+        "short": {
+          "ar": "ابن العم!",
+          "en": "Cousin!",
+          "es": "¡Primo!",
+          "fr": "Cousin !",
+          "he": "בן דוד!"
+        },
+        "audio": {
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p3-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.49,
+              0.87,
+              1.32,
+              1.84,
+              2.21,
+              2.58,
+              2.88
+            ]
+          },
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p3-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.5,
+              0.8,
+              1.17,
+              1.78,
+              2.15,
+              2.45,
+              2.83,
+              3.13
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p3-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.32,
+              0.58,
+              1.1,
+              1.62,
+              1.82,
+              2.08,
+              2.61
+            ]
+          }
+        }
+      },
+      {
+        "id": "p3-echo",
+        "pageIndex": 2,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "cousin"
+        ],
+        "text": {
+          "ar": "{omar} ابن عم طيب ل{david}.",
+          "en": "{omar} is a good cousin of {david}.",
+          "es": "{omar} es un buen primo de {david}.",
+          "fr": "{omar} est un bon cousin de {david}.",
+          "he": "{omar} הוא בן דוד טוב של {david}."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p3-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.44,
+              0.84,
+              1.31,
+              1.71,
+              2.03,
+              2.43,
+              2.83,
+              3.15
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p3-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.69,
+              1.11,
+              1.4,
+              1.61,
+              2.04,
+              2.6,
+              2.89
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p3-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.57,
+              1.11,
+              1.55,
+              2,
+              2.36,
+              2.81
+            ]
+          }
+        }
+      },
+      {
+        "id": "p4-narrator",
+        "pageIndex": 3,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "how-are-you"
+        ],
+        "text": {
+          "ar": "يسأل {david} {omar}: كيف حالك؟",
+          "en": "{david} asks {omar}: How are you?",
+          "es": "{david} pregunta a {omar}: ¿Cómo estás?",
+          "fr": "{david} demande à {omar} : Comment vas-tu ?",
+          "he": "{david} שואל את {omar}: מה שלומך?"
+        },
+        "audio": {
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p4-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.58,
+              0.98,
+              1.51,
+              2.04,
+              2.37,
+              2.71
+            ]
+          },
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p4-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.5,
+              0.95,
+              1.26,
+              1.56,
+              1.94,
+              2.54,
+              2.84
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p4-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.64,
+              1.16,
+              1.59,
+              2.11,
+              2.71,
+              3.15
+            ]
+          }
+        }
+      },
+      {
+        "id": "p4-guest",
+        "pageIndex": 3,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "im-fine",
+          "how-are-you"
+        ],
+        "text": {
+          "ar": "أنا بخير! كيف حالك؟",
+          "en": "I'm fine! How are you?",
+          "es": "¡Estoy bien! ¿Cómo estás?",
+          "fr": "Je vais bien ! Comment vas-tu ?",
+          "he": "אני בסדר! מה שלומך?"
+        },
+        "short": {
+          "ar": "أنا بخير!",
+          "en": "I'm fine!",
+          "es": "¡Estoy bien!",
+          "fr": "Je vais bien !",
+          "he": "אני בסדר!"
+        },
+        "audio": {
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p4-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.34,
+              0.79,
+              1.07,
+              1.35
+            ]
+          },
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p4-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.6,
+              1.38,
+              1.77
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p4-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.54,
+              1.22,
+              1.65
+            ]
+          }
+        }
+      },
+      {
+        "id": "p4-echo",
+        "pageIndex": 3,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "im-fine",
+          "how-are-you"
+        ],
+        "text": {
+          "ar": "{omar} بخير، وهو يسأل: كيف حالك؟",
+          "en": "{omar} is fine, and he asks: How are you?",
+          "es": "{omar} está bien, y pregunta: ¿Cómo estás?",
+          "fr": "{omar} va bien, et il demande : Comment vas-tu ?",
+          "he": "{omar} בסדר, והוא שואל: מה שלומך?"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p4-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.47,
+              0.91,
+              1.44,
+              2.14,
+              2.66,
+              3.36,
+              3.71
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p4-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.57,
+              1.11,
+              1.57,
+              2.29,
+              2.74,
+              3.46,
+              3.91
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p4-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.62,
+              1,
+              1.25,
+              1.75,
+              2.06,
+              2.31,
+              2.82,
+              3.13,
+              3.44
+            ]
+          }
+        }
+      },
+      {
+        "id": "p5-narrator",
+        "pageIndex": 4,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [],
+        "text": {
+          "ar": "يحضر {david} الماء والشاي الساخن إلى الطاولة.",
+          "en": "{david} brings water and hot tea to the table.",
+          "es": "{david} trae agua y té caliente a la mesa.",
+          "fr": "{david} apporte de l'eau et du thé chaud à table.",
+          "he": "{david} מביא מים ותה חם לשולחן."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p5-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.62,
+              1.22,
+              1.72,
+              2.22,
+              2.62
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p5-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.54,
+              1.02,
+              1.45,
+              1.75,
+              2.05,
+              2.35,
+              2.59,
+              2.89
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p5-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.67,
+              1.21,
+              1.85,
+              2.58,
+              3.31,
+              3.77
+            ]
+          }
+        }
+      },
+      {
+        "id": "p5-guest",
+        "pageIndex": 4,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "please",
+          "thank-you"
+        ],
+        "text": {
+          "ar": "شاي، من فضلك. شكرا جزيلا، {david}!",
+          "en": "Tea, please. Thank you very much, {david}!",
+          "es": "Té, por favor. ¡Muchas gracias, {david}!",
+          "fr": "Du thé, s'il te plaît. Merci beaucoup, {david} !",
+          "he": "תה, בבקשה. תודה רבה, {david}!"
+        },
+        "short": {
+          "ar": "من فضلك!",
+          "en": "Please!",
+          "es": "¡Por favor!",
+          "fr": "S'il te plaît !",
+          "he": "בבקשה!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p5-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.64,
+              1.43,
+              1.95,
+              2.56
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p5-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.54,
+              1.15,
+              1.57,
+              1.87,
+              2.23,
+              2.72
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p5-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.81,
+              1.21,
+              2,
+              2.6,
+              3.49
+            ]
+          }
+        }
+      },
+      {
+        "id": "p5-echo",
+        "pageIndex": 4,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "please",
+          "thank-you"
+        ],
+        "text": {
+          "ar": "يقول {omar} من فضلك، ثم يقول شكرا.",
+          "en": "{omar} says please, and then he says thank you.",
+          "es": "{omar} dice por favor, y luego dice gracias.",
+          "fr": "{omar} dit s'il te plaît, puis il dit merci.",
+          "he": "{omar} אומר בבקשה, ואז אומר תודה."
+        },
+        "audio": {
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p5-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.51,
+              0.81,
+              1.1,
+              1.59,
+              1.83,
+              2.13,
+              2.32,
+              2.62,
+              2.96
+            ]
+          },
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p5-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.52,
+              1.01,
+              1.61,
+              2.21,
+              3.1,
+              3.6,
+              4.2
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p5-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.72,
+              1.23,
+              1.83,
+              2.33,
+              2.73,
+              3.54,
+              3.94,
+              4.54
+            ]
+          }
+        }
+      },
+      {
+        "id": "p6-narrator",
+        "pageIndex": 5,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [],
+        "text": {
+          "ar": "الآن دورك. هل تريد ماء؟",
+          "en": "Now it's your turn. Do you want water?",
+          "es": "Ahora te toca a ti. ¿Quieres agua?",
+          "fr": "À toi maintenant. Tu veux de l'eau ?",
+          "he": "עכשיו תורך. אתה רוצה מים?"
+        },
+        "audio": {
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p6-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.4,
+              0.68,
+              1.02,
+              1.47,
+              1.69,
+              1.97,
+              2.31
+            ]
+          },
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p6-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.68,
+              1.32,
+              1.73,
+              2.21
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p6-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.66,
+              1.38,
+              1.74,
+              2.27
+            ]
+          }
+        }
+      },
+      {
+        "id": "p6-guest",
+        "pageIndex": 5,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "thank-you",
+          "please"
+        ],
+        "text": {
+          "ar": "ها ها! ليس شكرا، بل من فضلك! ماء، من فضلك.",
+          "en": "Ha ha! Not thank you — please! Water, please.",
+          "es": "¡Ja, ja! No gracias: ¡por favor! Agua, por favor.",
+          "fr": "Ha ha ! Pas merci : s'il te plaît ! De l'eau, s'il te plaît.",
+          "he": "חה חה! לא תודה — בבקשה! מים, בבקשה."
+        },
+        "short": {
+          "ar": "من فضلك!",
+          "en": "Please!",
+          "es": "¡Por favor!",
+          "fr": "S'il te plaît !",
+          "he": "בבקשה!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p6-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.47,
+              1.01,
+              1.36,
+              1.89,
+              2.07,
+              2.86,
+              3.48
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p6-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.43,
+              0.91,
+              1.3,
+              1.85,
+              2.24,
+              2.4,
+              3.19,
+              3.89
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p6-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.47,
+              0.98,
+              1.41,
+              2.11,
+              2.45,
+              2.8,
+              3.49,
+              4.09,
+              4.44
+            ]
+          }
+        }
+      },
+      {
+        "id": "p6-echo",
+        "pageIndex": 5,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "thank-you",
+          "please"
+        ],
+        "text": {
+          "ar": "قلت شكرا بدل من فضلك، والجميع يضحك. الآن: من فضلك!",
+          "en": "You said thank you instead of please, and everyone laughs. Now: please!",
+          "es": "Dijiste gracias en vez de por favor, y todos se ríen. Ahora: ¡por favor!",
+          "fr": "Tu as dit merci au lieu de s'il te plaît, et tout le monde rit. Maintenant : s'il te plaît !",
+          "he": "אמרת תודה במקום בבקשה, וכולם צוחקים. עכשיו: בבקשה!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p6-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.65,
+              1.18,
+              1.79,
+              2.58,
+              3.2,
+              4.08,
+              4.87
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p6-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.61,
+              1.2,
+              1.69,
+              2.08,
+              2.87,
+              3.75,
+              4.54,
+              5.32,
+              5.72
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p6-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.4,
+              0.75,
+              1.14,
+              1.43,
+              1.94,
+              2.17,
+              2.74,
+              3.02,
+              3.59,
+              4.16,
+              4.56
+            ]
+          }
+        }
+      },
+      {
+        "id": "p7-narrator",
+        "pageIndex": 6,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [],
+        "text": {
+          "ar": "الجميع يحيي بعضهم بعضا، مرة بعد مرة، مثل لعبة.",
+          "en": "Everyone greets each other, again and again, like a game.",
+          "es": "Todos se saludan, una y otra vez, como un juego.",
+          "fr": "Tout le monde se salue, encore et encore, comme un jeu.",
+          "he": "כולם מברכים זה את זה, שוב ושוב, כמו משחק."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p7-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.55,
+              1.13,
+              1.42,
+              1.71,
+              2.14,
+              2.5,
+              3.08,
+              3.44
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p7-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.61,
+              1.01,
+              1.3,
+              1.74,
+              2.09,
+              2.33,
+              2.78,
+              3.07,
+              3.22
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p7-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.83,
+              1.36,
+              1.98,
+              2.69,
+              3.13,
+              3.58,
+              4.2,
+              4.64
+            ]
+          }
+        }
+      },
+      {
+        "id": "p7-guest",
+        "pageIndex": 6,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "hello",
+          "good-morning",
+          "how-are-you",
+          "im-fine",
+          "please",
+          "thank-you",
+          "goodbye"
+        ],
+        "text": {
+          "ar": "مرحبا! صباح الخير! كيف حالك؟ أنا بخير! من فضلك! شكرا! إلى اللقاء!",
+          "en": "Hello! Good morning! How are you? I'm fine! Please! Thank you! Goodbye!",
+          "es": "¡Hola! ¡Buenos días! ¿Cómo estás? ¡Estoy bien! ¡Por favor! ¡Gracias! ¡Adiós!",
+          "fr": "Bonjour ! Bonjour ! Comment vas-tu ? Je vais bien ! S'il te plaît ! Merci ! Au revoir !",
+          "he": "שלום! בוקר טוב! מה שלומך? אני בסדר! בבקשה! תודה! להתראות!"
+        },
+        "short": {
+          "ar": "مرحبا!",
+          "en": "Hello!",
+          "es": "¡Hola!",
+          "fr": "Bonjour !",
+          "he": "שלום!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p7-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.9,
+              1.48,
+              2.16,
+              2.54,
+              3.42,
+              3.9,
+              4.68,
+              5.55,
+              6.33
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p7-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.62,
+              0.95,
+              1.57,
+              1.84,
+              2.12,
+              2.51,
+              2.73,
+              3.18,
+              3.74,
+              4.12,
+              4.51
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p7-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.95,
+              1.5,
+              2.32,
+              2.78,
+              3.52,
+              3.98,
+              4.71,
+              5.08,
+              5.81,
+              6.55,
+              7.01
+            ]
+          }
+        }
+      },
+      {
+        "id": "p7-echo",
+        "pageIndex": 6,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "hello",
+          "good-morning",
+          "how-are-you",
+          "im-fine"
+        ],
+        "text": {
+          "ar": "مرحبا وصباح الخير، كيف حالك وأنا بخير، الجميع يبتسم.",
+          "en": "Hello and good morning, how are you and I'm fine — everyone smiles.",
+          "es": "Hola y buenos días, cómo estás y estoy bien: todos sonríen.",
+          "fr": "Bonjour et bonjour, comment vas-tu et je vais bien : tout le monde sourit.",
+          "he": "שלום ובוקר טוב, מה שלומך ואני בסדר — כולם מחייכים."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p7-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.55,
+              1.05,
+              1.55,
+              1.83,
+              2.33,
+              2.76,
+              3.19,
+              3.33,
+              3.76
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p7-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.56,
+              0.87,
+              1.25,
+              1.94,
+              2.26,
+              2.57,
+              2.89,
+              3.2,
+              3.45,
+              3.83,
+              3.96,
+              4.59
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p7-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.74,
+              1.36,
+              2.16,
+              2.6,
+              3.13,
+              3.67,
+              4.37,
+              5.08
+            ]
+          }
+        }
+      },
+      {
+        "id": "p8-narrator",
+        "pageIndex": 7,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [],
+        "text": {
+          "ar": "بعد الظهر يذهب {omar} إلى البيت، ويلوح {david} بيده.",
+          "en": "In the afternoon, {omar} goes home, and {david} waves his hand.",
+          "es": "Por la tarde, {omar} se va a casa, y {david} saluda con la mano.",
+          "fr": "L'après-midi, {omar} rentre à la maison, et {david} fait un signe de la main.",
+          "he": "אחר הצהריים {omar} הולך הביתה, ו{david} מנופף ביד."
+        },
+        "audio": {
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p8-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.36,
+              0.65,
+              1.43,
+              1.9,
+              2.26,
+              2.62,
+              3.09,
+              3.39,
+              3.8,
+              4.22,
+              4.52
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p8-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.52,
+              1.08,
+              1.56,
+              1.97,
+              2.45,
+              2.85,
+              3.25,
+              3.97,
+              4.54,
+              5.02
+            ]
+          },
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p8-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.54,
+              1.28,
+              1.62,
+              2.03,
+              2.53,
+              3.03,
+              3.78,
+              4.27,
+              4.86
+            ]
+          }
+        }
+      },
+      {
+        "id": "p8-guest",
+        "pageIndex": 7,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "goodbye",
+          "cousin"
+        ],
+        "text": {
+          "ar": "إلى اللقاء، {david}! إلى اللقاء! أنت ابن عم طيب.",
+          "en": "Goodbye, {david}! Goodbye! You are a good cousin.",
+          "es": "¡Adiós, {david}! ¡Adiós! Eres un buen primo.",
+          "fr": "Au revoir, {david} ! Au revoir ! Tu es un bon cousin.",
+          "he": "להתראות, {david}! להתראות! אתה בן דוד טוב."
+        },
+        "short": {
+          "ar": "إلى اللقاء!",
+          "en": "Goodbye!",
+          "es": "¡Adiós!",
+          "fr": "Au revoir !",
+          "he": "להתראות!"
+        },
+        "audio": {
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p8-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.79,
+              1.33,
+              1.99,
+              2.3,
+              2.6,
+              2.78,
+              3.14
+            ]
+          },
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p8-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              1.06,
+              1.67,
+              2.61,
+              3.04,
+              3.38,
+              3.81
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p8-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.54,
+              1.39,
+              2.07,
+              2.5,
+              3.34,
+              3.77,
+              4.19,
+              4.53
+            ]
+          }
+        }
+      },
+      {
+        "id": "p8-echo",
+        "pageIndex": 7,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "goodbye",
+          "cousin"
+        ],
+        "text": {
+          "ar": "إلى اللقاء، {omar}! أنت ابن عم طيب. إلى اللقاء!",
+          "en": "Goodbye, {omar}! You are a good cousin. Goodbye!",
+          "es": "¡Adiós, {omar}! Eres un buen primo. ¡Adiós!",
+          "fr": "Au revoir, {omar} ! Tu es un bon cousin. Au revoir !",
+          "he": "להתראות, {omar}! אתה בן דוד טוב. להתראות!"
+        },
+        "audio": {
+          "en": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/en/p8-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.82,
+              1.33,
+              1.83,
+              2.15,
+              2.47,
+              2.66,
+              3.04,
+              3.67
+            ]
+          },
+          "he": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/he/p8-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.97,
+              1.28,
+              1.67,
+              2.29,
+              2.68,
+              2.99,
+              3.38,
+              3.92
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-1-hello/audio/mixed/ar/p8-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.52,
+              1.33,
+              1.74,
+              2.22,
+              2.79,
+              3.19,
+              3.6,
+              3.92,
+              4.49,
+              4.89
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
