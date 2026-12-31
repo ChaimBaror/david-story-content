@@ -1,3338 +1,3338 @@
 {
-  "schemaVersion": 1,
-  "contentVersion": 2,
-  "id": "davids-guest-2-market",
-  "slug": "davids-guest-2-market",
-  "status": "approved",
-  "publishedAt": "2026-12-30",
-  "updatedAt": "2026-12-31T22:30:00.000Z",
-  "featured": false,
-  "availableLanguages": [
-    "he",
-    "en",
-    "es",
-    "fr"
-  ],
-  "level": "A1",
-  "audience": "kids",
-  "ageGroup": "3-5",
-  "minutes": 3,
-  "topics": [
-    "לימודי",
-    "חינוך ביתי"
-  ],
-  "values": [
-    "סקרנות"
-  ],
-  "tags": [
-    "שוק",
-    "אוכל",
-    "מספרים",
-    "ספירה"
-  ],
-  "titles": {
-    "en": "At the Market with David",
-    "es": "En el mercado con David",
-    "fr": "Au marché avec David",
-    "he": "בשוק עם דוד"
-  },
-  "summaries": {
-    "en": "David and Cousin Eitan go to the market to buy food for a meal. They count, they taste, and in the end they cook together.",
-    "es": "David y su primo Eitan van al mercado a comprar comida para una comida. Cuentan, prueban y, al final, cocinan juntos.",
-    "fr": "David et son cousin Eitan vont au marché acheter de quoi faire un repas. Ils comptent, ils goûtent et, à la fin, ils cuisinent ensemble.",
-    "he": "דוד ובן דוד איתן הולכים לשוק לקנות מצרכים לארוחה. הם סופרים, טועמים, ובסוף מבשלים ביחד."
-  },
-  "credits": {
-    "author": "סיפור מקורי של סיפורי דוד",
-    "illustrator": "סיפורי דוד",
-    "source": "סיפור מקורי של סיפורי דוד"
-  },
-  "cover": {
-    "key": "davids-guest-2-market/cover.svg",
+ "schemaVersion": 1,
+ "contentVersion": 3,
+ "id": "davids-guest-2-market",
+ "slug": "davids-guest-2-market",
+ "status": "approved",
+ "publishedAt": "2026-12-30",
+ "updatedAt": "2026-12-31T22:45:00.000Z",
+ "featured": false,
+ "availableLanguages": [
+  "he",
+  "en",
+  "es",
+  "fr"
+ ],
+ "level": "A1",
+ "audience": "kids",
+ "ageGroup": "3-5",
+ "minutes": 3,
+ "topics": [
+  "לימודי",
+  "חינוך ביתי"
+ ],
+ "values": [
+  "סקרנות"
+ ],
+ "tags": [
+  "שוק",
+  "אוכל",
+  "מספרים",
+  "ספירה"
+ ],
+ "titles": {
+  "en": "At the Market with David",
+  "es": "En el mercado con David",
+  "fr": "Au marché avec David",
+  "he": "בשוק עם דוד"
+ },
+ "summaries": {
+  "en": "David and Cousin Beni go to the market to buy food for a meal. They count, they taste, and in the end they cook together.",
+  "es": "David y su primo Beni van al mercado a comprar comida para una comida. Cuentan, prueban y, al final, cocinan juntos.",
+  "fr": "David et son cousin Beni vont au marché acheter de quoi faire un repas. Ils comptent, ils goûtent et, à la fin, ils cuisinent ensemble.",
+  "he": "דוד ובן דוד בני הולכים לשוק לקנות מצרכים לארוחה. הם סופרים, טועמים, ובסוף מבשלים ביחד."
+ },
+ "credits": {
+  "author": "סיפור מקורי של סיפורי דוד",
+  "illustrator": "סיפורי דוד",
+  "source": "סיפור מקורי של סיפורי דוד"
+ },
+ "cover": {
+  "key": "davids-guest-2-market/cover.svg",
+  "mime": "image/svg+xml"
+ },
+ "pages": [
+  {
+   "id": "davids-guest-2-market-1",
+   "image": {
+    "key": "davids-guest-2-market/page-01.svg",
     "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "Knock knock! In the morning, Cousin Beni comes to visit David. Today we go to the market! Cousin Beni says: Hello, David! Hello! Let's go to the market! Cousin Beni says hello, and everyone goes to the market.",
+    "es": "¡Toc, toc! Por la mañana, primo Beni viene a visitar a David. ¡Hoy vamos al mercado! primo Beni dice: ¡Hola, David! ¡Hola! ¡Vamos al mercado! primo Beni dice hola, y todos van al mercado.",
+    "fr": "Toc toc ! Le matin, cousin Beni vient rendre visite à David. Aujourd'hui, on va au marché ! cousin Beni dit : Bonjour, David ! Bonjour ! Allons au marché ! cousin Beni dit bonjour, et tout le monde va au marché.",
+    "he": "טוק טוק! בבוקר בן דוד בני בא לבקר את דוד. היום הולכים לשוק! בן דוד בני אומר: שלום, דוד! שלום! בואו לשוק! בן דוד בני אומר שלום, וכולם הולכים לשוק."
+   },
+   "textNikud": "טוּק טוּק! בַּבֹּקֶר בֶּן דּוֹד בֵּנִי בָּא לְבַקֵּר אֶת דָּוִד. הַיּוֹם הוֹלְכִים לַשּׁוּק! בֶּן דּוֹד בֵּנִי אוֹמֵר: שָׁלוֹם, דָּוִד! שָׁלוֹם! בּוֹאוּ לַשּׁוּק! בֶּן דּוֹד בֵּנִי אוֹמֵר שָׁלוֹם, וְכֻלָּם הוֹלְכִים לַשּׁוּק.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/he/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.48,
+      0.99,
+      1.5,
+      1.8,
+      2.16,
+      2.52,
+      2.81,
+      3.25,
+      3.54,
+      4.05,
+      4.49,
+      5.07,
+      5.66,
+      5.95,
+      6.31,
+      6.67,
+      7.26,
+      7.84,
+      8.35,
+      8.93,
+      9.37,
+      9.95,
+      10.24,
+      10.61,
+      10.97,
+      11.41,
+      11.99,
+      12.5,
+      13.08
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/en/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.53,
+      1.06,
+      1.3,
+      1.59,
+      2.24,
+      2.71,
+      3.06,
+      3.47,
+      3.71,
+      4.12,
+      4.65,
+      5.06,
+      5.29,
+      5.53,
+      5.76,
+      6.06,
+      6.65,
+      7.12,
+      7.47,
+      7.94,
+      8.47,
+      9.0,
+      9.53,
+      9.88,
+      10.12,
+      10.35,
+      10.64,
+      11.23,
+      11.7,
+      12.06,
+      12.41,
+      12.94,
+      13.23,
+      13.82,
+      14.17,
+      14.41,
+      14.7
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/es/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.56,
+      1.0,
+      1.31,
+      1.56,
+      2.19,
+      2.63,
+      3.01,
+      3.45,
+      3.64,
+      4.2,
+      4.39,
+      4.95,
+      5.27,
+      5.71,
+      5.96,
+      6.65,
+      7.09,
+      7.46,
+      7.97,
+      8.47,
+      9.03,
+      9.54,
+      9.98,
+      10.23,
+      10.92,
+      11.36,
+      11.73,
+      12.11,
+      12.61,
+      12.8,
+      13.24,
+      13.55,
+      13.81
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/fr/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.42,
+      0.71,
+      0.95,
+      1.18,
+      1.72,
+      2.19,
+      2.54,
+      2.96,
+      3.43,
+      3.9,
+      4.08,
+      4.61,
+      5.44,
+      5.68,
+      5.91,
+      6.15,
+      6.62,
+      6.86,
+      7.33,
+      7.69,
+      7.98,
+      8.22,
+      8.87,
+      9.28,
+      9.52,
+      10.05,
+      10.29,
+      10.76,
+      11.0,
+      11.47,
+      11.7,
+      12.18,
+      12.53,
+      12.83,
+      13.48,
+      13.71,
+      14.07,
+      14.31,
+      14.72,
+      14.96,
+      15.19
+     ]
+    }
+   }
   },
-  "pages": [
-    {
-      "id": "davids-guest-2-market-1",
-      "image": {
-        "key": "davids-guest-2-market/page-01.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "Knock knock! In the morning, Cousin Eitan comes to visit David. Today we go to the market! Cousin Eitan says: Hello, David! Hello! Let's go to the market! Cousin Eitan says hello, and everyone goes to the market.",
-        "es": "¡Toc, toc! Por la mañana, primo Eitan viene a visitar a David. ¡Hoy vamos al mercado! primo Eitan dice: ¡Hola, David! ¡Hola! ¡Vamos al mercado! primo Eitan dice hola, y todos van al mercado.",
-        "fr": "Toc toc ! Le matin, cousin Eitan vient rendre visite à David. Aujourd'hui, on va au marché ! cousin Eitan dit : Bonjour, David ! Bonjour ! Allons au marché ! cousin Eitan dit bonjour, et tout le monde va au marché.",
-        "he": "טוק טוק! בבוקר בן דוד איתן בא לבקר את דוד. היום הולכים לשוק! בן דוד איתן אומר: שלום, דוד! שלום! בואו לשוק! בן דוד איתן אומר שלום, וכולם הולכים לשוק."
-      },
-      "textNikud": "טוּק טוּק! בַּבֹּקֶר בֶּן דּוֹד אֵיתָן בָּא לְבַקֵּר אֶת דָּוִד. הַיּוֹם הוֹלְכִים לַשּׁוּק! בֶּן דּוֹד אֵיתָן אוֹמֵר: שָׁלוֹם, דָּוִד! שָׁלוֹם! בּוֹאוּ לַשּׁוּק! בֶּן דּוֹד אֵיתָן אוֹמֵר שָׁלוֹם, וְכֻלָּם הוֹלְכִים לַשּׁוּק.",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/he/page-01.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.48,
-            0.98,
-            1.49,
-            1.77,
-            2.13,
-            2.57,
-            2.85,
-            3.29,
-            3.57,
-            4.08,
-            4.51,
-            5.08,
-            5.66,
-            5.95,
-            6.31,
-            6.74,
-            7.32,
-            7.89,
-            8.39,
-            8.97,
-            9.4,
-            9.98,
-            10.27,
-            10.62,
-            11.06,
-            11.49,
-            12.06,
-            12.57,
-            13.14
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/en/page-01.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.52,
-            1.04,
-            1.27,
-            1.56,
-            2.2,
-            2.66,
-            3.06,
-            3.47,
-            3.7,
-            4.1,
-            4.62,
-            5.03,
-            5.26,
-            5.49,
-            5.72,
-            6.01,
-            6.59,
-            7.05,
-            7.45,
-            7.91,
-            8.43,
-            8.95,
-            9.47,
-            9.82,
-            10.05,
-            10.28,
-            10.57,
-            11.15,
-            11.61,
-            12.01,
-            12.36,
-            12.88,
-            13.17,
-            13.75,
-            14.09,
-            14.32,
-            14.61
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/es/page-01.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.57,
-            1.01,
-            1.33,
-            1.58,
-            2.22,
-            2.67,
-            3.11,
-            3.56,
-            3.75,
-            4.32,
-            4.51,
-            5.09,
-            5.41,
-            5.85,
-            6.11,
-            6.81,
-            7.25,
-            7.7,
-            8.21,
-            8.72,
-            9.29,
-            9.8,
-            10.25,
-            10.5,
-            11.2,
-            11.65,
-            12.09,
-            12.47,
-            12.98,
-            13.17,
-            13.62,
-            13.94,
-            14.19
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/fr/page-01.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.42,
-            0.73,
-            0.97,
-            1.21,
-            1.76,
-            2.24,
-            2.67,
-            3.09,
-            3.57,
-            4.06,
-            4.24,
-            4.79,
-            5.64,
-            5.88,
-            6.12,
-            6.36,
-            6.85,
-            7.09,
-            7.58,
-            8.0,
-            8.3,
-            8.54,
-            9.21,
-            9.64,
-            9.88,
-            10.42,
-            10.67,
-            11.15,
-            11.39,
-            11.88,
-            12.12,
-            12.61,
-            13.03,
-            13.33,
-            14.0,
-            14.24,
-            14.61,
-            14.85,
-            15.27,
-            15.52,
-            15.76
-          ]
-        }
-      }
+  {
+   "id": "davids-guest-2-market-2",
+   "image": {
+    "key": "davids-guest-2-market/page-02.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "At the market there is a stall with red, pretty apples. Cousin Beni says: An apple! One, two, three — three apples! At the market, Cousin Beni counts apples: one, two, three.",
+    "es": "En el mercado hay un puesto con manzanas rojas y bonitas. primo Beni dice: ¡Una manzana! Uno, dos, tres: ¡tres manzanas! En el mercado, primo Beni cuenta manzanas: uno, dos, tres.",
+    "fr": "Au marché, il y a un étal avec de belles pommes rouges. cousin Beni dit : Une pomme ! Un, deux, trois : trois pommes ! Au marché, cousin Beni compte les pommes : un, deux, trois.",
+    "he": "בשוק יש דוכן עם תפוחים אדומים ויפים. בן דוד בני אומר: תפוח! אחד, שתיים, שלוש — שלושה תפוחים! בשוק, בן דוד בני סופר תפוחים: אחד, שתיים, שלוש."
+   },
+   "textNikud": "בַּשּׁוּק יֵשׁ דּוּכָן עִם תַּפּוּחִים אֲדֻמִּים וְיָפִים. בֶּן דּוֹד בֵּנִי אוֹמֵר: תַּפּוּחַ! אֶחָד, שְׁתַּיִם, שָׁלוֹשׁ — שְׁלוֹשָׁה תַּפּוּחִים! בַּשּׁוּק, בֶּן דּוֹד בֵּנִי סוֹפֵר תַּפּוּחִים: אֶחָד, שְׁתַּיִם, שָׁלוֹשׁ.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/he/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.61,
+      0.93,
+      1.41,
+      1.74,
+      2.39,
+      3.03,
+      3.76,
+      4.08,
+      4.49,
+      4.89,
+      5.54,
+      6.19,
+      6.75,
+      7.48,
+      7.97,
+      8.13,
+      8.69,
+      9.5,
+      10.15,
+      10.47,
+      10.88,
+      11.28,
+      11.77,
+      12.58,
+      13.14,
+      13.87
+     ]
     },
-    {
-      "id": "davids-guest-2-market-2",
-      "image": {
-        "key": "davids-guest-2-market/page-02.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "At the market there is a stall with red, pretty apples. Cousin Eitan says: An apple! One, two, three — three apples! At the market, Cousin Eitan counts apples: one, two, three.",
-        "es": "En el mercado hay un puesto con manzanas rojas y bonitas. primo Eitan dice: ¡Una manzana! Uno, dos, tres: ¡tres manzanas! En el mercado, primo Eitan cuenta manzanas: uno, dos, tres.",
-        "fr": "Au marché, il y a un étal avec de belles pommes rouges. cousin Eitan dit : Une pomme ! Un, deux, trois : trois pommes ! Au marché, cousin Eitan compte les pommes : un, deux, trois.",
-        "he": "בשוק יש דוכן עם תפוחים אדומים ויפים. בן דוד איתן אומר: תפוח! אחד, שתיים, שלוש — שלושה תפוחים! בשוק, בן דוד איתן סופר תפוחים: אחד, שתיים, שלוש."
-      },
-      "textNikud": "בַּשּׁוּק יֵשׁ דּוּכָן עִם תַּפּוּחִים אֲדֻמִּים וְיָפִים. בֶּן דּוֹד אֵיתָן אוֹמֵר: תַּפּוּחַ! אֶחָד, שְׁתַּיִם, שָׁלוֹשׁ — שְׁלוֹשָׁה תַּפּוּחִים! בַּשּׁוּק, בֶּן דּוֹד אֵיתָן סוֹפֵר תַּפּוּחִים: אֶחָד, שְׁתַּיִם, שָׁלוֹשׁ.",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/he/page-02.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.61,
-            0.94,
-            1.43,
-            1.76,
-            2.41,
-            3.07,
-            3.8,
-            4.13,
-            4.54,
-            5.03,
-            5.68,
-            6.34,
-            6.91,
-            7.65,
-            8.14,
-            8.3,
-            8.87,
-            9.69,
-            10.35,
-            10.67,
-            11.08,
-            11.57,
-            12.06,
-            12.88,
-            13.46,
-            14.19
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/en/page-02.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.37,
-            0.69,
-            1.2,
-            1.65,
-            1.9,
-            2.09,
-            2.54,
-            2.92,
-            3.36,
-            3.87,
-            4.51,
-            5.02,
-            5.46,
-            5.97,
-            6.22,
-            6.8,
-            7.24,
-            7.69,
-            8.13,
-            8.26,
-            8.7,
-            9.34,
-            9.59,
-            9.91,
-            10.55,
-            11.06,
-            11.5,
-            12.01,
-            12.65,
-            13.09,
-            13.54
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/es/page-02.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.41,
-            0.7,
-            1.36,
-            1.72,
-            2.01,
-            2.59,
-            2.96,
-            3.68,
-            4.19,
-            4.41,
-            5.21,
-            5.72,
-            6.23,
-            6.81,
-            7.17,
-            7.97,
-            8.48,
-            8.99,
-            9.57,
-            10.01,
-            10.88,
-            11.17,
-            11.46,
-            12.26,
-            12.77,
-            13.28,
-            13.86,
-            14.73,
-            15.24,
-            15.75
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/fr/page-02.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.36,
-            0.98,
-            1.22,
-            1.41,
-            1.59,
-            1.83,
-            2.2,
-            2.57,
-            2.81,
-            3.3,
-            3.79,
-            4.4,
-            4.89,
-            5.32,
-            5.63,
-            5.87,
-            6.18,
-            6.61,
-            6.85,
-            7.22,
-            7.71,
-            8.14,
-            8.38,
-            8.81,
-            9.3,
-            9.55,
-            9.79,
-            10.4,
-            10.89,
-            11.32,
-            11.81,
-            12.12,
-            12.61,
-            12.85,
-            13.22,
-            13.71
-          ]
-        }
-      }
+    "en": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/en/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.37,
+      0.69,
+      1.19,
+      1.64,
+      1.89,
+      2.08,
+      2.52,
+      2.9,
+      3.34,
+      3.85,
+      4.48,
+      4.98,
+      5.36,
+      5.87,
+      6.12,
+      6.69,
+      7.13,
+      7.57,
+      8.02,
+      8.14,
+      8.59,
+      9.22,
+      9.47,
+      9.79,
+      10.42,
+      10.92,
+      11.3,
+      11.81,
+      12.44,
+      12.88,
+      13.32
+     ]
     },
-    {
-      "id": "davids-guest-2-market-3",
-      "image": {
-        "key": "davids-guest-2-market/page-03.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "Next to the apples there is warm bread and white cheese. Cousin Eitan says: Bread and cheese, please. How much is it? Cousin Eitan asks how much the bread is, and how much the cheese is.",
-        "es": "Junto a las manzanas hay pan caliente y queso blanco. primo Eitan dice: Pan y queso, por favor. ¿Cuánto cuesta? primo Eitan pregunta cuánto cuesta el pan y cuánto cuesta el queso.",
-        "fr": "À côté des pommes, il y a du pain chaud et du fromage blanc. cousin Eitan dit : Du pain et du fromage, s'il te plaît. Combien ça coûte ? cousin Eitan demande combien coûte le pain et combien coûte le fromage.",
-        "he": "ליד התפוחים יש לחם חם וגבינה לבנה. בן דוד איתן אומר: לחם וגבינה, בבקשה. כמה עולה? בן דוד איתן שואל כמה עולה הלחם, וכמה עולה הגבינה."
-      },
-      "textNikud": "לְיַד הַתַּפּוּחִים יֵשׁ לֶחֶם חַם וּגְבִינָה לְבָנָה. בֶּן דּוֹד אֵיתָן אוֹמֵר: לֶחֶם וּגְבִינָה, בְּבַקָּשָׁה. כַּמָּה עוֹלֶה? בֶּן דּוֹד אֵיתָן שׁוֹאֵל כַּמָּה עוֹלֶה הַלֶּחֶם, וְכַמָּה עוֹלָה הַגְּבִינָה.",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/he/page-03.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.54,
-            1.29,
-            1.63,
-            2.05,
-            2.39,
-            3.06,
-            3.73,
-            4.06,
-            4.48,
-            4.99,
-            5.66,
-            6.08,
-            6.92,
-            7.67,
-            8.09,
-            8.76,
-            9.1,
-            9.52,
-            10.02,
-            10.53,
-            10.94,
-            11.45,
-            12.12,
-            12.62,
-            13.13
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/en/page-03.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.46,
-            0.69,
-            0.98,
-            1.44,
-            1.84,
-            2.07,
-            2.42,
-            2.82,
-            3.11,
-            3.51,
-            4.09,
-            4.55,
-            4.95,
-            5.41,
-            5.81,
-            6.1,
-            6.67,
-            7.25,
-            7.53,
-            7.88,
-            8.11,
-            8.45,
-            8.91,
-            9.32,
-            9.66,
-            9.95,
-            10.29,
-            10.58,
-            10.98,
-            11.33,
-            11.62,
-            11.9,
-            12.25,
-            12.53,
-            12.99
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/es/page-03.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.55,
-            0.74,
-            1.05,
-            1.67,
-            1.98,
-            2.29,
-            2.91,
-            3.1,
-            3.53,
-            4.15,
-            4.59,
-            5.02,
-            5.52,
-            5.83,
-            6.01,
-            6.57,
-            6.88,
-            7.44,
-            7.94,
-            8.56,
-            8.99,
-            9.43,
-            10.05,
-            10.54,
-            11.04,
-            11.29,
-            11.6,
-            11.78,
-            12.28,
-            12.78,
-            13.03
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/fr/page-03.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.29,
-            0.64,
-            0.92,
-            1.5,
-            1.72,
-            1.9,
-            2.07,
-            2.3,
-            2.64,
-            3.04,
-            3.27,
-            3.5,
-            4.02,
-            4.53,
-            4.99,
-            5.39,
-            5.68,
-            5.91,
-            6.14,
-            6.48,
-            6.71,
-            6.94,
-            7.57,
-            7.85,
-            8.08,
-            8.6,
-            9.12,
-            9.34,
-            9.75,
-            9.97,
-            10.43,
-            10.83,
-            11.35,
-            11.87,
-            12.27,
-            12.5,
-            12.84,
-            13.07,
-            13.58,
-            13.99,
-            14.21
-          ]
-        }
-      }
+    "es": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/es/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.39,
+      0.67,
+      1.29,
+      1.63,
+      1.9,
+      2.45,
+      2.79,
+      3.48,
+      3.96,
+      4.17,
+      4.92,
+      5.4,
+      5.81,
+      6.36,
+      6.7,
+      7.46,
+      7.94,
+      8.42,
+      8.97,
+      9.38,
+      10.2,
+      10.47,
+      10.75,
+      11.5,
+      11.98,
+      12.39,
+      12.94,
+      13.77,
+      14.25,
+      14.73
+     ]
     },
-    {
-      "id": "davids-guest-2-market-4",
-      "image": {
-        "key": "davids-guest-2-market/page-04.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "David counts the apples in the basket, slowly. Cousin Eitan says: Four, five! One more apple, please. How much is it? One more apple! We count: one, two, three, four, five.",
-        "es": "David cuenta las manzanas de la cesta, despacio. primo Eitan dice: ¡Cuatro, cinco! Una manzana más, por favor. ¿Cuánto cuesta? ¡Una manzana más! Contamos: uno, dos, tres, cuatro, cinco.",
-        "fr": "David compte les pommes dans le panier, lentement. cousin Eitan dit : Quatre, cinq ! Encore une pomme, s'il te plaît. Combien ça coûte ? Encore une pomme ! On compte : un, deux, trois, quatre, cinq.",
-        "he": "דוד סופר את התפוחים בסל, לאט לאט. בן דוד איתן אומר: ארבע, חמש! עוד תפוח אחד, בבקשה. כמה עולה? עוד תפוח אחד! סופרים: אחד, שתיים, שלוש, ארבע, חמש."
-      },
-      "textNikud": "דָּוִד סוֹפֵר אֶת הַתַּפּוּחִים בַּסַּל, לְאַט לְאַט. בֶּן דּוֹד אֵיתָן אוֹמֵר: אַרְבַּע, חָמֵשׁ! עוֹד תַּפּוּחַ אֶחָד, בְּבַקָּשָׁה. כַּמָּה עוֹלֶה? עוֹד תַּפּוּחַ אֶחָד! סוֹפְרִים: אֶחָד, שְׁתַּיִם, שָׁלוֹשׁ, אַרְבַּע, חָמֵשׁ.",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/he/page-04.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.55,
-            1.06,
-            1.4,
-            2.17,
-            2.77,
-            3.19,
-            3.79,
-            4.13,
-            4.56,
-            5.07,
-            5.75,
-            6.43,
-            7.03,
-            7.46,
-            7.97,
-            8.57,
-            9.34,
-            9.76,
-            10.45,
-            10.87,
-            11.38,
-            11.98,
-            12.83,
-            13.43,
-            14.2,
-            14.88,
-            15.57
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/en/page-04.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.59,
-            1.12,
-            1.45,
-            1.99,
-            2.25,
-            2.59,
-            3.25,
-            3.92,
-            4.45,
-            4.92,
-            5.45,
-            5.98,
-            6.52,
-            6.85,
-            7.25,
-            7.85,
-            8.52,
-            8.85,
-            9.25,
-            9.52,
-            9.92,
-            10.25,
-            10.65,
-            11.25,
-            11.52,
-            12.12,
-            12.58,
-            13.05,
-            13.65,
-            14.18
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/es/page-04.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.63,
-            1.22,
-            1.59,
-            2.32,
-            2.61,
-            2.91,
-            3.57,
-            4.45,
-            4.96,
-            5.47,
-            6.06,
-            6.79,
-            7.45,
-            7.82,
-            8.48,
-            9.0,
-            9.36,
-            10.02,
-            10.61,
-            11.34,
-            11.71,
-            12.37,
-            12.88,
-            13.76,
-            14.28,
-            14.79,
-            15.38,
-            16.11
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/fr/page-04.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.57,
-            1.08,
-            1.39,
-            1.9,
-            2.29,
-            2.54,
-            3.18,
-            4.0,
-            4.51,
-            4.96,
-            5.28,
-            5.53,
-            6.17,
-            6.55,
-            6.81,
-            7.32,
-            7.63,
-            8.21,
-            8.53,
-            8.78,
-            9.35,
-            9.93,
-            10.18,
-            10.63,
-            10.88,
-            11.39,
-            11.71,
-            12.16,
-            12.41,
-            12.67,
-            13.17,
-            13.43,
-            13.81,
-            14.32,
-            14.89,
-            15.53
-          ]
-        }
-      }
-    },
-    {
-      "id": "davids-guest-2-market-5",
-      "image": {
-        "key": "davids-guest-2-market/page-05.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "Cousin Eitan tastes a little piece of cheese and smiles. Cousin Eitan says: Tasty! The cheese is tasty, and the bread is tasty! Tasty, tasty! Everyone tastes and smiles.",
-        "es": "primo Eitan prueba un trocito de queso y sonríe. primo Eitan dice: ¡Rico! El queso está rico y el pan está rico. ¡Rico, rico! Todos prueban y sonríen.",
-        "fr": "cousin Eitan goûte un petit morceau de fromage et sourit. cousin Eitan dit : Délicieux ! Le fromage est délicieux et le pain est délicieux. Délicieux, délicieux ! Tout le monde goûte et sourit.",
-        "he": "בן דוד איתן טועם חתיכת גבינה קטנה ומחייך. בן דוד איתן אומר: טעים! הגבינה טעימה, והלחם טעים! טעים, טעים! כולם טועמים ומחייכים."
-      },
-      "textNikud": "בֶּן דּוֹד אֵיתָן טוֹעֵם חֲתִיכַת גְּבִינָה קְטַנָּה וּמְחַיֵּךְ. בֶּן דּוֹד אֵיתָן אוֹמֵר: טָעִים! הַגְּבִינָה טְעִימָה, וְהַלֶּחֶם טָעִים! טָעִים, טָעִים! כֻּלָּם טוֹעֲמִים וּמְחַיְּכִים.",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/he/page-05.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.45,
-            0.87,
-            1.37,
-            1.87,
-            2.45,
-            3.03,
-            3.53,
-            4.36,
-            4.69,
-            5.11,
-            5.61,
-            6.27,
-            6.94,
-            7.61,
-            8.35,
-            8.94,
-            9.6,
-            10.27,
-            10.93,
-            11.43,
-            12.1
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/en/page-05.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.64,
-            1.1,
-            1.62,
-            1.82,
-            2.34,
-            2.8,
-            3.06,
-            3.58,
-            3.91,
-            4.56,
-            5.08,
-            5.54,
-            6.06,
-            6.65,
-            6.98,
-            7.5,
-            7.76,
-            8.35,
-            8.68,
-            9.0,
-            9.46,
-            9.72,
-            10.31,
-            10.9,
-            11.49,
-            12.14,
-            12.66,
-            12.99
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/es/page-05.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.61,
-            1.1,
-            1.66,
-            1.94,
-            2.57,
-            2.85,
-            3.34,
-            3.55,
-            4.25,
-            4.74,
-            5.23,
-            5.79,
-            6.35,
-            6.63,
-            7.12,
-            7.54,
-            7.96,
-            8.17,
-            8.45,
-            8.8,
-            9.22,
-            9.78,
-            10.34,
-            10.9,
-            11.39,
-            12.02,
-            12.23
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/fr/page-05.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.57,
-            0.96,
-            1.35,
-            1.58,
-            1.97,
-            2.47,
-            2.7,
-            3.2,
-            3.43,
-            3.99,
-            4.44,
-            4.83,
-            5.11,
-            5.33,
-            5.95,
-            6.17,
-            6.4,
-            6.9,
-            7.18,
-            7.8,
-            8.02,
-            8.25,
-            8.58,
-            8.86,
-            9.59,
-            10.32,
-            10.94,
-            11.16,
-            11.5,
-            11.72,
-            12.11,
-            12.51,
-            12.73
-          ]
-        }
-      }
-    },
-    {
-      "id": "davids-guest-2-market-6",
-      "image": {
-        "key": "davids-guest-2-market/page-06.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "Cousin Eitan asks for five apples, but he gets five breads! Cousin Eitan says: Ha ha! Five breads? I want apples! One more apple, please. Five breads instead of apples — everyone laughs and swaps them.",
-        "es": "primo Eitan pide cinco manzanas, ¡pero recibe cinco panes! primo Eitan dice: ¡Ja, ja! ¿Cinco panes? ¡Quiero manzanas! Una manzana más, por favor. Cinco panes en vez de manzanas: todos se ríen y los cambian.",
-        "fr": "cousin Eitan demande cinq pommes, mais il reçoit cinq pains ! cousin Eitan dit : Ha ha ! Cinq pains ? Je veux des pommes ! Encore une pomme, s'il te plaît. Cinq pains au lieu de pommes : tout le monde rit et on les échange.",
-        "he": "בן דוד איתן מבקש חמישה תפוחים, אבל מקבל חמישה לחמים! בן דוד איתן אומר: חה חה! חמישה לחמים? אני רוצה תפוחים! עוד תפוח, בבקשה. חמישה לחמים במקום תפוחים — כולם צוחקים ומחליפים."
-      },
-      "textNikud": "בֶּן דּוֹד אֵיתָן מְבַקֵּשׁ חֲמִשָּׁה תַּפּוּחִים, אֲבָל מְקַבֵּל חֲמִשָּׁה לְחָמִים! בֶּן דּוֹד אֵיתָן אוֹמֵר: חָה חָה! חֲמִשָּׁה לְחָמִים? אֲנִי רוֹצֶה תַּפּוּחִים! עוֹד תַּפּוּחַ, בְּבַקָּשָׁה. חֲמִשָּׁה לְחָמִים בִּמְקוֹם תַּפּוּחִים — כֻּלָּם צוֹחֲקִים וּמַחְלִיפִים.",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/he/page-06.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.45,
-            0.86,
-            1.36,
-            1.85,
-            2.43,
-            3.26,
-            3.67,
-            4.17,
-            4.74,
-            5.49,
-            5.82,
-            6.23,
-            6.73,
-            7.39,
-            7.72,
-            8.21,
-            8.79,
-            9.53,
-            9.95,
-            10.44,
-            11.27,
-            11.68,
-            12.34,
-            13.08,
-            13.66,
-            14.24,
-            14.82,
-            15.48,
-            15.64,
-            16.14,
-            16.8
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/en/page-06.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.63,
-            1.08,
-            1.47,
-            1.79,
-            2.17,
-            2.82,
-            3.14,
-            3.39,
-            3.78,
-            4.16,
-            4.81,
-            5.32,
-            5.77,
-            6.28,
-            6.54,
-            6.93,
-            7.31,
-            7.95,
-            8.15,
-            8.53,
-            9.17,
-            9.49,
-            9.88,
-            10.46,
-            11.1,
-            11.48,
-            12.0,
-            12.58,
-            12.83,
-            13.35,
-            13.47,
-            14.12,
-            14.63,
-            14.95,
-            15.4
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/es/page-06.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.57,
-            1.02,
-            1.4,
-            1.85,
-            2.62,
-            3.0,
-            3.52,
-            3.96,
-            4.54,
-            4.99,
-            5.44,
-            5.95,
-            6.33,
-            6.72,
-            7.17,
-            7.74,
-            8.26,
-            9.02,
-            9.35,
-            9.92,
-            10.37,
-            10.69,
-            11.27,
-            11.72,
-            12.16,
-            12.42,
-            12.74,
-            13.0,
-            13.77,
-            14.21,
-            14.47,
-            14.85,
-            15.05,
-            15.37
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/fr/page-06.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.54,
-            0.9,
-            1.37,
-            1.68,
-            2.2,
-            2.51,
-            2.72,
-            3.13,
-            3.45,
-            3.81,
-            4.02,
-            4.43,
-            4.8,
-            5.06,
-            5.27,
-            5.47,
-            5.68,
-            5.89,
-            6.2,
-            6.56,
-            6.77,
-            6.98,
-            7.29,
-            7.55,
-            7.97,
-            8.18,
-            8.59,
-            8.85,
-            9.32,
-            9.58,
-            9.79,
-            10.25,
-            10.57,
-            10.93,
-            11.14,
-            11.45,
-            11.66,
-            12.07,
-            12.28,
-            12.59,
-            12.8,
-            13.16,
-            13.42,
-            13.63,
-            13.84,
-            14.1
-          ]
-        }
-      }
-    },
-    {
-      "id": "davids-guest-2-market-7",
-      "image": {
-        "key": "davids-guest-2-market/page-07.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "At home, David and Cousin Eitan cook together in the kitchen. Cousin Eitan says: Apple, bread and cheese — a little more cheese, please! We cook with apple, bread and cheese. How tasty!",
-        "es": "En casa, David y su primo Eitan cocinan juntos en la cocina. primo Eitan dice: Manzana, pan y queso: un poco más de queso, por favor. Cocinamos con manzana, pan y queso. ¡Qué rico!",
-        "fr": "À la maison, David et son cousin Eitan cuisinent ensemble dans la cuisine. cousin Eitan dit : Pomme, pain et fromage : encore un peu de fromage, s'il te plaît ! On cuisine avec de la pomme, du pain et du fromage. Comme c'est délicieux !",
-        "he": "בבית, דוד ובן דוד איתן מבשלים ביחד במטבח. בן דוד איתן אומר: תפוח, לחם וגבינה — עוד קצת גבינה, בבקשה! מבשלים עם תפוח, לחם וגבינה. כמה טעים!"
-      },
-      "textNikud": "בַּבַּיִת, דָּוִד וְבֶּן דּוֹד אֵיתָן מְבַשְּׁלִים בְּיַחַד בַּמִּטְבָּח. בֶּן דּוֹד אֵיתָן אוֹמֵר: תַּפּוּחַ, לֶחֶם וּגְבִינָה — עוֹד קְצָת גְּבִינָה, בְּבַקָּשָׁה! מְבַשְּׁלִים עִם תַּפּוּחַ, לֶחֶם וּגְבִינָה. כַּמָּה טָעִים!",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/he/page-07.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.76,
-            1.17,
-            1.57,
-            1.97,
-            2.45,
-            3.1,
-            3.58,
-            4.3,
-            4.62,
-            5.03,
-            5.51,
-            6.15,
-            6.79,
-            7.2,
-            7.84,
-            8.0,
-            8.4,
-            8.8,
-            9.53,
-            10.25,
-            10.9,
-            11.22,
-            11.86,
-            12.26,
-            13.07,
-            13.47
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/en/page-07.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.36,
-            0.83,
-            1.24,
-            1.54,
-            2.01,
-            2.42,
-            2.78,
-            3.37,
-            3.6,
-            3.9,
-            4.55,
-            5.02,
-            5.44,
-            5.91,
-            6.44,
-            6.85,
-            7.15,
-            7.62,
-            7.74,
-            7.92,
-            8.39,
-            8.74,
-            9.33,
-            9.92,
-            10.16,
-            10.51,
-            10.87,
-            11.4,
-            11.81,
-            12.11,
-            12.7,
-            12.99
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/es/page-07.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.39,
-            0.92,
-            1.39,
-            1.59,
-            1.86,
-            2.33,
-            2.8,
-            3.4,
-            3.93,
-            4.2,
-            4.47,
-            5.14,
-            5.6,
-            6.07,
-            6.61,
-            7.34,
-            7.68,
-            7.88,
-            8.48,
-            8.75,
-            9.15,
-            9.48,
-            9.75,
-            10.35,
-            10.69,
-            11.29,
-            12.03,
-            12.36,
-            13.1,
-            13.43,
-            13.63,
-            14.23,
-            14.57
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/fr/page-07.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.29,
-            0.53,
-            1.11,
-            1.51,
-            1.74,
-            2.03,
-            2.5,
-            2.9,
-            3.54,
-            4.12,
-            4.47,
-            4.7,
-            5.34,
-            5.8,
-            6.21,
-            6.5,
-            6.73,
-            7.25,
-            7.6,
-            7.83,
-            8.35,
-            8.58,
-            9.05,
-            9.28,
-            9.57,
-            9.8,
-            10.44,
-            10.73,
-            10.96,
-            11.37,
-            11.6,
-            11.83,
-            12.35,
-            12.7,
-            12.93,
-            13.16,
-            13.69,
-            13.92,
-            14.27,
-            14.5,
-            14.73,
-            15.37,
-            15.77,
-            16.12,
-            16.76
-          ]
-        }
-      }
-    },
-    {
-      "id": "davids-guest-2-market-8",
-      "image": {
-        "key": "davids-guest-2-market/page-08.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "Everyone sits and eats together. What a tasty meal! Cousin Eitan says: Thank you, David! Thank you! Goodbye! Apple, bread, cheese — thank you and goodbye, Cousin Eitan!",
-        "es": "Todos se sientan y comen juntos. ¡Qué comida tan rica! primo Eitan dice: ¡Gracias, David! ¡Gracias! ¡Adiós! Manzana, pan, queso: ¡gracias y adiós, primo Eitan!",
-        "fr": "Tout le monde s'assoit et mange ensemble. Quel repas délicieux ! cousin Eitan dit : Merci, David ! Merci ! Au revoir ! Pomme, pain, fromage : merci et au revoir, cousin Eitan !",
-        "he": "כולם יושבים ואוכלים ביחד. איזו ארוחה טעימה! בן דוד איתן אומר: תודה, דוד! תודה! להתראות! תפוח, לחם, גבינה — תודה ולהתראות, בן דוד איתן!"
-      },
-      "textNikud": "כֻּלָּם יוֹשְׁבִים וְאוֹכְלִים בְּיַחַד. אֵיזוֹ אֲרוּחָה טְעִימָה! בֶּן דּוֹד אֵיתָן אוֹמֵר: תּוֹדָה, דָּוִד! תּוֹדָה! לְהִתְרָאוֹת! תַּפּוּחַ, לֶחֶם, גְּבִינָה — תּוֹדָה וּלְהִתְרָאוֹת, בֶּן דּוֹד אֵיתָן!",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/he/page-08.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.6,
-            1.25,
-            1.97,
-            2.61,
-            3.1,
-            3.66,
-            4.38,
-            4.7,
-            5.11,
-            5.59,
-            6.23,
-            6.88,
-            7.44,
-            8.08,
-            8.97,
-            9.61,
-            10.17,
-            10.74,
-            10.9,
-            11.38,
-            12.35,
-            12.67,
-            13.07
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/en/page-08.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.69,
-            1.03,
-            1.32,
-            1.66,
-            2.34,
-            2.68,
-            2.85,
-            3.25,
-            3.71,
-            4.16,
-            4.56,
-            5.02,
-            5.42,
-            5.81,
-            6.33,
-            6.73,
-            7.12,
-            7.75,
-            8.26,
-            8.78,
-            9.23,
-            9.34,
-            9.74,
-            10.03,
-            10.31,
-            10.94,
-            11.39
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/es/page-08.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.59,
-            0.87,
-            1.48,
-            1.68,
-            2.15,
-            2.83,
-            3.17,
-            3.71,
-            4.05,
-            4.6,
-            5.07,
-            5.54,
-            6.09,
-            6.83,
-            7.44,
-            8.19,
-            8.8,
-            9.55,
-            10.02,
-            10.63,
-            11.24,
-            11.44,
-            12.05,
-            12.53
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-2-market/audio/fr/page-08.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.51,
-            0.78,
-            1.24,
-            1.83,
-            2.09,
-            2.55,
-            3.34,
-            3.73,
-            4.19,
-            4.91,
-            5.18,
-            5.7,
-            6.16,
-            6.49,
-            6.75,
-            7.34,
-            7.8,
-            8.07,
-            8.53,
-            8.79,
-            9.05,
-            9.58,
-            9.84,
-            10.43,
-            10.96,
-            11.55,
-            11.81,
-            12.27,
-            12.53,
-            12.8,
-            13.45,
-            13.98,
-            14.44
-          ]
-        }
-      }
+    "fr": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/fr/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.35,
+      0.93,
+      1.16,
+      1.34,
+      1.51,
+      1.74,
+      2.09,
+      2.43,
+      2.67,
+      3.13,
+      3.59,
+      4.17,
+      4.63,
+      4.98,
+      5.27,
+      5.5,
+      5.79,
+      6.2,
+      6.43,
+      6.77,
+      7.24,
+      7.64,
+      7.87,
+      8.28,
+      8.74,
+      8.97,
+      9.2,
+      9.78,
+      10.25,
+      10.59,
+      11.06,
+      11.35,
+      11.81,
+      12.04,
+      12.39,
+      12.85
+     ]
     }
-  ],
-  "sentences": [],
-  "questions": [
-    {
-      "id": "guest2-q1",
-      "prompt": {
-        "en": "What did David and Cousin Eitan buy at the market?",
-        "es": "¿Qué compraron David y su primo Eitan en el mercado?",
-        "fr": "Qu'ont acheté David et son cousin Eitan au marché ?",
-        "he": "מה דוד ובן דוד איתן קנו בשוק?"
-      },
-      "options": {
-        "en": [
-          "Apples, bread and cheese",
-          "Only apples",
-          "Chocolate"
-        ],
-        "es": [
-          "Manzanas, pan y queso",
-          "Solo manzanas",
-          "Chocolate"
-        ],
-        "fr": [
-          "Des pommes, du pain et du fromage",
-          "Seulement des pommes",
-          "Du chocolat"
-        ],
-        "he": [
-          "תפוחים, לחם וגבינה",
-          "רק תפוחים",
-          "שוקולד"
-        ]
-      },
-      "correctIndex": 0
+   }
+  },
+  {
+   "id": "davids-guest-2-market-3",
+   "image": {
+    "key": "davids-guest-2-market/page-03.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "Next to the apples there is warm bread and white cheese. Cousin Beni says: Bread and cheese, please. How much is it? Cousin Beni asks how much the bread is, and how much the cheese is.",
+    "es": "Junto a las manzanas hay pan caliente y queso blanco. primo Beni dice: Pan y queso, por favor. ¿Cuánto cuesta? primo Beni pregunta cuánto cuesta el pan y cuánto cuesta el queso.",
+    "fr": "À côté des pommes, il y a du pain chaud et du fromage blanc. cousin Beni dit : Du pain et du fromage, s'il te plaît. Combien ça coûte ? cousin Beni demande combien coûte le pain et combien coûte le fromage.",
+    "he": "ליד התפוחים יש לחם חם וגבינה לבנה. בן דוד בני אומר: לחם וגבינה, בבקשה. כמה עולה? בן דוד בני שואל כמה עולה הלחם, וכמה עולה הגבינה."
+   },
+   "textNikud": "לְיַד הַתַּפּוּחִים יֵשׁ לֶחֶם חַם וּגְבִינָה לְבָנָה. בֶּן דּוֹד בֵּנִי אוֹמֵר: לֶחֶם וּגְבִינָה, בְּבַקָּשָׁה. כַּמָּה עוֹלֶה? בֶּן דּוֹד בֵּנִי שׁוֹאֵל כַּמָּה עוֹלֶה הַלֶּחֶם, וְכַמָּה עוֹלָה הַגְּבִינָה.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/he/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.51,
+      1.21,
+      1.53,
+      1.92,
+      2.23,
+      2.86,
+      3.48,
+      3.8,
+      4.19,
+      4.58,
+      5.2,
+      5.59,
+      6.38,
+      7.08,
+      7.47,
+      8.1,
+      8.41,
+      8.8,
+      9.19,
+      9.66,
+      10.05,
+      10.52,
+      11.15,
+      11.61,
+      12.08
+     ]
     },
-    {
-      "id": "guest2-q2",
-      "prompt": {
-        "en": "How far did we count?",
-        "es": "¿Hasta qué número contamos?",
-        "fr": "Jusqu'à quel nombre avons-nous compté ?",
-        "he": "עד כמה ספרנו?"
-      },
-      "options": {
-        "en": [
-          "Up to three",
-          "Up to five",
-          "Up to ten"
-        ],
-        "es": [
-          "Hasta tres",
-          "Hasta cinco",
-          "Hasta diez"
-        ],
-        "fr": [
-          "Jusqu'à trois",
-          "Jusqu'à cinq",
-          "Jusqu'à dix"
-        ],
-        "he": [
-          "עד שלוש",
-          "עד חמש",
-          "עד עשר"
-        ]
-      },
-      "correctIndex": 1
+    "en": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/en/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.46,
+      0.68,
+      0.96,
+      1.41,
+      1.8,
+      2.02,
+      2.36,
+      2.75,
+      3.03,
+      3.42,
+      3.98,
+      4.43,
+      4.77,
+      5.21,
+      5.61,
+      5.89,
+      6.45,
+      7.01,
+      7.29,
+      7.62,
+      7.85,
+      8.18,
+      8.63,
+      8.97,
+      9.3,
+      9.58,
+      9.92,
+      10.2,
+      10.59,
+      10.93,
+      11.2,
+      11.48,
+      11.82,
+      12.1,
+      12.55
+     ]
     },
-    {
-      "id": "guest2-q3",
-      "prompt": {
-        "en": "Which food tastes best to you?",
-        "es": "¿Qué comida te parece la más rica?",
-        "fr": "Quel aliment trouves-tu le plus délicieux ?",
-        "he": "מה המאכל הכי טעים בעיניכם?"
-      },
-      "options": {
-        "en": [
-          "Apple",
-          "Bread",
-          "Cheese"
-        ],
-        "es": [
-          "La manzana",
-          "El pan",
-          "El queso"
-        ],
-        "fr": [
-          "La pomme",
-          "Le pain",
-          "Le fromage"
-        ],
-        "he": [
-          "תפוח",
-          "לחם",
-          "גבינה"
-        ]
-      },
-      "correctIndex": 2
+    "es": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/es/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.59,
+      0.79,
+      1.13,
+      1.8,
+      2.14,
+      2.48,
+      3.15,
+      3.35,
+      3.83,
+      4.5,
+      4.97,
+      5.38,
+      5.91,
+      6.25,
+      6.45,
+      7.06,
+      7.4,
+      8.0,
+      8.54,
+      9.22,
+      9.69,
+      10.09,
+      10.77,
+      11.31,
+      11.84,
+      12.11,
+      12.45,
+      12.65,
+      13.19,
+      13.73,
+      14.0
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/fr/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.29,
+      0.64,
+      0.93,
+      1.51,
+      1.74,
+      1.91,
+      2.08,
+      2.32,
+      2.66,
+      3.07,
+      3.3,
+      3.53,
+      4.05,
+      4.57,
+      5.03,
+      5.38,
+      5.67,
+      5.9,
+      6.13,
+      6.47,
+      6.71,
+      6.94,
+      7.57,
+      7.86,
+      8.09,
+      8.61,
+      9.13,
+      9.36,
+      9.77,
+      10.0,
+      10.46,
+      10.81,
+      11.33,
+      11.85,
+      12.25,
+      12.48,
+      12.83,
+      13.06,
+      13.58,
+      13.98,
+      14.22
+     ]
     }
-  ],
-  "mixed": {
-    "topic": "food+numbers",
-    "titles": {
-      "ar": "في السوق مع داود",
-      "en": "At the Market with David",
-      "es": "En el mercado con David",
-      "fr": "Au marché avec David",
-      "he": "בשוק עם דוד"
+   }
+  },
+  {
+   "id": "davids-guest-2-market-4",
+   "image": {
+    "key": "davids-guest-2-market/page-04.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "David counts the apples in the basket, slowly. Cousin Beni says: Four, five! One more apple, please. How much is it? One more apple! We count: one, two, three, four, five.",
+    "es": "David cuenta las manzanas de la cesta, despacio. primo Beni dice: ¡Cuatro, cinco! Una manzana más, por favor. ¿Cuánto cuesta? ¡Una manzana más! Contamos: uno, dos, tres, cuatro, cinco.",
+    "fr": "David compte les pommes dans le panier, lentement. cousin Beni dit : Quatre, cinq ! Encore une pomme, s'il te plaît. Combien ça coûte ? Encore une pomme ! On compte : un, deux, trois, quatre, cinq.",
+    "he": "דוד סופר את התפוחים בסל, לאט לאט. בן דוד בני אומר: ארבע, חמש! עוד תפוח אחד, בבקשה. כמה עולה? עוד תפוח אחד! סופרים: אחד, שתיים, שלוש, ארבע, חמש."
+   },
+   "textNikud": "דָּוִד סוֹפֵר אֶת הַתַּפּוּחִים בַּסַּל, לְאַט לְאַט. בֶּן דּוֹד בֵּנִי אוֹמֵר: אַרְבַּע, חָמֵשׁ! עוֹד תַּפּוּחַ אֶחָד, בְּבַקָּשָׁה. כַּמָּה עוֹלֶה? עוֹד תַּפּוּחַ אֶחָד! סוֹפְרִים: אֶחָד, שְׁתַּיִם, שָׁלוֹשׁ, אַרְבַּע, חָמֵשׁ.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/he/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.55,
+      1.06,
+      1.4,
+      2.16,
+      2.76,
+      3.18,
+      3.78,
+      4.12,
+      4.54,
+      4.97,
+      5.65,
+      6.33,
+      6.92,
+      7.35,
+      7.86,
+      8.45,
+      9.22,
+      9.64,
+      10.32,
+      10.75,
+      11.26,
+      11.85,
+      12.7,
+      13.3,
+      14.06,
+      14.74,
+      15.42
+     ]
     },
-    "concepts": [
-      "apple",
-      "bread",
-      "cheese",
-      "numbers",
-      "how-much",
-      "tasty",
-      "more",
-      "market"
-    ],
-    "lines": [
-      {
-        "id": "p1-narrator",
-        "pageIndex": 0,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [
-          "market"
-        ],
-        "text": {
-          "ar": "طق طق! في الصباح جاء {eitan} لزيارة {david}. اليوم نذهب إلى السوق!",
-          "en": "Knock knock! In the morning, {eitan} comes to visit {david}. Today we go to the market!",
-          "es": "¡Toc, toc! Por la mañana, {eitan} viene a visitar a {david}. ¡Hoy vamos al mercado!",
-          "fr": "Toc toc ! Le matin, {eitan} vient rendre visite à {david}. Aujourd'hui, on va au marché !",
-          "he": "טוק טוק! בבוקר {eitan} בא לבקר את {david}. היום הולכים לשוק!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p1-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.53,
-              1.11,
-              1.69,
-              2.02,
-              2.44,
-              2.93,
-              3.26,
-              3.76,
-              4.09,
-              4.67,
-              5.17,
-              5.83
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p1-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.52,
-              1.03,
-              1.26,
-              1.55,
-              2.18,
-              2.63,
-              3.03,
-              3.43,
-              3.66,
-              4.06,
-              4.57,
-              4.97,
-              5.2,
-              5.43,
-              5.66,
-              5.95
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p1-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.45,
-              0.94,
-              1.27,
-              1.93,
-              2.34,
-              2.76,
-              3.25,
-              3.83,
-              4.49,
-              5.15,
-              5.72,
-              6.22,
-              6.63
-            ]
-          }
-        }
-      },
-      {
-        "id": "p1-guest",
-        "pageIndex": 0,
-        "speaker": "eitan",
-        "minDosage": 2,
-        "concepts": [
-          "hello",
-          "market"
-        ],
-        "text": {
-          "ar": "مرحبا، {david}! مرحبا! هيا إلى السوق!",
-          "en": "Hello, {david}! Hello! Let's go to the market!",
-          "es": "¡Hola, {david}! ¡Hola! ¡Vamos al mercado!",
-          "fr": "Bonjour, {david} ! Bonjour ! Allons au marché !",
-          "he": "שלום, {david}! שלום! בואו לשוק!"
-        },
-        "short": {
-          "ar": "مرحبا!",
-          "en": "Hello!",
-          "es": "¡Hola!",
-          "fr": "Bonjour !",
-          "he": "שלום!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p1-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.79,
-              1.37,
-              2.04,
-              2.55
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p1-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.65,
-              1.17,
-              1.7,
-              2.05,
-              2.28,
-              2.52,
-              2.81
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p1-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.96,
-              1.71,
-              2.55,
-              3.02,
-              3.48
-            ]
-          }
-        }
-      },
-      {
-        "id": "p1-echo",
-        "pageIndex": 0,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "hello",
-          "market"
-        ],
-        "text": {
-          "ar": "يقول {eitan} مرحبا، والجميع يذهب إلى السوق.",
-          "en": "{eitan} says hello, and everyone goes to the market.",
-          "es": "{eitan} dice hola, y todos van al mercado.",
-          "fr": "{eitan} dit bonjour, et tout le monde va au marché.",
-          "he": "{eitan} אומר שלום, וכולם הולכים לשוק."
-        },
-        "audio": {
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p1-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.52,
-              0.88,
-              1.18,
-              1.64,
-              1.89,
-              2.39,
-              2.7,
-              2.9,
-              3.15
-            ]
-          },
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p1-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.45,
-              0.86,
-              1.35,
-              1.84,
-              2.49,
-              3.06,
-              3.72
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p1-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.6,
-              0.99,
-              1.47,
-              2.02,
-              2.73,
-              3.45,
-              3.92,
-              4.32
-            ]
-          }
-        }
-      },
-      {
-        "id": "p2-narrator",
-        "pageIndex": 1,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [
-          "market",
-          "apple"
-        ],
-        "text": {
-          "ar": "في السوق كشك فيه تفاح أحمر جميل.",
-          "en": "At the market there is a stall with red, pretty apples.",
-          "es": "En el mercado hay un puesto con manzanas rojas y bonitas.",
-          "fr": "Au marché, il y a un étal avec de belles pommes rouges.",
-          "he": "בשוק יש דוכן עם תפוחים אדומים ויפים."
-        },
-        "audio": {
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p2-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.36,
-              0.66,
-              1.13,
-              1.55,
-              1.79,
-              1.97,
-              2.39,
-              2.75,
-              3.16,
-              3.64
-            ]
-          },
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p2-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.65,
-              1.01,
-              1.54,
-              1.89,
-              2.6,
-              3.31
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p2-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.54,
-              1.28,
-              1.81,
-              2.34,
-              2.98,
-              3.61
-            ]
-          }
-        }
-      },
-      {
-        "id": "p2-guest",
-        "pageIndex": 1,
-        "speaker": "eitan",
-        "minDosage": 2,
-        "concepts": [
-          "apple",
-          "numbers"
-        ],
-        "text": {
-          "ar": "تفاحة! واحد، اثنان، ثلاثة، ثلاث تفاحات!",
-          "en": "An apple! One, two, three — three apples!",
-          "es": "¡Una manzana! Uno, dos, tres: ¡tres manzanas!",
-          "fr": "Une pomme ! Un, deux, trois : trois pommes !",
-          "he": "תפוח! אחד, שתיים, שלוש — שלושה תפוחים!"
-        },
-        "short": {
-          "ar": "تفاحة!",
-          "en": "Apple!",
-          "es": "¡Manzana!",
-          "fr": "Pomme !",
-          "he": "תפוח!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p2-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.78,
-              1.37,
-              2.11,
-              2.61,
-              2.78,
-              3.36
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p2-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.43,
-              1.14,
-              1.69,
-              2.24,
-              2.79,
-              2.95,
-              3.5
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p2-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.92,
-              1.63,
-              2.42,
-              3.22,
-              3.75
-            ]
-          }
-        }
-      },
-      {
-        "id": "p2-echo",
-        "pageIndex": 1,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "market",
-          "apple",
-          "numbers"
-        ],
-        "text": {
-          "ar": "في السوق، يعد {eitan} التفاح: واحد، اثنان، ثلاثة.",
-          "en": "At the market, {eitan} counts apples: one, two, three.",
-          "es": "En el mercado, {eitan} cuenta manzanas: uno, dos, tres.",
-          "fr": "Au marché, {eitan} compte les pommes : un, deux, trois.",
-          "he": "בשוק, {eitan} סופר תפוחים: אחד, שתיים, שלוש."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p2-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.76,
-              1.08,
-              1.48,
-              1.95,
-              2.43,
-              3.23,
-              3.79,
-              4.51
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p2-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.41,
-              0.78,
-              1.51,
-              2.09,
-              2.6,
-              3.19,
-              3.92,
-              4.43,
-              4.94
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p2-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.45,
-              1.2,
-              1.62,
-              2.03,
-              2.53,
-              3.11,
-              3.95,
-              4.61,
-              5.36
-            ]
-          }
-        }
-      },
-      {
-        "id": "p3-narrator",
-        "pageIndex": 2,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [
-          "apple",
-          "bread",
-          "cheese"
-        ],
-        "text": {
-          "ar": "بجانب التفاح خبز ساخن وجبنة بيضاء.",
-          "en": "Next to the apples there is warm bread and white cheese.",
-          "es": "Junto a las manzanas hay pan caliente y queso blanco.",
-          "fr": "À côté des pommes, il y a du pain chaud et du fromage blanc.",
-          "he": "ליד התפוחים יש לחם חם וגבינה לבנה."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p3-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.62,
-              1.53,
-              1.94,
-              2.44,
-              2.84,
-              3.65
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p3-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.45,
-              0.67,
-              0.94,
-              1.37,
-              1.76,
-              1.97,
-              2.3,
-              2.68,
-              2.95,
-              3.34
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p3-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.85,
-              1.69,
-              2.21,
-              2.83,
-              3.56
-            ]
-          }
-        }
-      },
-      {
-        "id": "p3-guest",
-        "pageIndex": 2,
-        "speaker": "eitan",
-        "minDosage": 2,
-        "concepts": [
-          "bread",
-          "cheese",
-          "please",
-          "how-much"
-        ],
-        "text": {
-          "ar": "خبز وجبنة، من فضلك. كم السعر؟",
-          "en": "Bread and cheese, please. How much is it?",
-          "es": "Pan y queso, por favor. ¿Cuánto cuesta?",
-          "fr": "Du pain et du fromage, s'il te plaît. Combien ça coûte ?",
-          "he": "לחם וגבינה, בבקשה. כמה עולה?"
-        },
-        "short": {
-          "ar": "كم السعر؟",
-          "en": "How much?",
-          "es": "¿Cuánto cuesta?",
-          "fr": "Combien ça coûte ?",
-          "he": "כמה עולה?"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p3-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.57,
-              1.46,
-              2.27,
-              2.72
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p3-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.49,
-              0.76,
-              1.29,
-              1.83,
-              2.09,
-              2.41,
-              2.63
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p3-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.66,
-              1.65,
-              2.08,
-              2.95,
-              3.39
-            ]
-          }
-        }
-      },
-      {
-        "id": "p3-echo",
-        "pageIndex": 2,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "how-much",
-          "bread",
-          "cheese"
-        ],
-        "text": {
-          "ar": "يسأل {eitan} كم سعر الخبز، وكم سعر الجبنة.",
-          "en": "{eitan} asks how much the bread is, and how much the cheese is.",
-          "es": "{eitan} pregunta cuánto cuesta el pan y cuánto cuesta el queso.",
-          "fr": "{eitan} demande combien coûte le pain et combien coûte le fromage.",
-          "he": "{eitan} שואל כמה עולה הלחם, וכמה עולה הגבינה."
-        },
-        "audio": {
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p3-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.6,
-              1.0,
-              1.48,
-              2.04,
-              2.36,
-              2.76,
-              3.48,
-              3.88,
-              4.28
-            ]
-          },
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p3-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.45,
-              0.86,
-              1.36,
-              1.85,
-              2.27,
-              2.76,
-              3.42,
-              3.92,
-              4.41
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p3-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.56,
-              0.95,
-              1.29,
-              1.56,
-              1.9,
-              2.17,
-              2.56,
-              2.89,
-              3.17,
-              3.45,
-              3.78,
-              4.06,
-              4.5
-            ]
-          }
-        }
-      },
-      {
-        "id": "p4-narrator",
-        "pageIndex": 3,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [
-          "apple"
-        ],
-        "text": {
-          "ar": "يعد {david} التفاح في السلة، ببطء.",
-          "en": "{david} counts the apples in the basket, slowly.",
-          "es": "{david} cuenta las manzanas de la cesta, despacio.",
-          "fr": "{david} compte les pommes dans le panier, lentement.",
-          "he": "{david} סופר את התפוחים בסל, לאט לאט."
-        },
-        "audio": {
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p4-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.53,
-              1,
-              1.3,
-              1.77,
-              2.01,
-              2.3,
-              2.89
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p4-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.67,
-              1.33,
-              2.2,
-              2.64,
-              3.63
-            ]
-          },
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p4-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.63,
-              1.25,
-              1.66,
-              2.59,
-              3.31,
-              3.83
-            ]
-          }
-        }
-      },
-      {
-        "id": "p4-guest",
-        "pageIndex": 3,
-        "speaker": "eitan",
-        "minDosage": 2,
-        "concepts": [
-          "numbers",
-          "more",
-          "apple",
-          "please",
-          "how-much"
-        ],
-        "text": {
-          "ar": "أربعة، خمسة! أريد المزيد: تفاحة أخرى، من فضلك. كم السعر؟",
-          "en": "Four, five! One more apple, please. How much is it?",
-          "es": "¡Cuatro, cinco! Una manzana más, por favor. ¿Cuánto cuesta?",
-          "fr": "Quatre, cinq ! Encore une pomme, s'il te plaît. Combien ça coûte ?",
-          "he": "ארבע, חמש! עוד תפוח אחד, בבקשה. כמה עולה?"
-        },
-        "short": {
-          "ar": "المزيد!",
-          "en": "More!",
-          "es": "¡Más!",
-          "fr": "Encore !",
-          "he": "עוד!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p4-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.76,
-              1.33,
-              1.73,
-              2.21,
-              2.78,
-              3.5,
-              3.9
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p4-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.57,
-              1.02,
-              1.3,
-              1.64,
-              2.14,
-              2.7,
-              2.98,
-              3.32,
-              3.54
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p4-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.88,
-              1.55,
-              2.06,
-              2.91,
-              3.5,
-              4.17,
-              4.51,
-              5.18,
-              5.52
-            ]
-          }
-        }
-      },
-      {
-        "id": "p4-echo",
-        "pageIndex": 3,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "more",
-          "apple",
-          "numbers"
-        ],
-        "text": {
-          "ar": "المزيد! تفاحة أخرى! نعد: واحد، اثنان، ثلاثة، أربعة، خمسة.",
-          "en": "One more apple! We count: one, two, three, four, five.",
-          "es": "¡Una manzana más! Contamos: uno, dos, tres, cuatro, cinco.",
-          "fr": "Encore une pomme ! On compte : un, deux, trois, quatre, cinq.",
-          "he": "עוד תפוח אחד! סופרים: אחד, שתיים, שלוש, ארבע, חמש."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p4-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.56,
-              1.08,
-              1.69,
-              2.56,
-              3.18,
-              3.96,
-              4.66,
-              5.36
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p4-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.99,
-              1.6,
-              2.29,
-              2.9,
-              3.6,
-              4.38,
-              5.16,
-              5.94
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p4-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.46,
-              0.87,
-              1.49,
-              1.76,
-              2.37,
-              2.85,
-              3.33,
-              3.94,
-              4.49
-            ]
-          }
-        }
-      },
-      {
-        "id": "p5-narrator",
-        "pageIndex": 4,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [
-          "cheese"
-        ],
-        "text": {
-          "ar": "يتذوق {eitan} قطعة جبنة صغيرة ويبتسم.",
-          "en": "{eitan} tastes a little piece of cheese and smiles.",
-          "es": "{eitan} prueba un trocito de queso y sonríe.",
-          "fr": "{eitan} goûte un petit morceau de fromage et sourit.",
-          "he": "{eitan} טועם חתיכת גבינה קטנה ומחייך."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p5-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.44,
-              0.84,
-              1.33,
-              1.81,
-              2.37,
-              2.93,
-              3.42
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p5-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.57,
-              0.96,
-              1.4,
-              1.57,
-              2.01,
-              2.4,
-              2.63,
-              3.07,
-              3.35
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p5-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.8,
-              1.29,
-              1.88,
-              2.56,
-              3.15,
-              3.73,
-              4.41
-            ]
-          }
-        }
-      },
-      {
-        "id": "p5-guest",
-        "pageIndex": 4,
-        "speaker": "eitan",
-        "minDosage": 2,
-        "concepts": [
-          "tasty",
-          "cheese",
-          "bread"
-        ],
-        "text": {
-          "ar": "لذيذ! الجبنة لذيذة، والخبز لذيذ!",
-          "en": "Tasty! The cheese is tasty, and the bread is tasty!",
-          "es": "¡Rico! El queso está rico y el pan está rico.",
-          "fr": "Délicieux ! Le fromage est délicieux et le pain est délicieux.",
-          "he": "טעים! הגבינה טעימה, והלחם טעים!"
-        },
-        "short": {
-          "ar": "لذيذ!",
-          "en": "Tasty!",
-          "es": "¡Rico!",
-          "fr": "Délicieux !",
-          "he": "טעים!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p5-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.84,
-              1.55,
-              2.36,
-              2.99
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p5-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.97,
-              1.81,
-              2.77,
-              3.61
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p5-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.73,
-              1.06,
-              1.6,
-              1.87,
-              2.48,
-              2.82,
-              3.15,
-              3.63,
-              3.9
-            ]
-          }
-        }
-      },
-      {
-        "id": "p5-echo",
-        "pageIndex": 4,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "tasty"
-        ],
-        "text": {
-          "ar": "لذيذ، لذيذ! الجميع يتذوق ويبتسم.",
-          "en": "Tasty, tasty! Everyone tastes and smiles.",
-          "es": "¡Rico, rico! Todos prueban y sonríen.",
-          "fr": "Délicieux, délicieux ! Tout le monde goûte et sourit.",
-          "he": "טעים, טעים! כולם טועמים ומחייכים."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p5-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.85,
-              1.59,
-              2.14,
-              2.87
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p5-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.74,
-              1.35,
-              2.04,
-              2.59,
-              2.93
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p5-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              1.07,
-              2.02,
-              2.97,
-              3.8
-            ]
-          }
-        }
-      },
-      {
-        "id": "p6-narrator",
-        "pageIndex": 5,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [
-          "numbers",
-          "apple",
-          "bread"
-        ],
-        "text": {
-          "ar": "يطلب {eitan} خمس تفاحات، لكنه يحصل على خمسة أرغفة خبز!",
-          "en": "{eitan} asks for five apples, but he gets five breads!",
-          "es": "{eitan} pide cinco manzanas, ¡pero recibe cinco panes!",
-          "fr": "{eitan} demande cinq pommes, mais il reçoit cinq pains !",
-          "he": "{eitan} מבקש חמישה תפוחים, אבל מקבל חמישה לחמים!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p6-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.45,
-              0.85,
-              1.34,
-              1.83,
-              2.4,
-              3.22,
-              3.62,
-              4.11,
-              4.68
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p6-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.63,
-              1.06,
-              1.57,
-              2.17,
-              2.6,
-              3.45,
-              3.97,
-              4.48,
-              4.91,
-              5.42,
-              6.02
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p6-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.63,
-              1.08,
-              1.46,
-              1.78,
-              2.17,
-              2.81,
-              3.13,
-              3.39,
-              3.77,
-              4.15
-            ]
-          }
-        }
-      },
-      {
-        "id": "p6-guest",
-        "pageIndex": 5,
-        "speaker": "eitan",
-        "minDosage": 2,
-        "concepts": [
-          "numbers",
-          "bread",
-          "apple",
-          "more",
-          "please"
-        ],
-        "text": {
-          "ar": "ها ها! خمسة أرغفة خبز؟ أريد تفاحا! المزيد من التفاح، من فضلك.",
-          "en": "Ha ha! Five breads? I want apples! One more apple, please.",
-          "es": "¡Ja, ja! ¿Cinco panes? ¡Quiero manzanas! Una manzana más, por favor.",
-          "fr": "Ha ha ! Cinq pains ? Je veux des pommes ! Encore une pomme, s'il te plaît.",
-          "he": "חה חה! חמישה לחמים? אני רוצה תפוחים! עוד תפוח, בבקשה."
-        },
-        "short": {
-          "ar": "تفاحة!",
-          "en": "Apple!",
-          "es": "¡Manzana!",
-          "fr": "Pomme !",
-          "he": "תפוח!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p6-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.42,
-              0.86,
-              1.39,
-              2.06,
-              2.43,
-              2.88,
-              3.62,
-              3.99,
-              4.59
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p6-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.37,
-              0.75,
-              1.13,
-              1.76,
-              1.95,
-              2.33,
-              2.96,
-              3.28,
-              3.66,
-              4.23
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p6-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.47,
-              1.01,
-              1.54,
-              2.16,
-              2.78,
-              3.31,
-              4.11,
-              4.82,
-              5.17,
-              6.06,
-              6.42
-            ]
-          }
-        }
-      },
-      {
-        "id": "p6-echo",
-        "pageIndex": 5,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "numbers",
-          "bread",
-          "apple"
-        ],
-        "text": {
-          "ar": "خمسة أرغفة خبز بدل التفاح، الجميع يضحك ويبدلها.",
-          "en": "Five breads instead of apples — everyone laughs and swaps them.",
-          "es": "Cinco panes en vez de manzanas: todos se ríen y los cambian.",
-          "fr": "Cinq pains au lieu de pommes : tout le monde rit et on les échange.",
-          "he": "חמישה לחמים במקום תפוחים — כולם צוחקים ומחליפים."
-        },
-        "audio": {
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p6-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.67,
-              1.3,
-              1.76,
-              2.21,
-              3.12,
-              3.85,
-              4.39
-            ]
-          },
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p6-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.72,
-              1.33,
-              1.93,
-              2.62,
-              2.79,
-              3.31,
-              4
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p6-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.46,
-              0.92,
-              1.44,
-              1.67,
-              2.12,
-              2.24,
-              2.81,
-              3.27,
-              3.56,
-              3.96
-            ]
-          }
-        }
-      },
-      {
-        "id": "p7-narrator",
-        "pageIndex": 6,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [],
-        "text": {
-          "ar": "في البيت، يطبخ {david} و{eitan} معا في المطبخ.",
-          "en": "At home, {david} and {eitan} cook together in the kitchen.",
-          "es": "En casa, {david} y {eitan} cocinan juntos en la cocina.",
-          "fr": "À la maison, {david} et {eitan} cuisinent ensemble dans la cuisine.",
-          "he": "בבית, {david} ו{eitan} מבשלים ביחד במטבח."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p7-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.86,
-              1.32,
-              1.78,
-              2.24,
-              2.79,
-              3.52,
-              4.07
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p7-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.34,
-              0.77,
-              1.15,
-              1.42,
-              1.85,
-              2.23,
-              2.55,
-              3.09,
-              3.31,
-              3.58
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p7-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.43,
-              1.11,
-              1.57,
-              2.03,
-              2.49,
-              2.95,
-              3.48,
-              3.86,
-              4.17
-            ]
-          }
-        }
-      },
-      {
-        "id": "p7-guest",
-        "pageIndex": 6,
-        "speaker": "eitan",
-        "minDosage": 2,
-        "concepts": [
-          "apple",
-          "bread",
-          "cheese",
-          "more",
-          "please"
-        ],
-        "text": {
-          "ar": "تفاح وخبز وجبنة، المزيد من الجبنة، من فضلك!",
-          "en": "Apple, bread and cheese — a little more cheese, please!",
-          "es": "Manzana, pan y queso: un poco más de queso, por favor.",
-          "fr": "Pomme, pain et fromage : encore un peu de fromage, s'il te plaît !",
-          "he": "תפוח, לחם וגבינה — עוד קצת גבינה, בבקשה!"
-        },
-        "short": {
-          "ar": "المزيد!",
-          "en": "More!",
-          "es": "¡Más!",
-          "fr": "Encore !",
-          "he": "עוד!"
-        },
-        "audio": {
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p7-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.57,
-              0.92,
-              1.17,
-              1.57,
-              1.67,
-              1.82,
-              2.22,
-              2.52,
-              3.02
-            ]
-          },
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p7-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.81,
-              1.25,
-              1.94,
-              2.12,
-              2.55,
-              2.99,
-              3.77
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p7-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.66,
-              1.2,
-              2.01,
-              2.74,
-              3.1,
-              4,
-              4.36
-            ]
-          }
-        }
-      },
-      {
-        "id": "p7-echo",
-        "pageIndex": 6,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "apple",
-          "bread",
-          "cheese",
-          "tasty"
-        ],
-        "text": {
-          "ar": "نطبخ بالتفاح والخبز والجبنة. كم هو لذيذ!",
-          "en": "We cook with apple, bread and cheese. How tasty!",
-          "es": "Cocinamos con manzana, pan y queso. ¡Qué rico!",
-          "fr": "On cuisine avec de la pomme, du pain et du fromage. Comme c'est délicieux !",
-          "he": "מבשלים עם תפוח, לחם וגבינה. כמה טעים!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p7-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.86,
-              1.23,
-              1.96,
-              2.43,
-              3.35,
-              3.81
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p7-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.35,
-              0.71,
-              1.06,
-              1.59,
-              2,
-              2.29,
-              2.88,
-              3.17
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p7-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.72,
-              1.62,
-              2.42,
-              3.52,
-              3.92,
-              4.32
-            ]
-          }
-        }
-      },
-      {
-        "id": "p8-narrator",
-        "pageIndex": 7,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [
-          "tasty"
-        ],
-        "text": {
-          "ar": "الجميع يجلس ويأكل معا. يا لها من وجبة لذيذة!",
-          "en": "Everyone sits and eats together. What a tasty meal!",
-          "es": "Todos se sientan y comen juntos. ¡Qué comida tan rica!",
-          "fr": "Tout le monde s'assoit et mange ensemble. Quel repas délicieux !",
-          "he": "כולם יושבים ואוכלים ביחד. איזו ארוחה טעימה!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p8-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.64,
-              1.34,
-              2.12,
-              2.81,
-              3.34,
-              3.94
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p8-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.7,
-              1.05,
-              1.34,
-              1.69,
-              2.39,
-              2.74,
-              2.92,
-              3.33
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p8-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.85,
-              1.39,
-              2.03,
-              2.67,
-              3.03,
-              3.49,
-              3.85,
-              4.4
-            ]
-          }
-        }
-      },
-      {
-        "id": "p8-guest",
-        "pageIndex": 7,
-        "speaker": "eitan",
-        "minDosage": 2,
-        "concepts": [
-          "thank-you",
-          "goodbye"
-        ],
-        "text": {
-          "ar": "شكرا، {david}! شكرا! إلى اللقاء!",
-          "en": "Thank you, {david}! Thank you! Goodbye!",
-          "es": "¡Gracias, {david}! ¡Gracias! ¡Adiós!",
-          "fr": "Merci, {david} ! Merci ! Au revoir !",
-          "he": "תודה, {david}! תודה! להתראות!"
-        },
-        "short": {
-          "ar": "شكرا!",
-          "en": "Thank you!",
-          "es": "¡Gracias!",
-          "fr": "Merci !",
-          "he": "תודה!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p8-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.83,
-              1.45,
-              2.15
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p8-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.48,
-              0.84,
-              1.3,
-              1.67,
-              2.03
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p8-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.73,
-              1.33,
-              1.94,
-              2.32
-            ]
-          }
-        }
-      },
-      {
-        "id": "p8-echo",
-        "pageIndex": 7,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "apple",
-          "bread",
-          "cheese",
-          "thank-you",
-          "goodbye"
-        ],
-        "text": {
-          "ar": "تفاح وخبز وجبنة، شكرا وإلى اللقاء، {eitan}!",
-          "en": "Apple, bread, cheese — thank you and goodbye, {eitan}!",
-          "es": "Manzana, pan, queso: ¡gracias y adiós, {eitan}!",
-          "fr": "Pomme, pain, fromage : merci et au revoir, {eitan} !",
-          "he": "תפוח, לחם, גבינה — תודה ולהתראות, {eitan}!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/he/p8-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.78,
-              1.36,
-              1.94,
-              2.1,
-              2.6,
-              3.59,
-              3.92,
-              4.33
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/en/p8-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.75,
-              1.39,
-              1.95,
-              2.09,
-              2.58,
-              2.94,
-              3.29,
-              4.06,
-              4.63
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-2-market/audio/mixed/ar/p8-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.64,
-              1.17,
-              1.95,
-              2.48,
-              3.0,
-              3.88,
-              4.31,
-              4.84
-            ]
-          }
-        }
-      }
-    ]
+    "en": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/en/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.6,
+      1.14,
+      1.48,
+      2.02,
+      2.29,
+      2.63,
+      3.31,
+      3.99,
+      4.54,
+      4.94,
+      5.49,
+      6.03,
+      6.57,
+      6.91,
+      7.32,
+      7.93,
+      8.61,
+      8.95,
+      9.36,
+      9.63,
+      10.04,
+      10.38,
+      10.78,
+      11.4,
+      11.67,
+      12.28,
+      12.75,
+      13.23,
+      13.84,
+      14.39
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/es/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.61,
+      1.17,
+      1.52,
+      2.23,
+      2.51,
+      2.79,
+      3.42,
+      4.26,
+      4.76,
+      5.18,
+      5.74,
+      6.44,
+      7.07,
+      7.42,
+      8.06,
+      8.55,
+      8.9,
+      9.53,
+      10.09,
+      10.79,
+      11.15,
+      11.78,
+      12.27,
+      13.11,
+      13.6,
+      14.1,
+      14.66,
+      15.36
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/fr/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.57,
+      1.08,
+      1.4,
+      1.91,
+      2.29,
+      2.55,
+      3.19,
+      4.02,
+      4.53,
+      4.91,
+      5.23,
+      5.48,
+      6.12,
+      6.51,
+      6.76,
+      7.27,
+      7.59,
+      8.17,
+      8.49,
+      8.74,
+      9.32,
+      9.89,
+      10.15,
+      10.59,
+      10.85,
+      11.36,
+      11.68,
+      12.13,
+      12.38,
+      12.64,
+      13.15,
+      13.4,
+      13.79,
+      14.3,
+      14.87,
+      15.51
+     ]
+    }
+   }
+  },
+  {
+   "id": "davids-guest-2-market-5",
+   "image": {
+    "key": "davids-guest-2-market/page-05.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "Cousin Beni tastes a little piece of cheese and smiles. Cousin Beni says: Tasty! The cheese is tasty, and the bread is tasty! Tasty, tasty! Everyone tastes and smiles.",
+    "es": "primo Beni prueba un trocito de queso y sonríe. primo Beni dice: ¡Rico! El queso está rico y el pan está rico. ¡Rico, rico! Todos prueban y sonríen.",
+    "fr": "cousin Beni goûte un petit morceau de fromage et sourit. cousin Beni dit : Délicieux ! Le fromage est délicieux et le pain est délicieux. Délicieux, délicieux ! Tout le monde goûte et sourit.",
+    "he": "בן דוד בני טועם חתיכת גבינה קטנה ומחייך. בן דוד בני אומר: טעים! הגבינה טעימה, והלחם טעים! טעים, טעים! כולם טועמים ומחייכים."
+   },
+   "textNikud": "בֶּן דּוֹד בֵּנִי טוֹעֵם חֲתִיכַת גְּבִינָה קְטַנָּה וּמְחַיֵּךְ. בֶּן דּוֹד בֵּנִי אוֹמֵר: טָעִים! הַגְּבִינָה טְעִימָה, וְהַלֶּחֶם טָעִים! טָעִים, טָעִים! כֻּלָּם טוֹעֲמִים וּמְחַיְּכִים.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/he/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.45,
+      0.86,
+      1.27,
+      1.76,
+      2.33,
+      2.91,
+      3.4,
+      4.22,
+      4.55,
+      4.96,
+      5.37,
+      6.03,
+      6.68,
+      7.34,
+      8.08,
+      8.65,
+      9.31,
+      9.96,
+      10.62,
+      11.11,
+      11.77
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/en/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.68,
+      1.09,
+      1.65,
+      1.86,
+      2.41,
+      2.9,
+      3.18,
+      3.74,
+      4.08,
+      4.78,
+      5.34,
+      5.75,
+      6.31,
+      6.93,
+      7.28,
+      7.84,
+      8.12,
+      8.74,
+      9.09,
+      9.44,
+      9.92,
+      10.2,
+      10.83,
+      11.45,
+      12.08,
+      12.78,
+      13.33,
+      13.68
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/es/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.61,
+      1.04,
+      1.6,
+      1.89,
+      2.52,
+      2.81,
+      3.3,
+      3.51,
+      4.22,
+      4.71,
+      5.14,
+      5.7,
+      6.27,
+      6.55,
+      7.05,
+      7.47,
+      7.9,
+      8.11,
+      8.39,
+      8.74,
+      9.17,
+      9.73,
+      10.3,
+      10.86,
+      11.36,
+      12.0,
+      12.21
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/fr/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.57,
+      0.91,
+      1.3,
+      1.53,
+      1.92,
+      2.43,
+      2.65,
+      3.16,
+      3.39,
+      3.95,
+      4.4,
+      4.74,
+      5.02,
+      5.24,
+      5.86,
+      6.09,
+      6.31,
+      6.82,
+      7.1,
+      7.72,
+      7.95,
+      8.17,
+      8.51,
+      8.79,
+      9.52,
+      10.25,
+      10.87,
+      11.1,
+      11.44,
+      11.66,
+      12.06,
+      12.45,
+      12.67
+     ]
+    }
+   }
+  },
+  {
+   "id": "davids-guest-2-market-6",
+   "image": {
+    "key": "davids-guest-2-market/page-06.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "Cousin Beni asks for five apples, but he gets five breads! Cousin Beni says: Ha ha! Five breads? I want apples! One more apple, please. Five breads instead of apples — everyone laughs and swaps them.",
+    "es": "primo Beni pide cinco manzanas, ¡pero recibe cinco panes! primo Beni dice: ¡Ja, ja! ¿Cinco panes? ¡Quiero manzanas! Una manzana más, por favor. Cinco panes en vez de manzanas: todos se ríen y los cambian.",
+    "fr": "cousin Beni demande cinq pommes, mais il reçoit cinq pains ! cousin Beni dit : Ha ha ! Cinq pains ? Je veux des pommes ! Encore une pomme, s'il te plaît. Cinq pains au lieu de pommes : tout le monde rit et on les échange.",
+    "he": "בן דוד בני מבקש חמישה תפוחים, אבל מקבל חמישה לחמים! בן דוד בני אומר: חה חה! חמישה לחמים? אני רוצה תפוחים! עוד תפוח, בבקשה. חמישה לחמים במקום תפוחים — כולם צוחקים ומחליפים."
+   },
+   "textNikud": "בֶּן דּוֹד בֵּנִי מְבַקֵּשׁ חֲמִשָּׁה תַּפּוּחִים, אֲבָל מְקַבֵּל חֲמִשָּׁה לְחָמִים! בֶּן דּוֹד בֵּנִי אוֹמֵר: חָה חָה! חֲמִשָּׁה לְחָמִים? אֲנִי רוֹצֶה תַּפּוּחִים! עוֹד תַּפּוּחַ, בְּבַקָּשָׁה. חֲמִשָּׁה לְחָמִים בִּמְקוֹם תַּפּוּחִים — כֻּלָּם צוֹחֲקִים וּמַחְלִיפִים.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/he/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.45,
+      0.87,
+      1.28,
+      1.78,
+      2.36,
+      3.19,
+      3.6,
+      4.1,
+      4.68,
+      5.43,
+      5.76,
+      6.17,
+      6.59,
+      7.25,
+      7.58,
+      8.08,
+      8.66,
+      9.41,
+      9.82,
+      10.32,
+      11.15,
+      11.56,
+      12.22,
+      12.97,
+      13.55,
+      14.13,
+      14.71,
+      15.37,
+      15.54,
+      16.04,
+      16.7
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/en/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.63,
+      1.02,
+      1.4,
+      1.72,
+      2.11,
+      2.75,
+      3.07,
+      3.33,
+      3.71,
+      4.1,
+      4.74,
+      5.25,
+      5.63,
+      6.15,
+      6.4,
+      6.79,
+      7.17,
+      7.81,
+      8.01,
+      8.39,
+      9.03,
+      9.35,
+      9.74,
+      10.31,
+      10.96,
+      11.34,
+      11.85,
+      12.43,
+      12.69,
+      13.2,
+      13.33,
+      13.97,
+      14.48,
+      14.8,
+      15.25
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/es/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.6,
+      1.01,
+      1.42,
+      1.9,
+      2.72,
+      3.13,
+      3.67,
+      4.15,
+      4.77,
+      5.24,
+      5.65,
+      6.2,
+      6.61,
+      7.02,
+      7.5,
+      8.11,
+      8.66,
+      9.48,
+      9.82,
+      10.44,
+      10.91,
+      11.26,
+      11.87,
+      12.35,
+      12.83,
+      13.1,
+      13.44,
+      13.71,
+      14.53,
+      15.01,
+      15.29,
+      15.7,
+      15.9,
+      16.24
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/fr/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.56,
+      0.9,
+      1.4,
+      1.73,
+      2.28,
+      2.61,
+      2.84,
+      3.28,
+      3.61,
+      4.0,
+      4.22,
+      4.67,
+      5.0,
+      5.28,
+      5.5,
+      5.72,
+      5.94,
+      6.16,
+      6.5,
+      6.88,
+      7.11,
+      7.33,
+      7.66,
+      7.94,
+      8.38,
+      8.6,
+      9.05,
+      9.32,
+      9.82,
+      10.1,
+      10.32,
+      10.82,
+      11.15,
+      11.54,
+      11.76,
+      12.1,
+      12.32,
+      12.76,
+      12.98,
+      13.32,
+      13.54,
+      13.93,
+      14.2,
+      14.42,
+      14.65,
+      14.92
+     ]
+    }
+   }
+  },
+  {
+   "id": "davids-guest-2-market-7",
+   "image": {
+    "key": "davids-guest-2-market/page-07.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "At home, David and Cousin Beni cook together in the kitchen. Cousin Beni says: Apple, bread and cheese — a little more cheese, please! We cook with apple, bread and cheese. How tasty!",
+    "es": "En casa, David y su primo Beni cocinan juntos en la cocina. primo Beni dice: Manzana, pan y queso: un poco más de queso, por favor. Cocinamos con manzana, pan y queso. ¡Qué rico!",
+    "fr": "À la maison, David et son cousin Beni cuisinent ensemble dans la cuisine. cousin Beni dit : Pomme, pain et fromage : encore un peu de fromage, s'il te plaît ! On cuisine avec de la pomme, du pain et du fromage. Comme c'est délicieux !",
+    "he": "בבית, דוד ובן דוד בני מבשלים ביחד במטבח. בן דוד בני אומר: תפוח, לחם וגבינה — עוד קצת גבינה, בבקשה! מבשלים עם תפוח, לחם וגבינה. כמה טעים!"
+   },
+   "textNikud": "בַּבַּיִת, דָּוִד וְבֶּן דּוֹד בֵּנִי מְבַשְּׁלִים בְּיַחַד בַּמִּטְבָּח. בֶּן דּוֹד בֵּנִי אוֹמֵר: תַּפּוּחַ, לֶחֶם וּגְבִינָה — עוֹד קְצָת גְּבִינָה, בְּבַקָּשָׁה! מְבַשְּׁלִים עִם תַּפּוּחַ, לֶחֶם וּגְבִינָה. כַּמָּה טָעִים!",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/he/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.81,
+      1.24,
+      1.68,
+      2.11,
+      2.54,
+      3.23,
+      3.75,
+      4.53,
+      4.88,
+      5.31,
+      5.74,
+      6.43,
+      7.12,
+      7.56,
+      8.25,
+      8.42,
+      8.85,
+      9.28,
+      10.06,
+      10.84,
+      11.53,
+      11.88,
+      12.57,
+      13.0,
+      13.87,
+      14.3
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/en/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.37,
+      0.88,
+      1.33,
+      1.65,
+      2.16,
+      2.54,
+      2.92,
+      3.56,
+      3.81,
+      4.13,
+      4.83,
+      5.34,
+      5.72,
+      6.23,
+      6.8,
+      7.25,
+      7.57,
+      8.08,
+      8.2,
+      8.4,
+      8.9,
+      9.29,
+      9.92,
+      10.56,
+      10.81,
+      11.2,
+      11.58,
+      12.15,
+      12.6,
+      12.91,
+      13.55,
+      13.87
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/es/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.39,
+      0.93,
+      1.4,
+      1.6,
+      1.87,
+      2.34,
+      2.75,
+      3.36,
+      3.9,
+      4.16,
+      4.43,
+      5.11,
+      5.58,
+      5.98,
+      6.52,
+      7.27,
+      7.6,
+      7.8,
+      8.41,
+      8.68,
+      9.09,
+      9.42,
+      9.69,
+      10.3,
+      10.64,
+      11.24,
+      11.98,
+      12.32,
+      13.06,
+      13.4,
+      13.6,
+      14.21,
+      14.55
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/fr/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.29,
+      0.51,
+      1.08,
+      1.47,
+      1.7,
+      1.98,
+      2.43,
+      2.76,
+      3.38,
+      3.95,
+      4.28,
+      4.51,
+      5.13,
+      5.58,
+      5.92,
+      6.2,
+      6.42,
+      6.93,
+      7.27,
+      7.49,
+      8.0,
+      8.22,
+      8.67,
+      8.9,
+      9.18,
+      9.4,
+      10.02,
+      10.3,
+      10.53,
+      10.92,
+      11.15,
+      11.37,
+      11.88,
+      12.22,
+      12.44,
+      12.67,
+      13.17,
+      13.4,
+      13.74,
+      13.96,
+      14.19,
+      14.8,
+      15.2,
+      15.54,
+      16.16
+     ]
+    }
+   }
+  },
+  {
+   "id": "davids-guest-2-market-8",
+   "image": {
+    "key": "davids-guest-2-market/page-08.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "Everyone sits and eats together. What a tasty meal! Cousin Beni says: Thank you, David! Thank you! Goodbye! Apple, bread, cheese — thank you and goodbye, Cousin Beni!",
+    "es": "Todos se sientan y comen juntos. ¡Qué comida tan rica! primo Beni dice: ¡Gracias, David! ¡Gracias! ¡Adiós! Manzana, pan, queso: ¡gracias y adiós, primo Beni!",
+    "fr": "Tout le monde s'assoit et mange ensemble. Quel repas délicieux ! cousin Beni dit : Merci, David ! Merci ! Au revoir ! Pomme, pain, fromage : merci et au revoir, cousin Beni !",
+    "he": "כולם יושבים ואוכלים ביחד. איזו ארוחה טעימה! בן דוד בני אומר: תודה, דוד! תודה! להתראות! תפוח, לחם, גבינה — תודה ולהתראות, בן דוד בני!"
+   },
+   "textNikud": "כֻּלָּם יוֹשְׁבִים וְאוֹכְלִים בְּיַחַד. אֵיזוֹ אֲרוּחָה טְעִימָה! בֶּן דּוֹד בֵּנִי אוֹמֵר: תּוֹדָה, דָּוִד! תּוֹדָה! לְהִתְרָאוֹת! תַּפּוּחַ, לֶחֶם, גְּבִינָה — תּוֹדָה וּלְהִתְרָאוֹת, בֶּן דּוֹד בֵּנִי!",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/he/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.62,
+      1.29,
+      2.05,
+      2.72,
+      3.22,
+      3.8,
+      4.56,
+      4.89,
+      5.31,
+      5.73,
+      6.4,
+      7.07,
+      7.66,
+      8.32,
+      9.25,
+      9.92,
+      10.5,
+      11.09,
+      11.26,
+      11.76,
+      12.76,
+      13.1,
+      13.52
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/en/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.73,
+      1.1,
+      1.41,
+      1.78,
+      2.51,
+      2.88,
+      3.06,
+      3.49,
+      3.98,
+      4.47,
+      4.84,
+      5.33,
+      5.76,
+      6.19,
+      6.74,
+      7.17,
+      7.6,
+      8.27,
+      8.82,
+      9.38,
+      9.87,
+      9.99,
+      10.42,
+      10.72,
+      11.03,
+      11.71,
+      12.2
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/es/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.59,
+      0.86,
+      1.47,
+      1.67,
+      2.15,
+      2.82,
+      3.16,
+      3.7,
+      4.04,
+      4.58,
+      5.05,
+      5.46,
+      6.0,
+      6.74,
+      7.35,
+      8.09,
+      8.7,
+      9.44,
+      9.91,
+      10.52,
+      11.13,
+      11.33,
+      11.94,
+      12.41
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-2-market/audio/fr/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.52,
+      0.79,
+      1.27,
+      1.87,
+      2.14,
+      2.62,
+      3.43,
+      3.83,
+      4.3,
+      5.05,
+      5.32,
+      5.85,
+      6.26,
+      6.6,
+      6.87,
+      7.47,
+      7.95,
+      8.22,
+      8.69,
+      8.96,
+      9.23,
+      9.77,
+      10.04,
+      10.65,
+      11.18,
+      11.79,
+      12.06,
+      12.53,
+      12.8,
+      13.07,
+      13.75,
+      14.29,
+      14.69
+     ]
+    }
+   }
   }
+ ],
+ "sentences": [],
+ "questions": [
+  {
+   "id": "guest2-q1",
+   "prompt": {
+    "en": "What did David and Cousin Beni buy at the market?",
+    "es": "¿Qué compraron David y su primo Beni en el mercado?",
+    "fr": "Qu'ont acheté David et son cousin Beni au marché ?",
+    "he": "מה דוד ובן דוד בני קנו בשוק?"
+   },
+   "options": {
+    "en": [
+     "Apples, bread and cheese",
+     "Only apples",
+     "Chocolate"
+    ],
+    "es": [
+     "Manzanas, pan y queso",
+     "Solo manzanas",
+     "Chocolate"
+    ],
+    "fr": [
+     "Des pommes, du pain et du fromage",
+     "Seulement des pommes",
+     "Du chocolat"
+    ],
+    "he": [
+     "תפוחים, לחם וגבינה",
+     "רק תפוחים",
+     "שוקולד"
+    ]
+   },
+   "correctIndex": 0
+  },
+  {
+   "id": "guest2-q2",
+   "prompt": {
+    "en": "How far did we count?",
+    "es": "¿Hasta qué número contamos?",
+    "fr": "Jusqu'à quel nombre avons-nous compté ?",
+    "he": "עד כמה ספרנו?"
+   },
+   "options": {
+    "en": [
+     "Up to three",
+     "Up to five",
+     "Up to ten"
+    ],
+    "es": [
+     "Hasta tres",
+     "Hasta cinco",
+     "Hasta diez"
+    ],
+    "fr": [
+     "Jusqu'à trois",
+     "Jusqu'à cinq",
+     "Jusqu'à dix"
+    ],
+    "he": [
+     "עד שלוש",
+     "עד חמש",
+     "עד עשר"
+    ]
+   },
+   "correctIndex": 1
+  },
+  {
+   "id": "guest2-q3",
+   "prompt": {
+    "en": "Which food tastes best to you?",
+    "es": "¿Qué comida te parece la más rica?",
+    "fr": "Quel aliment trouves-tu le plus délicieux ?",
+    "he": "מה המאכל הכי טעים בעיניכם?"
+   },
+   "options": {
+    "en": [
+     "Apple",
+     "Bread",
+     "Cheese"
+    ],
+    "es": [
+     "La manzana",
+     "El pan",
+     "El queso"
+    ],
+    "fr": [
+     "La pomme",
+     "Le pain",
+     "Le fromage"
+    ],
+    "he": [
+     "תפוח",
+     "לחם",
+     "גבינה"
+    ]
+   },
+   "correctIndex": 2
+  }
+ ],
+ "mixed": {
+  "topic": "food+numbers",
+  "titles": {
+   "ar": "في السوق مع داود",
+   "en": "At the Market with David",
+   "es": "En el mercado con David",
+   "fr": "Au marché avec David",
+   "he": "בשוק עם דוד"
+  },
+  "concepts": [
+   "apple",
+   "bread",
+   "cheese",
+   "numbers",
+   "how-much",
+   "tasty",
+   "more",
+   "market"
+  ],
+  "lines": [
+   {
+    "id": "p1-narrator",
+    "pageIndex": 0,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [
+     "market"
+    ],
+    "text": {
+     "ar": "طق طق! في الصباح جاء {beni} لزيارة {david}. اليوم نذهب إلى السوق!",
+     "en": "Knock knock! In the morning, {beni} comes to visit {david}. Today we go to the market!",
+     "es": "¡Toc, toc! Por la mañana, {beni} viene a visitar a {david}. ¡Hoy vamos al mercado!",
+     "fr": "Toc toc ! Le matin, {beni} vient rendre visite à {david}. Aujourd'hui, on va au marché !",
+     "he": "טוק טוק! בבוקר {beni} בא לבקר את {david}. היום הולכים לשוק!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p1-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.53,
+       1.09,
+       1.66,
+       1.99,
+       2.39,
+       2.8,
+       3.12,
+       3.61,
+       3.93,
+       4.5,
+       4.99,
+       5.64
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p1-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.48,
+       0.94,
+       1.15,
+       1.4,
+       1.97,
+       2.38,
+       2.68,
+       3.04,
+       3.25,
+       3.61,
+       4.07,
+       4.43,
+       4.63,
+       4.84,
+       5.04,
+       5.3
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p1-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.45,
+       0.94,
+       1.27,
+       1.92,
+       2.33,
+       2.74,
+       3.23,
+       3.72,
+       4.38,
+       5.03,
+       5.6,
+       6.1,
+       6.5
+      ]
+     }
+    }
+   },
+   {
+    "id": "p1-guest",
+    "pageIndex": 0,
+    "speaker": "beni",
+    "minDosage": 2,
+    "concepts": [
+     "hello",
+     "market"
+    ],
+    "text": {
+     "ar": "مرحبا، {david}! مرحبا! هيا إلى السوق!",
+     "en": "Hello, {david}! Hello! Let's go to the market!",
+     "es": "¡Hola, {david}! ¡Hola! ¡Vamos al mercado!",
+     "fr": "Bonjour, {david} ! Bonjour ! Allons au marché !",
+     "he": "שלום, {david}! שלום! בואו לשוק!"
+    },
+    "short": {
+     "ar": "مرحبا!",
+     "en": "Hello!",
+     "es": "¡Hola!",
+     "fr": "Bonjour !",
+     "he": "שלום!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p1-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.79,
+       1.37,
+       2.04,
+       2.55
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p1-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.65,
+       1.17,
+       1.7,
+       2.05,
+       2.28,
+       2.52,
+       2.81
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p1-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.96,
+       1.71,
+       2.55,
+       3.02,
+       3.48
+      ]
+     }
+    }
+   },
+   {
+    "id": "p1-echo",
+    "pageIndex": 0,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "hello",
+     "market"
+    ],
+    "text": {
+     "ar": "يقول {beni} مرحبا، والجميع يذهب إلى السوق.",
+     "en": "{beni} says hello, and everyone goes to the market.",
+     "es": "{beni} dice hola, y todos van al mercado.",
+     "fr": "{beni} dit bonjour, et tout le monde va au marché.",
+     "he": "{beni} אומר שלום, וכולם הולכים לשוק."
+    },
+    "audio": {
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p1-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.59,
+       0.95,
+       1.3,
+       1.83,
+       2.13,
+       2.72,
+       3.07,
+       3.31,
+       3.6
+      ]
+     },
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p1-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.44,
+       0.85,
+       1.25,
+       1.73,
+       2.38,
+       2.94,
+       3.59
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p1-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.61,
+       1.01,
+       1.5,
+       1.99,
+       2.72,
+       3.45,
+       3.93,
+       4.34
+      ]
+     }
+    }
+   },
+   {
+    "id": "p2-narrator",
+    "pageIndex": 1,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [
+     "market",
+     "apple"
+    ],
+    "text": {
+     "ar": "في السوق كشك فيه تفاح أحمر جميل.",
+     "en": "At the market there is a stall with red, pretty apples.",
+     "es": "En el mercado hay un puesto con manzanas rojas y bonitas.",
+     "fr": "Au marché, il y a un étal avec de belles pommes rouges.",
+     "he": "בשוק יש דוכן עם תפוחים אדומים ויפים."
+    },
+    "audio": {
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p2-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.36,
+       0.66,
+       1.13,
+       1.55,
+       1.79,
+       1.97,
+       2.39,
+       2.75,
+       3.16,
+       3.64
+      ]
+     },
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p2-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.65,
+       1.01,
+       1.54,
+       1.89,
+       2.6,
+       3.31
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p2-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.54,
+       1.28,
+       1.81,
+       2.34,
+       2.98,
+       3.61
+      ]
+     }
+    }
+   },
+   {
+    "id": "p2-guest",
+    "pageIndex": 1,
+    "speaker": "beni",
+    "minDosage": 2,
+    "concepts": [
+     "apple",
+     "numbers"
+    ],
+    "text": {
+     "ar": "تفاحة! واحد، اثنان، ثلاثة، ثلاث تفاحات!",
+     "en": "An apple! One, two, three — three apples!",
+     "es": "¡Una manzana! Uno, dos, tres: ¡tres manzanas!",
+     "fr": "Une pomme ! Un, deux, trois : trois pommes !",
+     "he": "תפוח! אחד, שתיים, שלוש — שלושה תפוחים!"
+    },
+    "short": {
+     "ar": "تفاحة!",
+     "en": "Apple!",
+     "es": "¡Manzana!",
+     "fr": "Pomme !",
+     "he": "תפוח!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p2-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.78,
+       1.37,
+       2.11,
+       2.61,
+       2.78,
+       3.36
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p2-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.43,
+       1.14,
+       1.69,
+       2.24,
+       2.79,
+       2.95,
+       3.5
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p2-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.92,
+       1.63,
+       2.42,
+       3.22,
+       3.75
+      ]
+     }
+    }
+   },
+   {
+    "id": "p2-echo",
+    "pageIndex": 1,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "market",
+     "apple",
+     "numbers"
+    ],
+    "text": {
+     "ar": "في السوق، يعد {beni} التفاح: واحد، اثنان، ثلاثة.",
+     "en": "At the market, {beni} counts apples: one, two, three.",
+     "es": "En el mercado, {beni} cuenta manzanas: uno, dos, tres.",
+     "fr": "Au marché, {beni} compte les pommes : un, deux, trois.",
+     "he": "בשוק, {beni} סופר תפוחים: אחד, שתיים, שלוש."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p2-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.75,
+       1.07,
+       1.47,
+       1.86,
+       2.34,
+       3.13,
+       3.69,
+       4.4
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p2-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.39,
+       0.72,
+       1.39,
+       1.92,
+       2.32,
+       2.85,
+       3.52,
+       3.98,
+       4.45
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p2-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.44,
+       1.15,
+       1.55,
+       1.95,
+       2.43,
+       2.9,
+       3.7,
+       4.33,
+       5.05
+      ]
+     }
+    }
+   },
+   {
+    "id": "p3-narrator",
+    "pageIndex": 2,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [
+     "apple",
+     "bread",
+     "cheese"
+    ],
+    "text": {
+     "ar": "بجانب التفاح خبز ساخن وجبنة بيضاء.",
+     "en": "Next to the apples there is warm bread and white cheese.",
+     "es": "Junto a las manzanas hay pan caliente y queso blanco.",
+     "fr": "À côté des pommes, il y a du pain chaud et du fromage blanc.",
+     "he": "ליד התפוחים יש לחם חם וגבינה לבנה."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p3-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.62,
+       1.53,
+       1.94,
+       2.44,
+       2.84,
+       3.65
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p3-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.45,
+       0.67,
+       0.94,
+       1.37,
+       1.76,
+       1.97,
+       2.3,
+       2.68,
+       2.95,
+       3.34
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p3-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.85,
+       1.69,
+       2.21,
+       2.83,
+       3.56
+      ]
+     }
+    }
+   },
+   {
+    "id": "p3-guest",
+    "pageIndex": 2,
+    "speaker": "beni",
+    "minDosage": 2,
+    "concepts": [
+     "bread",
+     "cheese",
+     "please",
+     "how-much"
+    ],
+    "text": {
+     "ar": "خبز وجبنة، من فضلك. كم السعر؟",
+     "en": "Bread and cheese, please. How much is it?",
+     "es": "Pan y queso, por favor. ¿Cuánto cuesta?",
+     "fr": "Du pain et du fromage, s'il te plaît. Combien ça coûte ?",
+     "he": "לחם וגבינה, בבקשה. כמה עולה?"
+    },
+    "short": {
+     "ar": "كم السعر؟",
+     "en": "How much?",
+     "es": "¿Cuánto cuesta?",
+     "fr": "Combien ça coûte ?",
+     "he": "כמה עולה?"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p3-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.57,
+       1.46,
+       2.27,
+       2.72
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p3-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.49,
+       0.76,
+       1.29,
+       1.83,
+       2.09,
+       2.41,
+       2.63
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p3-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.66,
+       1.65,
+       2.08,
+       2.95,
+       3.39
+      ]
+     }
+    }
+   },
+   {
+    "id": "p3-echo",
+    "pageIndex": 2,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "how-much",
+     "bread",
+     "cheese"
+    ],
+    "text": {
+     "ar": "يسأل {beni} كم سعر الخبز، وكم سعر الجبنة.",
+     "en": "{beni} asks how much the bread is, and how much the cheese is.",
+     "es": "{beni} pregunta cuánto cuesta el pan y cuánto cuesta el queso.",
+     "fr": "{beni} demande combien coûte le pain et combien coûte le fromage.",
+     "he": "{beni} שואל כמה עולה הלחם, וכמה עולה הגבינה."
+    },
+    "audio": {
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p3-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.61,
+       1.01,
+       1.5,
+       1.99,
+       2.32,
+       2.72,
+       3.45,
+       3.86,
+       4.27
+      ]
+     },
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p3-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.45,
+       0.86,
+       1.27,
+       1.77,
+       2.18,
+       2.67,
+       3.33,
+       3.83,
+       4.32
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p3-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.58,
+       0.93,
+       1.28,
+       1.57,
+       1.92,
+       2.21,
+       2.61,
+       2.96,
+       3.25,
+       3.54,
+       3.89,
+       4.18,
+       4.64
+      ]
+     }
+    }
+   },
+   {
+    "id": "p4-narrator",
+    "pageIndex": 3,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [
+     "apple"
+    ],
+    "text": {
+     "ar": "يعد {david} التفاح في السلة، ببطء.",
+     "en": "{david} counts the apples in the basket, slowly.",
+     "es": "{david} cuenta las manzanas de la cesta, despacio.",
+     "fr": "{david} compte les pommes dans le panier, lentement.",
+     "he": "{david} סופר את התפוחים בסל, לאט לאט."
+    },
+    "audio": {
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p4-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.53,
+       1,
+       1.3,
+       1.77,
+       2.01,
+       2.3,
+       2.89
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p4-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.67,
+       1.33,
+       2.2,
+       2.64,
+       3.63
+      ]
+     },
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p4-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.63,
+       1.25,
+       1.66,
+       2.59,
+       3.31,
+       3.83
+      ]
+     }
+    }
+   },
+   {
+    "id": "p4-guest",
+    "pageIndex": 3,
+    "speaker": "beni",
+    "minDosage": 2,
+    "concepts": [
+     "numbers",
+     "more",
+     "apple",
+     "please",
+     "how-much"
+    ],
+    "text": {
+     "ar": "أربعة، خمسة! أريد المزيد: تفاحة أخرى، من فضلك. كم السعر؟",
+     "en": "Four, five! One more apple, please. How much is it?",
+     "es": "¡Cuatro, cinco! Una manzana más, por favor. ¿Cuánto cuesta?",
+     "fr": "Quatre, cinq ! Encore une pomme, s'il te plaît. Combien ça coûte ?",
+     "he": "ארבע, חמש! עוד תפוח אחד, בבקשה. כמה עולה?"
+    },
+    "short": {
+     "ar": "المزيد!",
+     "en": "More!",
+     "es": "¡Más!",
+     "fr": "Encore !",
+     "he": "עוד!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p4-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.76,
+       1.33,
+       1.73,
+       2.21,
+       2.78,
+       3.5,
+       3.9
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p4-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.57,
+       1.02,
+       1.3,
+       1.64,
+       2.14,
+       2.7,
+       2.98,
+       3.32,
+       3.54
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p4-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.88,
+       1.55,
+       2.06,
+       2.91,
+       3.5,
+       4.17,
+       4.51,
+       5.18,
+       5.52
+      ]
+     }
+    }
+   },
+   {
+    "id": "p4-echo",
+    "pageIndex": 3,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "more",
+     "apple",
+     "numbers"
+    ],
+    "text": {
+     "ar": "المزيد! تفاحة أخرى! نعد: واحد، اثنان، ثلاثة، أربعة، خمسة.",
+     "en": "One more apple! We count: one, two, three, four, five.",
+     "es": "¡Una manzana más! Contamos: uno, dos, tres, cuatro, cinco.",
+     "fr": "Encore une pomme ! On compte : un, deux, trois, quatre, cinq.",
+     "he": "עוד תפוח אחד! סופרים: אחד, שתיים, שלוש, ארבע, חמש."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p4-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.56,
+       1.08,
+       1.69,
+       2.56,
+       3.18,
+       3.96,
+       4.66,
+       5.36
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p4-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.99,
+       1.6,
+       2.29,
+       2.9,
+       3.6,
+       4.38,
+       5.16,
+       5.94
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p4-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.46,
+       0.87,
+       1.49,
+       1.76,
+       2.37,
+       2.85,
+       3.33,
+       3.94,
+       4.49
+      ]
+     }
+    }
+   },
+   {
+    "id": "p5-narrator",
+    "pageIndex": 4,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [
+     "cheese"
+    ],
+    "text": {
+     "ar": "يتذوق {beni} قطعة جبنة صغيرة ويبتسم.",
+     "en": "{beni} tastes a little piece of cheese and smiles.",
+     "es": "{beni} prueba un trocito de queso y sonríe.",
+     "fr": "{beni} goûte un petit morceau de fromage et sourit.",
+     "he": "{beni} טועם חתיכת גבינה קטנה ומחייך."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p5-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.48,
+       0.94,
+       1.39,
+       1.94,
+       2.58,
+       3.21,
+       3.76
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p5-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.55,
+       0.87,
+       1.31,
+       1.47,
+       1.9,
+       2.28,
+       2.49,
+       2.92,
+       3.19
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p5-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.81,
+       1.31,
+       1.9,
+       2.49,
+       3.09,
+       3.68,
+       4.37
+      ]
+     }
+    }
+   },
+   {
+    "id": "p5-guest",
+    "pageIndex": 4,
+    "speaker": "beni",
+    "minDosage": 2,
+    "concepts": [
+     "tasty",
+     "cheese",
+     "bread"
+    ],
+    "text": {
+     "ar": "لذيذ! الجبنة لذيذة، والخبز لذيذ!",
+     "en": "Tasty! The cheese is tasty, and the bread is tasty!",
+     "es": "¡Rico! El queso está rico y el pan está rico.",
+     "fr": "Délicieux ! Le fromage est délicieux et le pain est délicieux.",
+     "he": "טעים! הגבינה טעימה, והלחם טעים!"
+    },
+    "short": {
+     "ar": "لذيذ!",
+     "en": "Tasty!",
+     "es": "¡Rico!",
+     "fr": "Délicieux !",
+     "he": "טעים!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p5-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.84,
+       1.55,
+       2.36,
+       2.99
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p5-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.97,
+       1.81,
+       2.77,
+       3.61
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p5-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.73,
+       1.06,
+       1.6,
+       1.87,
+       2.48,
+       2.82,
+       3.15,
+       3.63,
+       3.9
+      ]
+     }
+    }
+   },
+   {
+    "id": "p5-echo",
+    "pageIndex": 4,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "tasty"
+    ],
+    "text": {
+     "ar": "لذيذ، لذيذ! الجميع يتذوق ويبتسم.",
+     "en": "Tasty, tasty! Everyone tastes and smiles.",
+     "es": "¡Rico, rico! Todos prueban y sonríen.",
+     "fr": "Délicieux, délicieux ! Tout le monde goûte et sourit.",
+     "he": "טעים, טעים! כולם טועמים ומחייכים."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p5-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.85,
+       1.59,
+       2.14,
+       2.87
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p5-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.74,
+       1.35,
+       2.04,
+       2.59,
+       2.93
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p5-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       1.07,
+       2.02,
+       2.97,
+       3.8
+      ]
+     }
+    }
+   },
+   {
+    "id": "p6-narrator",
+    "pageIndex": 5,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [
+     "numbers",
+     "apple",
+     "bread"
+    ],
+    "text": {
+     "ar": "يطلب {beni} خمس تفاحات، لكنه يحصل على خمسة أرغفة خبز!",
+     "en": "{beni} asks for five apples, but he gets five breads!",
+     "es": "{beni} pide cinco manzanas, ¡pero recibe cinco panes!",
+     "fr": "{beni} demande cinq pommes, mais il reçoit cinq pains !",
+     "he": "{beni} מבקש חמישה תפוחים, אבל מקבל חמישה לחמים!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p6-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.46,
+       0.88,
+       1.3,
+       1.81,
+       2.4,
+       3.24,
+       3.66,
+       4.17,
+       4.76
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p6-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.6,
+       1.0,
+       1.48,
+       1.96,
+       2.36,
+       3.16,
+       3.64,
+       4.12,
+       4.52,
+       5.0,
+       5.56
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p6-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.65,
+       1.05,
+       1.45,
+       1.78,
+       2.18,
+       2.85,
+       3.18,
+       3.45,
+       3.85,
+       4.25
+      ]
+     }
+    }
+   },
+   {
+    "id": "p6-guest",
+    "pageIndex": 5,
+    "speaker": "beni",
+    "minDosage": 2,
+    "concepts": [
+     "numbers",
+     "bread",
+     "apple",
+     "more",
+     "please"
+    ],
+    "text": {
+     "ar": "ها ها! خمسة أرغفة خبز؟ أريد تفاحا! المزيد من التفاح، من فضلك.",
+     "en": "Ha ha! Five breads? I want apples! One more apple, please.",
+     "es": "¡Ja, ja! ¿Cinco panes? ¡Quiero manzanas! Una manzana más, por favor.",
+     "fr": "Ha ha ! Cinq pains ? Je veux des pommes ! Encore une pomme, s'il te plaît.",
+     "he": "חה חה! חמישה לחמים? אני רוצה תפוחים! עוד תפוח, בבקשה."
+    },
+    "short": {
+     "ar": "تفاحة!",
+     "en": "Apple!",
+     "es": "¡Manzana!",
+     "fr": "Pomme !",
+     "he": "תפוח!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p6-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.42,
+       0.86,
+       1.39,
+       2.06,
+       2.43,
+       2.88,
+       3.62,
+       3.99,
+       4.59
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p6-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.37,
+       0.75,
+       1.13,
+       1.76,
+       1.95,
+       2.33,
+       2.96,
+       3.28,
+       3.66,
+       4.23
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p6-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.47,
+       1.01,
+       1.54,
+       2.16,
+       2.78,
+       3.31,
+       4.11,
+       4.82,
+       5.17,
+       6.06,
+       6.42
+      ]
+     }
+    }
+   },
+   {
+    "id": "p6-echo",
+    "pageIndex": 5,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "numbers",
+     "bread",
+     "apple"
+    ],
+    "text": {
+     "ar": "خمسة أرغفة خبز بدل التفاح، الجميع يضحك ويبدلها.",
+     "en": "Five breads instead of apples — everyone laughs and swaps them.",
+     "es": "Cinco panes en vez de manzanas: todos se ríen y los cambian.",
+     "fr": "Cinq pains au lieu de pommes : tout le monde rit et on les échange.",
+     "he": "חמישה לחמים במקום תפוחים — כולם צוחקים ומחליפים."
+    },
+    "audio": {
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p6-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.67,
+       1.3,
+       1.76,
+       2.21,
+       3.12,
+       3.85,
+       4.39
+      ]
+     },
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p6-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.72,
+       1.33,
+       1.93,
+       2.62,
+       2.79,
+       3.31,
+       4
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p6-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.46,
+       0.92,
+       1.44,
+       1.67,
+       2.12,
+       2.24,
+       2.81,
+       3.27,
+       3.56,
+       3.96
+      ]
+     }
+    }
+   },
+   {
+    "id": "p7-narrator",
+    "pageIndex": 6,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [],
+    "text": {
+     "ar": "في البيت، يطبخ {david} و{beni} معا في المطبخ.",
+     "en": "At home, {david} and {beni} cook together in the kitchen.",
+     "es": "En casa, {david} y {beni} cocinan juntos en la cocina.",
+     "fr": "À la maison, {david} et {beni} cuisinent ensemble dans la cuisine.",
+     "he": "בבית, {david} ו{beni} מבשלים ביחד במטבח."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p7-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.93,
+       1.43,
+       1.94,
+       2.44,
+       2.95,
+       3.76,
+       4.36
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p7-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.35,
+       0.82,
+       1.23,
+       1.52,
+       1.99,
+       2.34,
+       2.69,
+       3.28,
+       3.51,
+       3.8
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p7-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.47,
+       1.26,
+       1.78,
+       2.3,
+       2.83,
+       3.35,
+       3.88,
+       4.31,
+       4.66
+      ]
+     }
+    }
+   },
+   {
+    "id": "p7-guest",
+    "pageIndex": 6,
+    "speaker": "beni",
+    "minDosage": 2,
+    "concepts": [
+     "apple",
+     "bread",
+     "cheese",
+     "more",
+     "please"
+    ],
+    "text": {
+     "ar": "تفاح وخبز وجبنة، المزيد من الجبنة، من فضلك!",
+     "en": "Apple, bread and cheese — a little more cheese, please!",
+     "es": "Manzana, pan y queso: un poco más de queso, por favor.",
+     "fr": "Pomme, pain et fromage : encore un peu de fromage, s'il te plaît !",
+     "he": "תפוח, לחם וגבינה — עוד קצת גבינה, בבקשה!"
+    },
+    "short": {
+     "ar": "المزيد!",
+     "en": "More!",
+     "es": "¡Más!",
+     "fr": "Encore !",
+     "he": "עוד!"
+    },
+    "audio": {
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p7-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.57,
+       0.92,
+       1.17,
+       1.57,
+       1.67,
+       1.82,
+       2.22,
+       2.52,
+       3.02
+      ]
+     },
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p7-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.81,
+       1.25,
+       1.94,
+       2.12,
+       2.55,
+       2.99,
+       3.77
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p7-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.66,
+       1.2,
+       2.01,
+       2.74,
+       3.1,
+       4,
+       4.36
+      ]
+     }
+    }
+   },
+   {
+    "id": "p7-echo",
+    "pageIndex": 6,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "apple",
+     "bread",
+     "cheese",
+     "tasty"
+    ],
+    "text": {
+     "ar": "نطبخ بالتفاح والخبز والجبنة. كم هو لذيذ!",
+     "en": "We cook with apple, bread and cheese. How tasty!",
+     "es": "Cocinamos con manzana, pan y queso. ¡Qué rico!",
+     "fr": "On cuisine avec de la pomme, du pain et du fromage. Comme c'est délicieux !",
+     "he": "מבשלים עם תפוח, לחם וגבינה. כמה טעים!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p7-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.86,
+       1.23,
+       1.96,
+       2.43,
+       3.35,
+       3.81
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p7-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.35,
+       0.71,
+       1.06,
+       1.59,
+       2,
+       2.29,
+       2.88,
+       3.17
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p7-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.72,
+       1.62,
+       2.42,
+       3.52,
+       3.92,
+       4.32
+      ]
+     }
+    }
+   },
+   {
+    "id": "p8-narrator",
+    "pageIndex": 7,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [
+     "tasty"
+    ],
+    "text": {
+     "ar": "الجميع يجلس ويأكل معا. يا لها من وجبة لذيذة!",
+     "en": "Everyone sits and eats together. What a tasty meal!",
+     "es": "Todos se sientan y comen juntos. ¡Qué comida tan rica!",
+     "fr": "Tout le monde s'assoit et mange ensemble. Quel repas délicieux !",
+     "he": "כולם יושבים ואוכלים ביחד. איזו ארוחה טעימה!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p8-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.64,
+       1.34,
+       2.12,
+       2.81,
+       3.34,
+       3.94
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p8-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.7,
+       1.05,
+       1.34,
+       1.69,
+       2.39,
+       2.74,
+       2.92,
+       3.33
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p8-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.85,
+       1.39,
+       2.03,
+       2.67,
+       3.03,
+       3.49,
+       3.85,
+       4.4
+      ]
+     }
+    }
+   },
+   {
+    "id": "p8-guest",
+    "pageIndex": 7,
+    "speaker": "beni",
+    "minDosage": 2,
+    "concepts": [
+     "thank-you",
+     "goodbye"
+    ],
+    "text": {
+     "ar": "شكرا، {david}! شكرا! إلى اللقاء!",
+     "en": "Thank you, {david}! Thank you! Goodbye!",
+     "es": "¡Gracias, {david}! ¡Gracias! ¡Adiós!",
+     "fr": "Merci, {david} ! Merci ! Au revoir !",
+     "he": "תודה, {david}! תודה! להתראות!"
+    },
+    "short": {
+     "ar": "شكرا!",
+     "en": "Thank you!",
+     "es": "¡Gracias!",
+     "fr": "Merci !",
+     "he": "תודה!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p8-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.83,
+       1.45,
+       2.15
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p8-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.48,
+       0.84,
+       1.3,
+       1.67,
+       2.03
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p8-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.73,
+       1.33,
+       1.94,
+       2.32
+      ]
+     }
+    }
+   },
+   {
+    "id": "p8-echo",
+    "pageIndex": 7,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "apple",
+     "bread",
+     "cheese",
+     "thank-you",
+     "goodbye"
+    ],
+    "text": {
+     "ar": "تفاح وخبز وجبنة، شكرا وإلى اللقاء، {beni}!",
+     "en": "Apple, bread, cheese — thank you and goodbye, {beni}!",
+     "es": "Manzana, pan, queso: ¡gracias y adiós, {beni}!",
+     "fr": "Pomme, pain, fromage : merci et au revoir, {beni} !",
+     "he": "תפוח, לחם, גבינה — תודה ולהתראות, {beni}!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/he/p8-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.75,
+       1.31,
+       1.86,
+       2.02,
+       2.5,
+       3.45,
+       3.76,
+       4.16
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/en/p8-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.63,
+       1.14,
+       1.59,
+       1.7,
+       2.1,
+       2.38,
+       2.67,
+       3.29,
+       3.74
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-2-market/audio/mixed/ar/p8-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.64,
+       1.15,
+       1.92,
+       2.44,
+       2.95,
+       3.81,
+       4.24,
+       4.76
+      ]
+     }
+    }
+   }
+  ]
+ }
 }
