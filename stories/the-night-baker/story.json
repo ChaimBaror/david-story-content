@@ -1,0 +1,1251 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "id": "night-baker",
+  "slug": "the-night-baker",
+  "status": "approved",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-31T11:53:08.583Z",
+  "featured": false,
+  "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+  ],
+  "level": "B1",
+  "audience": "adults",
+  "ageGroup": "18+",
+  "minutes": 10,
+  "topics": [
+    "עבודה",
+    "עיר",
+    "אוכל"
+  ],
+  "values": [
+    "סבלנות",
+    "קהילה",
+    "זיכרון"
+  ],
+  "tags": [],
+  "titles": {
+    "en": "The Night Baker",
+    "es": "El panadero de la noche",
+    "fr": "Le boulanger de nuit",
+    "he": "האופה של הלילה"
+  },
+  "credits": {
+    "author": "סיפורי דוד"
+  },
+  "pages": [],
+  "sentences": [
+    {
+      "id": "baker-1",
+      "text": {
+        "en": "When the city sleeps, Daniel opens the small bakery near the market.",
+        "es": "Cuando la ciudad duerme, Daniel abre la pequeña panadería cerca del mercado.",
+        "fr": "Quand la ville dort, Daniel ouvre la petite boulangerie près du marché.",
+        "he": "כשהעיר ישנה, דניאל פותח את המאפייה הקטנה ליד השוק."
+      },
+      "glosses": [
+        {
+          "forms": {
+            "en": "bakery",
+            "es": "panadería",
+            "fr": "boulangerie",
+            "he": "המאפייה"
+          },
+          "meaning": {
+            "en": "bakery",
+            "es": "panadería",
+            "fr": "boulangerie",
+            "he": "מאפייה"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-night-baker/audio/he/sentence-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.86,
+            1.45,
+            2.07,
+            2.56,
+            2.8,
+            3.66,
+            4.28,
+            4.65
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-night-baker/audio/en/sentence-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.42,
+            0.65,
+            0.96,
+            1.48,
+            1.94,
+            2.32,
+            2.55,
+            2.93,
+            3.39,
+            3.69,
+            3.92
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-night-baker/audio/es/sentence-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.58,
+            0.73,
+            1.19,
+            1.71,
+            2.17,
+            2.48,
+            2.63,
+            3.16,
+            3.85,
+            4.23,
+            4.46
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-night-baker/audio/fr/sentence-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.47,
+            0.61,
+            0.95,
+            1.29,
+            1.71,
+            2.06,
+            2.2,
+            2.61,
+            3.38,
+            3.65,
+            3.79
+          ]
+        }
+      }
+    },
+    {
+      "id": "baker-2",
+      "text": {
+        "en": "He mixes flour, water, and salt while the radio plays old songs.",
+        "es": "Mezcla harina, agua y sal mientras la radio pone canciones antiguas.",
+        "fr": "Il mélange la farine, l'eau et le sel pendant que la radio diffuse de vieilles chansons.",
+        "he": "הוא מערבב קמח, מים ומלח בזמן שהרדיו משמיע שירים ישנים."
+      },
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-night-baker/audio/he/sentence-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.53,
+            1.22,
+            1.75,
+            2.16,
+            2.71,
+            3.25,
+            4.08,
+            4.76,
+            5.45
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-night-baker/audio/en/sentence-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.3,
+            0.75,
+            1.28,
+            1.81,
+            2.09,
+            2.45,
+            2.9,
+            3.17,
+            3.62,
+            4.07,
+            4.34
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-night-baker/audio/es/sentence-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.66,
+            1.29,
+            1.65,
+            1.74,
+            2.02,
+            2.74,
+            2.92,
+            3.38,
+            3.74,
+            4.56
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-night-baker/audio/fr/sentence-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.27,
+            0.8,
+            0.95,
+            1.46,
+            1.76,
+            1.91,
+            2.06,
+            2.29,
+            2.81,
+            3.04,
+            3.19,
+            3.57,
+            4.09,
+            4.24,
+            4.84
+          ]
+        }
+      }
+    },
+    {
+      "id": "baker-3",
+      "text": {
+        "en": "A young nurse stops at the door after a long shift at the hospital.",
+        "es": "Una enfermera joven se detiene en la puerta después de un largo turno en el hospital.",
+        "fr": "Une jeune infirmière s'arrête à la porte après une longue garde à l'hôpital.",
+        "he": "אחות צעירה עוצרת בדלת אחרי משמרת ארוכה בבית החולים."
+      },
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-night-baker/audio/he/sentence-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.58,
+            1.16,
+            1.74,
+            2.2,
+            2.66,
+            3.24,
+            3.82,
+            4.28
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-night-baker/audio/en/sentence-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.2,
+            0.63,
+            1.05,
+            1.47,
+            1.64,
+            1.89,
+            2.23,
+            2.65,
+            2.73,
+            3.07,
+            3.49,
+            3.66,
+            3.91
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-night-baker/audio/es/sentence-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.36,
+            1.08,
+            1.48,
+            1.64,
+            2.21,
+            2.37,
+            2.53,
+            3.01,
+            3.57,
+            3.73,
+            3.89,
+            4.29,
+            4.69,
+            4.85,
+            5.01
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-night-baker/audio/fr/sentence-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.34,
+            0.7,
+            1.43,
+            1.94,
+            2.01,
+            2.16,
+            2.52,
+            2.89,
+            3.1,
+            3.54,
+            3.9,
+            3.98
+          ]
+        }
+      }
+    },
+    {
+      "id": "baker-4",
+      "text": {
+        "en": "She explains that her father, who lives abroad, misses the bread of his childhood.",
+        "es": "Explica que su padre, que vive en el extranjero, extraña el pan de su infancia.",
+        "fr": "Elle explique que son père, qui vit à l'étranger, regrette le pain de son enfance.",
+        "he": "היא מספרת שאביה, שגר בחו\"ל, מתגעגע ללחם של ילדותו."
+      },
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-night-baker/audio/he/sentence-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.49,
+            1.12,
+            1.85,
+            2.23,
+            2.84,
+            3.59,
+            4.09,
+            4.34
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-night-baker/audio/en/sentence-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.35,
+            0.96,
+            1.27,
+            1.5,
+            2.02,
+            2.25,
+            2.64,
+            3.16,
+            3.62,
+            3.85,
+            4.24,
+            4.39,
+            4.62
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-night-baker/audio/es/sentence-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.7,
+            0.95,
+            1.12,
+            1.61,
+            1.86,
+            2.19,
+            2.36,
+            2.52,
+            3.43,
+            4.01,
+            4.18,
+            4.43,
+            4.6,
+            4.76
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-night-baker/audio/fr/sentence-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.41,
+            0.99,
+            1.21,
+            1.43,
+            1.79,
+            2.01,
+            2.23,
+            2.3,
+            3.02,
+            3.6,
+            3.75,
+            4.04,
+            4.19,
+            4.4
+          ]
+        }
+      }
+    },
+    {
+      "id": "baker-5",
+      "text": {
+        "en": "Daniel listens carefully and writes the recipe on a paper bag.",
+        "es": "Daniel escucha con atención y escribe la receta en una bolsa de papel.",
+        "fr": "Daniel écoute attentivement et écrit la recette sur un sac en papier.",
+        "he": "דניאל מקשיב בתשומת לב וכותב את המתכון על שקית נייר."
+      },
+      "glosses": [
+        {
+          "forms": {
+            "en": "recipe",
+            "es": "receta",
+            "fr": "recette",
+            "he": "המתכון"
+          },
+          "meaning": {
+            "en": "recipe",
+            "es": "receta",
+            "fr": "recette",
+            "he": "מתכון"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-night-baker/audio/he/sentence-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.7,
+            1.28,
+            1.98,
+            2.21,
+            2.79,
+            3.02,
+            3.72,
+            3.95,
+            4.42
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-night-baker/audio/en/sentence-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.61,
+            1.18,
+            1.91,
+            2.16,
+            2.65,
+            2.89,
+            3.38,
+            3.54,
+            3.62,
+            4.03
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-night-baker/audio/es/sentence-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.65,
+            1.27,
+            1.53,
+            2.24,
+            2.33,
+            2.95,
+            3.12,
+            3.65,
+            3.83,
+            4.09,
+            4.54,
+            4.71
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-night-baker/audio/fr/sentence-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.6,
+            1.08,
+            2.12,
+            2.28,
+            2.68,
+            2.84,
+            3.4,
+            3.64,
+            3.8,
+            4.04,
+            4.2
+          ]
+        }
+      }
+    },
+    {
+      "id": "baker-6",
+      "text": {
+        "en": "\"Bread needs time,\" he says. \"You cannot hurry a good memory.\"",
+        "es": "—El pan necesita tiempo —dice—. No se puede apresurar un buen recuerdo.",
+        "fr": "« Le pain a besoin de temps, dit-il. On ne peut pas presser un beau souvenir. »",
+        "he": "\"לחם צריך זמן\", הוא אומר. \"אי אפשר למהר זיכרון טוב.\""
+      },
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-night-baker/audio/he/sentence-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.5,
+            1.02,
+            1.52,
+            1.9,
+            2.64,
+            2.9,
+            3.41,
+            3.93,
+            4.7
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-night-baker/audio/en/sentence-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.58,
+            1.04,
+            1.49,
+            1.68,
+            2.21,
+            2.49,
+            3.05,
+            3.51,
+            3.6,
+            3.97
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-night-baker/audio/es/sentence-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.29,
+            0.54,
+            1.22,
+            1.73,
+            2.22,
+            2.39,
+            2.56,
+            2.99,
+            3.75,
+            3.92,
+            4.26
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-night-baker/audio/fr/sentence-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.19,
+            0.34,
+            0.63,
+            0.71,
+            1.15,
+            1.29,
+            1.73,
+            2.22,
+            2.37,
+            2.52,
+            2.81,
+            3.03,
+            3.55,
+            3.69,
+            3.99,
+            4.71
+          ]
+        }
+      }
+    },
+    {
+      "id": "baker-7",
+      "text": {
+        "en": "Before sunrise, the first customers arrive and the street fills with a warm smell.",
+        "es": "Antes del amanecer, llegan los primeros clientes y la calle se llena de un olor cálido.",
+        "fr": "Avant le lever du soleil, les premiers clients arrivent et la rue se remplit d'une odeur chaude.",
+        "he": "לפני הזריחה, הלקוחות הראשונים מגיעים והרחוב מתמלא בריח חם."
+      },
+      "glosses": [
+        {
+          "forms": {
+            "en": "sunrise",
+            "es": "amanecer",
+            "fr": "lever du soleil",
+            "he": "הזריחה"
+          },
+          "meaning": {
+            "en": "sunrise",
+            "es": "amanecer",
+            "fr": "lever du soleil",
+            "he": "זריחה"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-night-baker/audio/he/sentence-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.59,
+            1.41,
+            2.23,
+            3.18,
+            3.89,
+            4.6,
+            5.19,
+            5.66
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-night-baker/audio/en/sentence-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.61,
+            1.25,
+            1.5,
+            1.9,
+            2.64,
+            3.13,
+            3.37,
+            3.62,
+            4.11,
+            4.51,
+            4.84,
+            4.92,
+            5.25
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-night-baker/audio/es/sentence-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.54,
+            0.8,
+            1.55,
+            2.06,
+            2.32,
+            3,
+            3.68,
+            3.76,
+            3.93,
+            4.35,
+            4.52,
+            4.95,
+            5.12,
+            5.29,
+            5.63
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-night-baker/audio/fr/sentence-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.52,
+            0.67,
+            1.07,
+            1.23,
+            1.77,
+            2.01,
+            2.64,
+            3.2,
+            3.83,
+            3.99,
+            4.15,
+            4.38,
+            4.54,
+            5.09,
+            5.41,
+            5.81
+          ]
+        }
+      }
+    },
+    {
+      "id": "baker-8",
+      "text": {
+        "en": "The nurse buys two loaves: one for herself and one for a neighbor who lives alone.",
+        "es": "La enfermera compra dos panes: uno para ella y otro para una vecina que vive sola.",
+        "fr": "L'infirmière achète deux pains : un pour elle et un pour une voisine qui vit seule.",
+        "he": "האחות קונה שני כיכרות: אחד לעצמה ואחד לשכנה שגרה לבדה."
+      },
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-night-baker/audio/he/sentence-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.82,
+            1.38,
+            1.8,
+            2.76,
+            3.18,
+            3.88,
+            4.44,
+            5.14,
+            5.7
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-night-baker/audio/en/sentence-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.36,
+            0.77,
+            1.1,
+            1.34,
+            1.9,
+            2.14,
+            2.39,
+            2.96,
+            3.2,
+            3.44,
+            3.69,
+            3.77,
+            4.42,
+            4.66,
+            5.07
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-night-baker/audio/es/sentence-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.29,
+            1.07,
+            1.59,
+            1.85,
+            2.36,
+            2.62,
+            2.97,
+            3.31,
+            3.4,
+            3.75,
+            4.09,
+            4.35,
+            4.87,
+            5.13,
+            5.48
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-night-baker/audio/fr/sentence-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.99,
+            1.46,
+            1.78,
+            2.17,
+            2.32,
+            2.48,
+            2.79,
+            3.11,
+            3.26,
+            3.42,
+            3.74,
+            3.97,
+            4.53,
+            4.76,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "id": "baker-9",
+      "text": {
+        "en": "A week later, she returns with a photograph of her father smiling at his kitchen table.",
+        "es": "Una semana después, vuelve con una foto de su padre sonriendo en la mesa de su cocina.",
+        "fr": "Une semaine plus tard, elle revient avec une photo de son père qui sourit à la table de sa cuisine.",
+        "he": "שבוע אחר כך, היא חוזרת עם תמונה של אביה מחייך ליד שולחן המטבח שלו."
+      },
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-night-baker/audio/he/sentence-09.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.58,
+            0.92,
+            1.26,
+            1.6,
+            2.18,
+            2.41,
+            2.98,
+            3.21,
+            3.67,
+            4.24,
+            4.59,
+            5.16,
+            5.74
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-night-baker/audio/en/sentence-09.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.2,
+            0.51,
+            0.96,
+            1.2,
+            1.74,
+            2.05,
+            2.13,
+            2.9,
+            3.06,
+            3.29,
+            3.76,
+            4.3,
+            4.45,
+            4.69,
+            5.23
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-night-baker/audio/es/sentence-09.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.37,
+            0.88,
+            1.54,
+            2.05,
+            2.3,
+            2.55,
+            2.89,
+            3.06,
+            3.22,
+            3.64,
+            4.4,
+            4.57,
+            4.74,
+            5.07,
+            5.24,
+            5.41
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-night-baker/audio/fr/sentence-09.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.34,
+            0.86,
+            1.16,
+            1.52,
+            1.82,
+            2.34,
+            2.64,
+            2.86,
+            3.23,
+            3.38,
+            3.6,
+            3.9,
+            4.12,
+            4.57,
+            4.64,
+            4.79,
+            5.16,
+            5.31,
+            5.46
+          ]
+        }
+      }
+    },
+    {
+      "id": "baker-10",
+      "text": {
+        "en": "Daniel puts the photograph near the oven, where everyone can see it.",
+        "es": "Daniel pone la foto cerca del horno, donde todos pueden verla.",
+        "fr": "Daniel met la photo près du four, où tout le monde peut la voir.",
+        "he": "דניאל שם את התמונה ליד התנור, במקום שכולם יכולים לראות אותה."
+      },
+      "glosses": [
+        {
+          "forms": {
+            "en": "oven",
+            "es": "horno",
+            "fr": "four",
+            "he": "התנור"
+          },
+          "meaning": {
+            "en": "oven",
+            "es": "horno",
+            "fr": "four",
+            "he": "תנור"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-night-baker/audio/he/sentence-10.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.67,
+            0.89,
+            1.11,
+            1.76,
+            2.09,
+            2.73,
+            3.28,
+            3.83,
+            4.49,
+            5.03
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-night-baker/audio/en/sentence-10.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.56,
+            0.85,
+            1.07,
+            1.8,
+            2.09,
+            2.31,
+            2.67,
+            3.03,
+            3.62,
+            3.84,
+            4.06
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-night-baker/audio/es/sentence-10.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.63,
+            0.97,
+            1.14,
+            1.48,
+            1.91,
+            2.16,
+            2.66,
+            3.09,
+            3.51,
+            4.02
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-night-baker/audio/fr/sentence-10.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.6,
+            0.85,
+            1.01,
+            1.41,
+            1.73,
+            1.9,
+            2.29,
+            2.45,
+            2.77,
+            2.93,
+            3.34,
+            3.66,
+            3.82
+          ]
+        }
+      }
+    },
+    {
+      "id": "baker-11",
+      "text": {
+        "en": "That night, he understands that his bakery sells more than bread.",
+        "es": "Esa noche, comprende que su panadería vende más que pan.",
+        "fr": "Ce soir-là, il comprend que sa boulangerie vend plus que du pain.",
+        "he": "באותו לילה, הוא מבין שהמאפייה שלו מוכרת יותר מלחם."
+      },
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-night-baker/audio/he/sentence-11.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.7,
+            1.27,
+            1.62,
+            2.09,
+            3.02,
+            3.37,
+            3.95,
+            4.41
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-night-baker/audio/en/sentence-11.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.42,
+            0.87,
+            1.02,
+            1.85,
+            2.15,
+            2.38,
+            2.84,
+            3.21,
+            3.52,
+            3.82
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-night-baker/audio/es/sentence-11.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.38,
+            0.88,
+            1.65,
+            1.91,
+            2.08,
+            2.85,
+            3.28,
+            3.53,
+            3.79
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-night-baker/audio/fr/sentence-11.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.26,
+            0.74,
+            0.88,
+            1.43,
+            1.64,
+            1.78,
+            2.54,
+            2.82,
+            3.1,
+            3.3,
+            3.44
+          ]
+        }
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "baker-q1",
+      "prompt": {
+        "en": "When does Daniel open the bakery?",
+        "es": "¿Cuándo abre Daniel la panadería?",
+        "fr": "Quand Daniel ouvre-t-il la boulangerie ?",
+        "he": "מתי דניאל פותח את המאפייה?"
+      },
+      "options": {
+        "en": [
+          "At night",
+          "At noon",
+          "Only on weekends"
+        ],
+        "es": [
+          "De noche",
+          "Al mediodía",
+          "Solo los fines de semana"
+        ],
+        "fr": [
+          "La nuit",
+          "À midi",
+          "Seulement le week-end"
+        ],
+        "he": [
+          "בלילה",
+          "בצהריים",
+          "רק בסופי שבוע"
+        ]
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "baker-q2",
+      "prompt": {
+        "en": "Why does the nurse talk about her father?",
+        "es": "¿Por qué la enfermera habla de su padre?",
+        "fr": "Pourquoi l'infirmière parle-t-elle de son père ?",
+        "he": "למה האחות מספרת על אביה?"
+      },
+      "options": {
+        "en": [
+          "He wants to buy the bakery",
+          "He misses the bread of his childhood",
+          "He works at the hospital"
+        ],
+        "es": [
+          "Quiere comprar la panadería",
+          "Extraña el pan de su infancia",
+          "Trabaja en el hospital"
+        ],
+        "fr": [
+          "Il veut acheter la boulangerie",
+          "Il regrette le pain de son enfance",
+          "Il travaille à l'hôpital"
+        ],
+        "he": [
+          "הוא רוצה לקנות את המאפייה",
+          "הוא מתגעגע ללחם של ילדותו",
+          "הוא עובד בבית החולים"
+        ]
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "baker-q3",
+      "prompt": {
+        "en": "Where does Daniel put the photograph?",
+        "es": "¿Dónde pone Daniel la foto?",
+        "fr": "Où Daniel met-il la photo ?",
+        "he": "איפה דניאל שם את התמונה?"
+      },
+      "options": {
+        "en": [
+          "At the market",
+          "At the door",
+          "Near the oven"
+        ],
+        "es": [
+          "En el mercado",
+          "En la puerta",
+          "Cerca del horno"
+        ],
+        "fr": [
+          "Au marché",
+          "À la porte",
+          "Près du four"
+        ],
+        "he": [
+          "בשוק",
+          "בדלת",
+          "ליד התנור"
+        ]
+      },
+      "correctIndex": 2
+    }
+  ]
+}
