@@ -1,130 +1,130 @@
 {
-  "cloud": {
-    "names": {
-      "ar": "الغيمة الناعمة",
-      "en": "the soft cloud",
-      "es": "la nube suave",
-      "fr": "le nuage doux",
-      "he": "הענן הרך"
-    },
-    "vocative": {
-      "ar": "أيتها الغيمة الناعمة",
-      "en": "soft cloud",
-      "es": "nube suave",
-      "fr": "nuage doux",
-      "he": "ענן רך"
-    }
+ "cloud": {
+  "names": {
+   "ar": "الغيمة الناعمة",
+   "en": "the soft cloud",
+   "es": "la nube suave",
+   "fr": "le nuage doux",
+   "he": "הענן הרך"
   },
-  "david": {
-    "names": {
-      "ar": "داود",
-      "en": "David",
-      "es": "David",
-      "fr": "David",
-      "he": "דוד"
-    },
-    "vocative": {
-      "ar": "داود",
-      "en": "David",
-      "es": "David",
-      "fr": "David",
-      "he": "דוד"
-    }
-  },
-  "eitan": {
-    "names": {
-      "ar": "ابن العم إيتان",
-      "en": "Cousin Eitan",
-      "es": "primo Eitan",
-      "fr": "cousin Eitan",
-      "he": "בן דוד איתן"
-    },
-    "vocative": {
-      "ar": "يا ابن العم إيتان",
-      "en": "Cousin Eitan",
-      "es": "primo Eitan",
-      "fr": "cousin Eitan",
-      "he": "בן דוד איתן"
-    }
-  },
-  "maya": {
-    "names": {
-      "ar": "ابنة العم مايا",
-      "en": "Cousin Maya",
-      "es": "prima Maya",
-      "fr": "cousine Maya",
-      "he": "בת דודה מאיה"
-    },
-    "vocative": {
-      "ar": "يا ابنة العم مايا",
-      "en": "Cousin Maya",
-      "es": "prima Maya",
-      "fr": "cousine Maya",
-      "he": "בת דודה מאיה"
-    }
-  },
-  "moon": {
-    "names": {
-      "ar": "القمر المستدير",
-      "en": "the round moon",
-      "es": "la luna redonda",
-      "fr": "la lune ronde",
-      "he": "הירח העגול"
-    },
-    "vocative": {
-      "ar": "أيها القمر المستدير",
-      "en": "round moon",
-      "es": "luna redonda",
-      "fr": "lune ronde",
-      "he": "ירח עגול"
-    }
-  },
-  "owl": {
-    "names": {
-      "ar": "البومة المستيقظة",
-      "en": "the awake owl",
-      "es": "el búho despierto",
-      "fr": "le hibou éveillé",
-      "he": "הינשוף הער"
-    },
-    "vocative": {
-      "ar": "أيتها البومة المستيقظة",
-      "en": "awake owl",
-      "es": "búho despierto",
-      "fr": "hibou éveillé",
-      "he": "ינשוף ער"
-    }
-  },
-  "rachel": {
-    "names": {
-      "ar": "العمة ريتشل",
-      "en": "Aunt Rachel",
-      "es": "tía Rachel",
-      "fr": "tante Rachel",
-      "he": "דודה רייצ'ל"
-    },
-    "vocative": {
-      "ar": "يا عمة ريتشل",
-      "en": "Aunt Rachel",
-      "es": "tía Rachel",
-      "fr": "tante Rachel",
-      "he": "דודה רייצ'ל"
-    }
-  },
-  "star": {
-    "names": {
-      "ar": "النجمة الصغيرة",
-      "en": "Little Star",
-      "es": "La Estrellita",
-      "fr": "La Petite Étoile",
-      "he": "הכוכב הקטן"
-    },
-    "vocative": {
-      "ar": "أيتها النجمة الصغيرة",
-      "en": "little star",
-      "es": "estrellita",
-      "fr": "petite étoile",
-      "he": "כוכב קטן"
-    }
+  "vocative": {
+   "ar": "أيتها الغيمة الناعمة",
+   "en": "soft cloud",
+   "es": "nube suave",
+   "fr": "nuage doux",
+   "he": "ענן רך"
   }
+ },
+ "david": {
+  "names": {
+   "ar": "داود",
+   "en": "David",
+   "es": "David",
+   "fr": "David",
+   "he": "דוד"
+  },
+  "vocative": {
+   "ar": "داود",
+   "en": "David",
+   "es": "David",
+   "fr": "David",
+   "he": "דוד"
+  }
+ },
+ "moon": {
+  "names": {
+   "ar": "القمر المستدير",
+   "en": "the round moon",
+   "es": "la luna redonda",
+   "fr": "la lune ronde",
+   "he": "הירח העגול"
+  },
+  "vocative": {
+   "ar": "أيها القمر المستدير",
+   "en": "round moon",
+   "es": "luna redonda",
+   "fr": "lune ronde",
+   "he": "ירח עגול"
+  }
+ },
+ "owl": {
+  "names": {
+   "ar": "البومة المستيقظة",
+   "en": "the awake owl",
+   "es": "el búho despierto",
+   "fr": "le hibou éveillé",
+   "he": "הינשוף הער"
+  },
+  "vocative": {
+   "ar": "أيتها البومة المستيقظة",
+   "en": "awake owl",
+   "es": "búho despierto",
+   "fr": "hibou éveillé",
+   "he": "ינשוף ער"
+  }
+ },
+ "star": {
+  "names": {
+   "ar": "النجمة الصغيرة",
+   "en": "Little Star",
+   "es": "La Estrellita",
+   "fr": "La Petite Étoile",
+   "he": "הכוכב הקטן"
+  },
+  "vocative": {
+   "ar": "أيتها النجمة الصغيرة",
+   "en": "little star",
+   "es": "estrellita",
+   "fr": "petite étoile",
+   "he": "כוכב קטן"
+  }
+ },
+ "yossi": {
+  "names": {
+   "ar": "ابن العم يوسي",
+   "en": "Cousin Yossi",
+   "es": "primo Yossi",
+   "fr": "cousin Yossi",
+   "he": "בן דוד יוסי"
+  },
+  "vocative": {
+   "ar": "يا ابن العم يوسي",
+   "en": "Cousin Yossi",
+   "es": "primo Yossi",
+   "fr": "cousin Yossi",
+   "he": "בן דוד יוסי"
+  }
+ },
+ "beni": {
+  "names": {
+   "ar": "ابن العم بيني",
+   "en": "Cousin Beni",
+   "es": "primo Beni",
+   "fr": "cousin Beni",
+   "he": "בן דוד בני"
+  },
+  "vocative": {
+   "ar": "يا ابن العم بيني",
+   "en": "Cousin Beni",
+   "es": "primo Beni",
+   "fr": "cousin Beni",
+   "he": "בן דוד בני"
+  }
+ },
+ "sara": {
+  "names": {
+   "ar": "العمة سارة",
+   "en": "Aunt Sarah",
+   "es": "tía Sara",
+   "fr": "tante Sara",
+   "he": "דודה שרה"
+  },
+  "vocative": {
+   "ar": "يا عمة سارة",
+   "en": "Aunt Sarah",
+   "es": "tía Sara",
+   "fr": "tante Sara",
+   "he": "דודה שרה"
+  }
+ }
 }

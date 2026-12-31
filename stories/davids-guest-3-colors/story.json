@@ -1,3212 +1,3212 @@
 {
-  "schemaVersion": 1,
-  "contentVersion": 2,
-  "id": "davids-guest-3-colors",
-  "slug": "davids-guest-3-colors",
-  "status": "approved",
-  "publishedAt": "2026-12-30",
-  "updatedAt": "2026-12-31T22:30:00.000Z",
-  "featured": false,
-  "availableLanguages": [
-    "he",
-    "en",
-    "es",
-    "fr"
-  ],
-  "level": "A1",
-  "audience": "kids",
-  "ageGroup": "3-5",
-  "minutes": 3,
-  "topics": [
-    "לימודי",
-    "טבע"
-  ],
-  "values": [
-    "דמיון"
-  ],
-  "tags": [
-    "צבעים",
-    "ציור",
-    "קשת",
-    "בית"
-  ],
-  "titles": {
-    "en": "What Color?",
-    "es": "¿Qué color?",
-    "fr": "Quelle couleur ?",
-    "he": "איזה צבע?"
-  },
-  "summaries": {
-    "en": "Aunt Rachel brings colors and paper, and everyone draws David's house. Each part gets a different color, and at the end a rainbow rises over the house.",
-    "es": "tía Rachel trae colores y papel, y todos dibujan la casa de David. Cada parte tiene un color distinto y, al final, un arcoíris aparece sobre la casa.",
-    "fr": "tante Rachel apporte des couleurs et du papier, et tout le monde dessine la maison de David. Chaque partie a une autre couleur et, à la fin, un arc-en-ciel apparaît au-dessus de la maison.",
-    "he": "דודה רייצ'ל מביאה צבעים ונייר, וכולם מציירים את הבית של דוד. כל חלק בצבע אחר, ובסוף קשת בענן מעל הבית."
-  },
-  "credits": {
-    "author": "סיפור מקורי של סיפורי דוד",
-    "illustrator": "סיפורי דוד",
-    "source": "סיפור מקורי של סיפורי דוד"
-  },
-  "cover": {
-    "key": "davids-guest-3-colors/cover.svg",
+ "schemaVersion": 1,
+ "contentVersion": 3,
+ "id": "davids-guest-3-colors",
+ "slug": "davids-guest-3-colors",
+ "status": "approved",
+ "publishedAt": "2026-12-30",
+ "updatedAt": "2026-12-31T22:45:00.000Z",
+ "featured": false,
+ "availableLanguages": [
+  "he",
+  "en",
+  "es",
+  "fr"
+ ],
+ "level": "A1",
+ "audience": "kids",
+ "ageGroup": "3-5",
+ "minutes": 3,
+ "topics": [
+  "לימודי",
+  "טבע"
+ ],
+ "values": [
+  "דמיון"
+ ],
+ "tags": [
+  "צבעים",
+  "ציור",
+  "קשת",
+  "בית"
+ ],
+ "titles": {
+  "en": "What Color?",
+  "es": "¿Qué color?",
+  "fr": "Quelle couleur ?",
+  "he": "איזה צבע?"
+ },
+ "summaries": {
+  "en": "Aunt Sarah brings colors and paper, and everyone draws David's house. Each part gets a different color, and at the end a rainbow rises over the house.",
+  "es": "tía Sara trae colores y papel, y todos dibujan la casa de David. Cada parte tiene un color distinto y, al final, un arcoíris aparece sobre la casa.",
+  "fr": "tante Sara apporte des couleurs et du papier, et tout le monde dessine la maison de David. Chaque partie a une autre couleur et, à la fin, un arc-en-ciel apparaît au-dessus de la maison.",
+  "he": "דודה שרה מביאה צבעים ונייר, וכולם מציירים את הבית של דוד. כל חלק בצבע אחר, ובסוף קשת בענן מעל הבית."
+ },
+ "credits": {
+  "author": "סיפור מקורי של סיפורי דוד",
+  "illustrator": "סיפורי דוד",
+  "source": "סיפור מקורי של סיפורי דוד"
+ },
+ "cover": {
+  "key": "davids-guest-3-colors/cover.svg",
+  "mime": "image/svg+xml"
+ },
+ "pages": [
+  {
+   "id": "davids-guest-3-colors-1",
+   "image": {
+    "key": "davids-guest-3-colors/page-01.svg",
     "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "Knock knock! In the morning, Aunt Sarah comes to visit, with a bag full of colors. Aunt Sarah says: Hello, David! Hello! I have colors! Aunt Sarah says hello and shows the colors.",
+    "es": "¡Toc, toc! Por la mañana, tía Sara viene de visita, con una bolsa llena de colores. tía Sara dice: ¡Hola, David! ¡Hola! ¡Tengo colores! tía Sara dice hola y muestra los colores.",
+    "fr": "Toc toc ! Le matin, tante Sara vient en visite, avec un sac plein de couleurs. tante Sara dit : Bonjour, David ! Bonjour ! J'ai des couleurs ! tante Sara dit bonjour et montre les couleurs.",
+    "he": "טוק טוק! בבוקר דודה שרה באה לבקר, עם תיק מלא צבעים. דודה שרה אומרת: שלום, דוד! שלום! יש לי צבעים! דודה שרה אומרת שלום ומראה את הצבעים."
+   },
+   "textNikud": "טוּק טוּק! בַּבֹּקֶר דּוֹדָה שָׂרָה בָּאָה לְבַקֵּר, עִם תִּיק מָלֵא צְבָעִים. דּוֹדָה שָׂרָה אוֹמֶרֶת: שָׁלוֹם, דָּוִד! שָׁלוֹם! יֵשׁ לִי צְבָעִים! דּוֹדָה שָׂרָה אוֹמֶרֶת שָׁלוֹם וּמַרְאָה אֶת הַצְּבָעִים.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/he/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.51,
+      1.05,
+      1.6,
+      2.06,
+      2.45,
+      2.84,
+      3.46,
+      3.77,
+      4.16,
+      4.55,
+      5.25,
+      5.72,
+      6.1,
+      6.8,
+      7.43,
+      7.97,
+      8.59,
+      8.9,
+      9.21,
+      9.91,
+      10.38,
+      10.77,
+      11.31,
+      11.78,
+      12.32,
+      12.63
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/en/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.53,
+      1.05,
+      1.29,
+      1.58,
+      2.22,
+      2.57,
+      2.98,
+      3.38,
+      3.62,
+      4.14,
+      4.49,
+      4.67,
+      4.96,
+      5.31,
+      5.54,
+      6.12,
+      6.47,
+      6.88,
+      7.35,
+      7.87,
+      8.39,
+      8.92,
+      9.09,
+      9.44,
+      10.03,
+      10.38,
+      10.78,
+      11.13,
+      11.54,
+      11.83,
+      12.24,
+      12.53
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/es/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.59,
+      1.05,
+      1.39,
+      1.66,
+      2.32,
+      2.66,
+      3.06,
+      3.52,
+      3.79,
+      4.46,
+      4.79,
+      5.13,
+      5.59,
+      6.06,
+      6.33,
+      7.06,
+      7.4,
+      7.8,
+      8.33,
+      8.87,
+      9.47,
+      10.0,
+      10.47,
+      11.2,
+      11.54,
+      11.94,
+      12.34,
+      12.74,
+      12.94,
+      13.54,
+      13.87
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/fr/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.4,
+      0.69,
+      0.92,
+      1.14,
+      1.66,
+      2.05,
+      2.4,
+      2.79,
+      3.02,
+      3.59,
+      3.93,
+      4.16,
+      4.44,
+      4.84,
+      5.07,
+      5.75,
+      6.15,
+      6.49,
+      6.77,
+      7.0,
+      7.63,
+      8.03,
+      8.25,
+      8.77,
+      8.99,
+      9.28,
+      9.56,
+      10.13,
+      10.36,
+      10.76,
+      11.1,
+      11.38,
+      11.89,
+      12.12,
+      12.58,
+      12.86
+     ]
+    }
+   }
   },
-  "pages": [
-    {
-      "id": "davids-guest-3-colors-1",
-      "image": {
-        "key": "davids-guest-3-colors/page-01.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "Knock knock! In the morning, Aunt Rachel comes to visit, with a bag full of colors. Aunt Rachel says: Hello, David! Hello! I have colors! Aunt Rachel says hello and shows the colors.",
-        "es": "¡Toc, toc! Por la mañana, tía Rachel viene de visita, con una bolsa llena de colores. tía Rachel dice: ¡Hola, David! ¡Hola! ¡Tengo colores! tía Rachel dice hola y muestra los colores.",
-        "fr": "Toc toc ! Le matin, tante Rachel vient en visite, avec un sac plein de couleurs. tante Rachel dit : Bonjour, David ! Bonjour ! J'ai des couleurs ! tante Rachel dit bonjour et montre les couleurs.",
-        "he": "טוק טוק! בבוקר דודה רייצ'ל באה לבקר, עם תיק מלא צבעים. דודה רייצ'ל אומרת: שלום, דוד! שלום! יש לי צבעים! דודה רייצ'ל אומרת שלום ומראה את הצבעים."
-      },
-      "textNikud": "טוּק טוּק! בַּבֹּקֶר דּוֹדָה רֵייצֶ'ל בָּאָה לְבַקֵּר, עִם תִּיק מָלֵא צְבָעִים. דּוֹדָה רֵייצֶ'ל אוֹמֶרֶת: שָׁלוֹם, דָּוִד! שָׁלוֹם! יֵשׁ לִי צְבָעִים! דּוֹדָה רֵייצֶ'ל אוֹמֶרֶת שָׁלוֹם וּמַרְאָה אֶת הַצְּבָעִים.",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/he/page-01.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.51,
-            1.05,
-            1.59,
-            2.05,
-            2.59,
-            2.98,
-            3.6,
-            3.91,
-            4.29,
-            4.68,
-            5.37,
-            5.84,
-            6.38,
-            7.07,
-            7.69,
-            8.23,
-            8.85,
-            9.16,
-            9.47,
-            10.16,
-            10.63,
-            11.17,
-            11.71,
-            12.17,
-            12.71,
-            13.02
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/en/page-01.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.52,
-            1.04,
-            1.27,
-            1.56,
-            2.19,
-            2.54,
-            3.0,
-            3.4,
-            3.63,
-            4.15,
-            4.5,
-            4.67,
-            4.96,
-            5.3,
-            5.53,
-            6.11,
-            6.46,
-            6.92,
-            7.38,
-            7.9,
-            8.41,
-            8.93,
-            9.11,
-            9.45,
-            10.03,
-            10.37,
-            10.83,
-            11.18,
-            11.58,
-            11.87,
-            12.27,
-            12.56
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/es/page-01.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.57,
-            1.03,
-            1.35,
-            1.61,
-            2.26,
-            2.58,
-            3.1,
-            3.55,
-            3.81,
-            4.45,
-            4.78,
-            5.1,
-            5.55,
-            6.01,
-            6.27,
-            6.98,
-            7.3,
-            7.82,
-            8.34,
-            8.85,
-            9.44,
-            9.95,
-            10.41,
-            11.12,
-            11.44,
-            11.96,
-            12.35,
-            12.74,
-            12.93,
-            13.51,
-            13.84
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/fr/page-01.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.4,
-            0.68,
-            0.9,
-            1.13,
-            1.63,
-            2.02,
-            2.47,
-            2.86,
-            3.09,
-            3.65,
-            3.98,
-            4.21,
-            4.49,
-            4.88,
-            5.1,
-            5.77,
-            6.17,
-            6.61,
-            6.89,
-            7.12,
-            7.73,
-            8.13,
-            8.35,
-            8.85,
-            9.08,
-            9.36,
-            9.64,
-            10.2,
-            10.42,
-            10.81,
-            11.26,
-            11.54,
-            12.04,
-            12.27,
-            12.72,
-            13.0
-          ]
-        }
-      }
+  {
+   "id": "davids-guest-3-colors-2",
+   "image": {
+    "key": "davids-guest-3-colors/page-02.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "We draw David's house. First the roof. Aunt Sarah says: The roof is red! What a pretty color — red! A red roof on David's house.",
+    "es": "Dibujamos la casa de David. Primero el tejado. tía Sara dice: ¡El tejado es rojo! Qué color tan bonito: ¡rojo! Un tejado rojo en la casa de David.",
+    "fr": "On dessine la maison de David. D'abord le toit. tante Sara dit : Le toit est rouge ! Quelle belle couleur : rouge ! Un toit rouge sur la maison de David.",
+    "he": "מציירים את הבית של דוד. קודם הגג. דודה שרה אומרת: הגג אדום! איזה צבע יפה — אדום! גג אדום על הבית של דוד."
+   },
+   "textNikud": "מְצַיְּרִים אֶת הַבַּיִת שֶׁל דָּוִד. קֹדֶם הַגָּג. דּוֹדָה שָׂרָה אוֹמֶרֶת: הַגָּג אָדֹם! אֵיזֶה צֶבַע יָפֶה — אָדֹם! גַּג אָדֹם עַל הַבַּיִת שֶׁל דָּוִד.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/he/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.86,
+      1.18,
+      1.67,
+      2.0,
+      2.57,
+      3.06,
+      3.63,
+      4.12,
+      4.53,
+      5.27,
+      5.68,
+      6.33,
+      6.82,
+      7.23,
+      7.64,
+      7.8,
+      8.46,
+      8.78,
+      9.27,
+      9.6,
+      10.09,
+      10.42
+     ]
     },
-    {
-      "id": "davids-guest-3-colors-2",
-      "image": {
-        "key": "davids-guest-3-colors/page-02.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "We draw David's house. First the roof. Aunt Rachel says: The roof is red! What a pretty color — red! A red roof on David's house.",
-        "es": "Dibujamos la casa de David. Primero el tejado. tía Rachel dice: ¡El tejado es rojo! Qué color tan bonito: ¡rojo! Un tejado rojo en la casa de David.",
-        "fr": "On dessine la maison de David. D'abord le toit. tante Rachel dit : Le toit est rouge ! Quelle belle couleur : rouge ! Un toit rouge sur la maison de David.",
-        "he": "מציירים את הבית של דוד. קודם הגג. דודה רייצ'ל אומרת: הגג אדום! איזה צבע יפה — אדום! גג אדום על הבית של דוד."
-      },
-      "textNikud": "מְצַיְּרִים אֶת הַבַּיִת שֶׁל דָּוִד. קֹדֶם הַגָּג. דּוֹדָה רֵייצֶ'ל אוֹמֶרֶת: הַגָּג אָדֹם! אֵיזֶה צֶבַע יָפֶה — אָדֹם! גַּג אָדֹם עַל הַבַּיִת שֶׁל דָּוִד.",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/he/page-02.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.92,
-            1.27,
-            1.8,
-            2.16,
-            2.78,
-            3.31,
-            3.93,
-            4.47,
-            5.09,
-            5.88,
-            6.33,
-            7.04,
-            7.57,
-            8.01,
-            8.46,
-            8.63,
-            9.34,
-            9.7,
-            10.23,
-            10.58,
-            11.12,
-            11.47
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/en/page-02.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.38,
-            0.78,
-            1.31,
-            1.9,
-            2.36,
-            2.69,
-            3.22,
-            3.62,
-            4.14,
-            4.67,
-            5.0,
-            5.4,
-            5.66,
-            6.12,
-            6.52,
-            6.72,
-            7.24,
-            7.71,
-            7.84,
-            8.3,
-            8.5,
-            8.83,
-            9.22,
-            9.49,
-            10.01
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/es/page-02.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.94,
-            1.23,
-            1.68,
-            1.98,
-            2.64,
-            3.31,
-            3.61,
-            4.35,
-            4.72,
-            5.31,
-            5.91,
-            6.2,
-            6.8,
-            7.1,
-            7.69,
-            8.06,
-            8.58,
-            8.95,
-            9.69,
-            10.29,
-            10.58,
-            11.18,
-            11.62,
-            11.92,
-            12.22,
-            12.66,
-            12.96
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/fr/page-02.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.36,
-            0.89,
-            1.12,
-            1.6,
-            1.83,
-            2.36,
-            2.84,
-            3.07,
-            3.55,
-            3.96,
-            4.43,
-            4.73,
-            4.96,
-            5.2,
-            5.55,
-            5.85,
-            6.26,
-            6.5,
-            6.97,
-            7.38,
-            7.92,
-            8.15,
-            8.57,
-            8.8,
-            9.04,
-            9.39,
-            9.81,
-            10.1,
-            10.34,
-            10.81,
-            11.05
-          ]
-        }
-      }
+    "en": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/en/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.37,
+      0.75,
+      1.25,
+      1.81,
+      2.25,
+      2.56,
+      3.06,
+      3.43,
+      3.87,
+      4.37,
+      4.68,
+      5.06,
+      5.31,
+      5.75,
+      6.12,
+      6.31,
+      6.81,
+      7.25,
+      7.37,
+      7.81,
+      8.0,
+      8.31,
+      8.69,
+      8.94,
+      9.44
+     ]
     },
-    {
-      "id": "davids-guest-3-colors-3",
-      "image": {
-        "key": "davids-guest-3-colors/page-03.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "Now we draw the sky and a big tree next to the house. Aunt Rachel says: The sky is blue, and the tree is green! A blue sky and a green tree — what pretty colors!",
-        "es": "Ahora dibujamos el cielo y un árbol grande junto a la casa. tía Rachel dice: ¡El cielo es azul y el árbol es verde! Un cielo azul y un árbol verde: ¡qué colores tan bonitos!",
-        "fr": "Maintenant, on dessine le ciel et un grand arbre à côté de la maison. tante Rachel dit : Le ciel est bleu et l'arbre est vert ! Un ciel bleu et un arbre vert : quelles belles couleurs !",
-        "he": "עכשיו מציירים שמיים ועץ גדול ליד הבית. דודה רייצ'ל אומרת: השמיים כחולים, והעץ ירוק! שמיים כחולים ועץ ירוק — איזה צבעים יפים!"
-      },
-      "textNikud": "עַכְשָׁו מְצַיְּרִים שָׁמַיִם וְעֵץ גָּדוֹל לְיַד הַבַּיִת. דּוֹדָה רֵייצֶ'ל אוֹמֶרֶת: הַשָּׁמַיִם כְּחֻלִּים, וְהָעֵץ יָרֹק! שָׁמַיִם כְּחֻלִּים וְעֵץ יָרֹק — אֵיזֶה צְבָעִים יָפִים!",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/he/page-03.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.67,
-            1.38,
-            1.93,
-            2.33,
-            2.8,
-            3.2,
-            3.83,
-            4.3,
-            4.85,
-            5.56,
-            6.19,
-            6.98,
-            7.46,
-            8.09,
-            8.64,
-            9.27,
-            9.66,
-            10.14,
-            10.3,
-            10.77,
-            11.32
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/en/page-03.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.42,
-            0.66,
-            1.03,
-            1.33,
-            1.63,
-            1.93,
-            2.11,
-            2.41,
-            2.78,
-            3.14,
-            3.38,
-            3.68,
-            4.23,
-            4.59,
-            5.07,
-            5.56,
-            5.86,
-            6.16,
-            6.4,
-            6.88,
-            7.19,
-            7.49,
-            7.85,
-            8.09,
-            8.64,
-            8.82,
-            9.18,
-            9.48,
-            9.78,
-            9.96,
-            10.39,
-            10.75,
-            10.87,
-            11.23,
-            11.72
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/es/page-03.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.6,
-            1.36,
-            1.64,
-            2.12,
-            2.33,
-            2.61,
-            3.09,
-            3.64,
-            4.12,
-            4.33,
-            4.61,
-            5.16,
-            5.51,
-            6.06,
-            6.61,
-            6.89,
-            7.37,
-            7.65,
-            8.06,
-            8.27,
-            8.54,
-            9.03,
-            9.3,
-            9.92,
-            10.2,
-            10.68,
-            11.1,
-            11.31,
-            11.58,
-            12.06,
-            12.69,
-            13.03,
-            13.65,
-            14.0
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/fr/page-03.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.92,
-            1.14,
-            1.66,
-            1.89,
-            2.23,
-            2.45,
-            2.68,
-            3.08,
-            3.48,
-            3.65,
-            3.99,
-            4.22,
-            4.45,
-            5.02,
-            5.42,
-            5.87,
-            6.16,
-            6.38,
-            6.61,
-            6.95,
-            7.24,
-            7.58,
-            7.81,
-            8.26,
-            8.55,
-            8.89,
-            9.12,
-            9.34,
-            9.69,
-            10.03,
-            10.26,
-            10.48,
-            10.88,
-            11.22,
-            11.45,
-            11.96,
-            12.42,
-            12.99
-          ]
-        }
-      }
+    "es": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/es/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.82,
+      1.08,
+      1.46,
+      1.72,
+      2.29,
+      2.87,
+      3.12,
+      3.76,
+      4.08,
+      4.47,
+      4.98,
+      5.23,
+      5.74,
+      6.0,
+      6.51,
+      6.83,
+      7.28,
+      7.6,
+      8.24,
+      8.75,
+      9.0,
+      9.51,
+      9.9,
+      10.15,
+      10.41,
+      10.79,
+      11.05
+     ]
     },
-    {
-      "id": "davids-guest-3-colors-4",
-      "image": {
-        "key": "davids-guest-3-colors/page-04.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "David draws a big sun and a little cloud. Aunt Rachel says: The sun is yellow, and the cloud is white! A yellow sun and a white cloud in the blue sky.",
-        "es": "David dibuja un sol grande y una nube pequeña. tía Rachel dice: ¡El sol es amarillo y la nube es blanca! Un sol amarillo y una nube blanca en el cielo azul.",
-        "fr": "David dessine un grand soleil et un petit nuage. tante Rachel dit : Le soleil est jaune et le nuage est blanc ! Un soleil jaune et un nuage blanc dans le ciel bleu.",
-        "he": "דוד מצייר שמש גדולה וענן קטן. דודה רייצ'ל אומרת: השמש צהובה, והענן לבן! שמש צהובה וענן לבן בשמיים הכחולים."
-      },
-      "textNikud": "דָּוִד מְצַיֵּר שֶׁמֶשׁ גְּדוֹלָה וְעָנָן קָטָן. דּוֹדָה רֵייצֶ'ל אוֹמֶרֶת: הַשֶּׁמֶשׁ צְהֻבָּה, וְהֶעָנָן לָבָן! שֶׁמֶשׁ צְהֻבָּה וְעָנָן לָבָן בַּשָּׁמַיִם הַכְּחֻלִּים.",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/he/page-04.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.58,
-            1.21,
-            1.67,
-            2.31,
-            2.85,
-            3.49,
-            4.04,
-            4.67,
-            5.49,
-            6.04,
-            6.86,
-            7.5,
-            8.14,
-            8.59,
-            9.23,
-            9.78,
-            10.23,
-            10.96
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/en/page-04.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.56,
-            1.0,
-            1.18,
-            1.5,
-            1.81,
-            2.12,
-            2.31,
-            2.81,
-            3.37,
-            3.75,
-            4.25,
-            4.75,
-            5.06,
-            5.38,
-            5.63,
-            6.25,
-            6.56,
-            6.88,
-            7.31,
-            7.56,
-            8.13,
-            8.32,
-            8.82,
-            9.13,
-            9.44,
-            9.63,
-            10.07,
-            10.5,
-            10.76,
-            11.07,
-            11.44
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/es/page-04.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.56,
-            1.05,
-            1.3,
-            1.62,
-            2.11,
-            2.3,
-            2.61,
-            2.99,
-            3.67,
-            3.98,
-            4.48,
-            4.98,
-            5.23,
-            5.54,
-            5.79,
-            6.41,
-            6.6,
-            6.85,
-            7.22,
-            7.47,
-            8.1,
-            8.35,
-            8.66,
-            9.28,
-            9.47,
-            9.78,
-            10.15,
-            10.65,
-            10.9,
-            11.15,
-            11.59
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/fr/page-04.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.53,
-            1.05,
-            1.28,
-            1.68,
-            2.15,
-            2.38,
-            2.61,
-            3.02,
-            3.54,
-            3.95,
-            4.41,
-            4.7,
-            4.93,
-            5.16,
-            5.63,
-            5.92,
-            6.32,
-            6.55,
-            6.79,
-            7.19,
-            7.48,
-            7.89,
-            8.12,
-            8.35,
-            8.81,
-            9.22,
-            9.45,
-            9.68,
-            10.09,
-            10.49,
-            10.84,
-            11.07,
-            11.42
-          ]
-        }
-      }
-    },
-    {
-      "id": "davids-guest-3-colors-5",
-      "image": {
-        "key": "davids-guest-3-colors/page-05.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "Who is hiding in the drawing, behind the green tree? Aunt Rachel says: A black cat! The black cat is hiding! A little black cat hides behind the tree.",
-        "es": "¿Quién se esconde en el dibujo, detrás del árbol verde? tía Rachel dice: ¡Un gato negro! ¡El gato negro se esconde! Un gatito negro se esconde detrás del árbol.",
-        "fr": "Qui se cache dans le dessin, derrière l'arbre vert ? tante Rachel dit : Un chat noir ! Le chat noir se cache ! Un petit chat noir se cache derrière l'arbre.",
-        "he": "מי מתחבא בציור, מאחורי העץ הירוק? דודה רייצ'ל אומרת: חתול שחור! החתול השחור מתחבא! חתול שחור קטן מתחבא מאחורי העץ."
-      },
-      "textNikud": "מִי מִתְחַבֵּא בַּצִּיּוּר, מֵאֲחוֹרֵי הָעֵץ הַיָּרֹק? דּוֹדָה רֵייצֶ'ל אוֹמֶרֶת: חָתוּל שָׁחֹר! הֶחָתוּל הַשָּׁחֹר מִתְחַבֵּא! חָתוּל שָׁחֹר קָטָן מִתְחַבֵּא מֵאֲחוֹרֵי הָעֵץ.",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/he/page-05.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.47,
-            1.08,
-            1.87,
-            2.57,
-            3.01,
-            3.8,
-            4.32,
-            4.93,
-            5.72,
-            6.25,
-            6.95,
-            7.56,
-            8.17,
-            8.96,
-            9.48,
-            10.01,
-            10.45,
-            11.06,
-            11.76
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/en/page-05.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.41,
-            0.64,
-            1.11,
-            1.34,
-            1.63,
-            2.27,
-            2.73,
-            3.02,
-            3.42,
-            3.89,
-            4.24,
-            4.7,
-            5.16,
-            5.34,
-            5.74,
-            6.15,
-            6.44,
-            6.85,
-            7.14,
-            7.37,
-            7.95,
-            8.12,
-            8.58,
-            8.99,
-            9.28,
-            9.69,
-            10.15,
-            10.44
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/es/page-05.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.61,
-            0.88,
-            1.51,
-            1.79,
-            2.07,
-            2.76,
-            3.32,
-            3.67,
-            4.15,
-            4.78,
-            5.13,
-            5.68,
-            6.24,
-            6.52,
-            6.93,
-            7.56,
-            7.84,
-            8.26,
-            8.74,
-            9.02,
-            9.78,
-            10.06,
-            10.62,
-            11.11,
-            11.38,
-            12.01,
-            12.57,
-            12.91
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/fr/page-05.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.41,
-            0.64,
-            1.05,
-            1.4,
-            1.63,
-            2.21,
-            2.79,
-            3.26,
-            3.61,
-            3.84,
-            4.25,
-            4.71,
-            5.0,
-            5.24,
-            5.47,
-            5.82,
-            6.17,
-            6.4,
-            6.63,
-            6.98,
-            7.33,
-            7.56,
-            7.97,
-            8.2,
-            8.43,
-            8.84,
-            9.19,
-            9.54,
-            9.77,
-            10.18,
-            10.76
-          ]
-        }
-      }
-    },
-    {
-      "id": "davids-guest-3-colors-6",
-      "image": {
-        "key": "davids-guest-3-colors/page-06.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "Oh no! David paints the sky green, like a tree! Aunt Rachel says: Ha ha! A green sky? What color is the sky — blue! A green sky is funny. The sky is blue!",
-        "es": "¡Ay! David pinta el cielo de verde, ¡como un árbol! tía Rachel dice: ¡Ja, ja! ¿Un cielo verde? ¿De qué color es el cielo? ¡Azul! Un cielo verde es divertido. ¡El cielo es azul!",
-        "fr": "Oh là là ! David peint le ciel en vert, comme un arbre ! tante Rachel dit : Ha ha ! Un ciel vert ? De quelle couleur est le ciel ? Bleu ! Un ciel vert, c'est drôle. Le ciel est bleu !",
-        "he": "אוי! דוד צובע את השמיים בירוק, כמו עץ! דודה רייצ'ל אומרת: חה חה! שמיים ירוקים? איזה צבע השמיים — כחול! שמיים ירוקים זה מצחיק. השמיים כחולים!"
-      },
-      "textNikud": "אוֹי! דָּוִד צוֹבֵעַ אֶת הַשָּׁמַיִם בְּיָרֹק, כְּמוֹ עֵץ! דּוֹדָה רֵייצֶ'ל אוֹמֶרֶת: חָה חָה! שָׁמַיִם יְרֻקִּים? אֵיזֶה צֶבַע הַשָּׁמַיִם — כָּחֹל! שָׁמַיִם יְרֻקִּים זֶה מַצְחִיק. הַשָּׁמַיִם כְּחֻלִּים!",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/he/page-06.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.68,
-            1.07,
-            1.55,
-            1.87,
-            2.5,
-            3.21,
-            3.61,
-            4.09,
-            4.56,
-            5.12,
-            5.83,
-            6.15,
-            6.63,
-            7.18,
-            7.97,
-            8.45,
-            8.85,
-            9.48,
-            9.64,
-            10.27,
-            10.83,
-            11.46,
-            11.78,
-            12.5,
-            13.13
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/en/page-06.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.39,
-            0.8,
-            1.27,
-            1.81,
-            2.15,
-            2.49,
-            3.1,
-            3.51,
-            3.71,
-            4.25,
-            4.66,
-            5.2,
-            5.74,
-            6.01,
-            6.42,
-            6.62,
-            7.09,
-            7.57,
-            7.97,
-            8.45,
-            8.72,
-            9.06,
-            9.4,
-            9.53,
-            10.07,
-            10.28,
-            10.75,
-            11.09,
-            11.36,
-            11.97,
-            12.31,
-            12.64,
-            12.92
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/es/page-06.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.52,
-            0.99,
-            1.46,
-            1.73,
-            2.2,
-            2.47,
-            3.07,
-            3.47,
-            3.74,
-            4.34,
-            4.68,
-            5.21,
-            5.75,
-            6.15,
-            6.55,
-            6.82,
-            7.29,
-            7.89,
-            8.16,
-            8.5,
-            8.96,
-            9.23,
-            9.5,
-            10.1,
-            10.64,
-            10.91,
-            11.38,
-            11.85,
-            12.11,
-            12.99,
-            13.25,
-            13.72,
-            13.99
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/fr/page-06.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.34,
-            0.56,
-            0.78,
-            1.0,
-            1.39,
-            1.78,
-            2.0,
-            2.33,
-            2.55,
-            2.99,
-            3.38,
-            3.6,
-            3.99,
-            4.21,
-            4.59,
-            5.03,
-            5.31,
-            5.53,
-            5.75,
-            5.97,
-            6.19,
-            6.42,
-            6.75,
-            7.08,
-            7.3,
-            7.52,
-            7.96,
-            8.46,
-            8.73,
-            8.96,
-            9.29,
-            9.51,
-            9.84,
-            10.06,
-            10.28,
-            10.61,
-            11.05,
-            11.38,
-            11.88,
-            12.1,
-            12.43,
-            12.71,
-            13.04
-          ]
-        }
-      }
-    },
-    {
-      "id": "davids-guest-3-colors-7",
-      "image": {
-        "key": "davids-guest-3-colors/page-07.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "Now we draw a big rainbow over the house. Aunt Rachel says: A rainbow! Red, yellow, green, blue — all the colors! A rainbow in all the colors: red and yellow, green and blue, white and black.",
-        "es": "Ahora dibujamos un gran arcoíris sobre la casa. tía Rachel dice: ¡Un arcoíris! Rojo, amarillo, verde, azul: ¡todos los colores! Un arcoíris con todos los colores: rojo y amarillo, verde y azul, blanco y negro.",
-        "fr": "Maintenant, on dessine un grand arc-en-ciel au-dessus de la maison. tante Rachel dit : Un arc-en-ciel ! Rouge, jaune, vert, bleu : toutes les couleurs ! Un arc-en-ciel de toutes les couleurs : rouge et jaune, vert et bleu, blanc et noir.",
-        "he": "עכשיו מציירים קשת גדולה מעל הבית. דודה רייצ'ל אומרת: קשת! אדום, צהוב, ירוק, כחול — כל הצבעים! קשת בכל הצבעים: אדום וצהוב, ירוק וכחול, לבן ושחור."
-      },
-      "textNikud": "עַכְשָׁו מְצַיְּרִים קֶשֶׁת גְּדוֹלָה מֵעַל הַבַּיִת. דּוֹדָה רֵייצֶ'ל אוֹמֶרֶת: קֶשֶׁת! אָדֹם, צָהֹב, יָרֹק, כָּחֹל — כָּל הַצְּבָעִים! קֶשֶׁת בְּכָל הַצְּבָעִים: אָדֹם וְצָהֹב, יָרֹק וְכָחֹל, לָבָן וְשָׁחֹר.",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/he/page-07.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.79,
-            1.66,
-            2.14,
-            2.82,
-            3.3,
-            4.07,
-            4.65,
-            5.32,
-            6.19,
-            6.87,
-            7.64,
-            8.41,
-            9.18,
-            9.76,
-            9.95,
-            10.33,
-            11.3,
-            11.78,
-            12.26,
-            13.23,
-            13.8,
-            14.67,
-            15.25,
-            16.12,
-            16.6
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/en/page-07.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.44,
-            0.7,
-            1.09,
-            1.28,
-            1.6,
-            2.18,
-            2.57,
-            2.89,
-            3.47,
-            3.85,
-            4.37,
-            4.88,
-            5.07,
-            5.78,
-            6.23,
-            6.88,
-            7.46,
-            7.84,
-            7.97,
-            8.29,
-            8.61,
-            9.26,
-            9.45,
-            10.03,
-            10.29,
-            10.61,
-            10.93,
-            11.57,
-            11.9,
-            12.22,
-            12.86,
-            13.31,
-            13.63,
-            14.15,
-            14.6,
-            14.92
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/es/page-07.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.6,
-            1.36,
-            1.63,
-            2.04,
-            2.73,
-            3.21,
-            3.49,
-            4.04,
-            4.38,
-            4.93,
-            5.48,
-            5.76,
-            6.58,
-            7.13,
-            7.95,
-            8.57,
-            9.12,
-            9.6,
-            9.95,
-            10.7,
-            10.98,
-            11.67,
-            12.01,
-            12.49,
-            12.83,
-            13.59,
-            14.0,
-            14.21,
-            15.03,
-            15.51,
-            15.72,
-            16.27,
-            16.82,
-            17.03
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/fr/page-07.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            1.03,
-            1.29,
-            1.88,
-            2.14,
-            2.59,
-            3.31,
-            3.96,
-            4.22,
-            4.48,
-            5.13,
-            5.59,
-            6.11,
-            6.44,
-            6.7,
-            6.96,
-            7.67,
-            7.93,
-            8.52,
-            9.1,
-            9.63,
-            10.02,
-            10.28,
-            10.8,
-            11.12,
-            11.77,
-            12.03,
-            12.3,
-            13.01,
-            13.27,
-            13.79,
-            14.12,
-            14.77,
-            15.03,
-            15.49,
-            15.75,
-            16.33,
-            16.72,
-            16.98,
-            17.5,
-            17.96,
-            18.22
-          ]
-        }
-      }
-    },
-    {
-      "id": "davids-guest-3-colors-8",
-      "image": {
-        "key": "davids-guest-3-colors/page-08.svg",
-        "mime": "image/svg+xml"
-      },
-      "text": {
-        "en": "We hang the drawing on the wall. David's house smiles. Aunt Rachel says: Thank you, David! Thank you! Goodbye! Goodbye, Aunt Rachel! The drawing with the rainbow stays on the wall.",
-        "es": "Colgamos el dibujo en la pared. La casa de David sonríe. tía Rachel dice: ¡Gracias, David! ¡Gracias! ¡Adiós! ¡Adiós, tía Rachel! El dibujo con el arcoíris se queda en la pared.",
-        "fr": "On accroche le dessin au mur. La maison de David sourit. tante Rachel dit : Merci, David ! Merci ! Au revoir ! Au revoir, tante Rachel ! Le dessin avec l'arc-en-ciel reste sur le mur.",
-        "he": "תולים את הציור על הקיר. הבית של דוד מחייך. דודה רייצ'ל אומרת: תודה, דוד! תודה! להתראות! להתראות, דודה רייצ'ל! הציור עם הקשת נשאר על הקיר."
-      },
-      "textNikud": "תּוֹלִים אֶת הַצִּיּוּר עַל הַקִּיר. הַבַּיִת שֶׁל דָּוִד מְחַיֵּךְ. דּוֹדָה רֵייצֶ'ל אוֹמֶרֶת: תּוֹדָה, דָּוִד! תּוֹדָה! לְהִתְרָאוֹת! לְהִתְרָאוֹת, דּוֹדָה רֵייצֶ'ל! הַצִּיּוּר עִם הַקֶּשֶׁת נִשְׁאָר עַל הַקִּיר.",
-      "glosses": [],
-      "narration": {
-        "he": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/he/page-08.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.66,
-            0.96,
-            1.5,
-            1.81,
-            2.42,
-            2.88,
-            3.19,
-            3.57,
-            4.26,
-            4.72,
-            5.26,
-            5.95,
-            6.57,
-            7.1,
-            7.72,
-            8.56,
-            9.4,
-            9.86,
-            10.56,
-            11.09,
-            11.4,
-            11.86,
-            12.32,
-            12.63
-          ]
-        },
-        "en": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/en/page-08.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.35,
-            0.7,
-            0.98,
-            1.5,
-            1.73,
-            2.02,
-            2.48,
-            2.94,
-            3.34,
-            3.92,
-            4.26,
-            4.72,
-            5.18,
-            5.58,
-            5.99,
-            6.5,
-            6.91,
-            7.31,
-            7.94,
-            8.57,
-            8.92,
-            9.49,
-            9.78,
-            10.3,
-            10.65,
-            10.93,
-            11.45,
-            11.85,
-            12.08,
-            12.37
-          ]
-        },
-        "es": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/es/page-08.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.79,
-            1.06,
-            1.6,
-            1.87,
-            2.14,
-            2.75,
-            3.02,
-            3.43,
-            3.7,
-            4.17,
-            4.84,
-            5.18,
-            5.72,
-            6.26,
-            7.0,
-            7.61,
-            8.35,
-            8.96,
-            9.57,
-            9.9,
-            10.58,
-            10.85,
-            11.39,
-            11.73,
-            12.0,
-            12.67,
-            12.94,
-            13.41,
-            13.68,
-            13.95
-          ]
-        },
-        "fr": {
-          "audio": {
-            "key": "davids-guest-3-colors/audio/fr/page-08.mp3",
-            "mime": "audio/mpeg"
-          },
-          "wordStarts": [
-            0.12,
-            0.38,
-            1.03,
-            1.29,
-            1.81,
-            2.06,
-            2.52,
-            2.78,
-            3.3,
-            3.55,
-            4.01,
-            4.66,
-            5.11,
-            5.63,
-            5.95,
-            6.21,
-            6.8,
-            7.25,
-            7.51,
-            7.96,
-            8.22,
-            8.48,
-            9.0,
-            9.26,
-            9.52,
-            10.17,
-            10.62,
-            11.14,
-            11.4,
-            11.66,
-            12.17,
-            12.56,
-            13.34,
-            13.79,
-            14.12,
-            14.38
-          ]
-        }
-      }
+    "fr": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/fr/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.36,
+      0.89,
+      1.12,
+      1.6,
+      1.83,
+      2.36,
+      2.83,
+      3.07,
+      3.54,
+      3.96,
+      4.31,
+      4.61,
+      4.84,
+      5.08,
+      5.43,
+      5.73,
+      6.14,
+      6.38,
+      6.85,
+      7.26,
+      7.79,
+      8.03,
+      8.44,
+      8.68,
+      8.91,
+      9.27,
+      9.68,
+      9.98,
+      10.21,
+      10.68,
+      10.92
+     ]
     }
-  ],
-  "sentences": [],
-  "questions": [
-    {
-      "id": "guest3-q1",
-      "prompt": {
-        "en": "What color is the roof in the drawing?",
-        "es": "¿De qué color es el tejado en el dibujo?",
-        "fr": "De quelle couleur est le toit dans le dessin ?",
-        "he": "איזה צבע הגג בציור?"
-      },
-      "options": {
-        "en": [
-          "Red",
-          "Blue",
-          "Green"
-        ],
-        "es": [
-          "Rojo",
-          "Azul",
-          "Verde"
-        ],
-        "fr": [
-          "Rouge",
-          "Bleu",
-          "Vert"
-        ],
-        "he": [
-          "אדום",
-          "כחול",
-          "ירוק"
-        ]
-      },
-      "correctIndex": 0
+   }
+  },
+  {
+   "id": "davids-guest-3-colors-3",
+   "image": {
+    "key": "davids-guest-3-colors/page-03.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "Now we draw the sky and a big tree next to the house. Aunt Sarah says: The sky is blue, and the tree is green! A blue sky and a green tree — what pretty colors!",
+    "es": "Ahora dibujamos el cielo y un árbol grande junto a la casa. tía Sara dice: ¡El cielo es azul y el árbol es verde! Un cielo azul y un árbol verde: ¡qué colores tan bonitos!",
+    "fr": "Maintenant, on dessine le ciel et un grand arbre à côté de la maison. tante Sara dit : Le ciel est bleu et l'arbre est vert ! Un ciel bleu et un arbre vert : quelles belles couleurs !",
+    "he": "עכשיו מציירים שמיים ועץ גדול ליד הבית. דודה שרה אומרת: השמיים כחולים, והעץ ירוק! שמיים כחולים ועץ ירוק — איזה צבעים יפים!"
+   },
+   "textNikud": "עַכְשָׁו מְצַיְּרִים שָׁמַיִם וְעֵץ גָּדוֹל לְיַד הַבַּיִת. דּוֹדָה שָׂרָה אוֹמֶרֶת: הַשָּׁמַיִם כְּחֻלִּים, וְהָעֵץ יָרֹק! שָׁמַיִם כְּחֻלִּים וְעֵץ יָרֹק — אֵיזֶה צְבָעִים יָפִים!",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/he/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.69,
+      1.43,
+      2.0,
+      2.41,
+      2.9,
+      3.3,
+      3.96,
+      4.45,
+      4.86,
+      5.59,
+      6.24,
+      7.06,
+      7.55,
+      8.2,
+      8.78,
+      9.43,
+      9.84,
+      10.33,
+      10.49,
+      10.98,
+      11.55
+     ]
     },
-    {
-      "id": "guest3-q2",
-      "prompt": {
-        "en": "Which color do you like best?",
-        "es": "¿Qué color te gusta más?",
-        "fr": "Quelle couleur préfères-tu ?",
-        "he": "איזה צבע אתם הכי אוהבים?"
-      },
-      "options": {
-        "en": [
-          "Red",
-          "Blue",
-          "Yellow"
-        ],
-        "es": [
-          "Rojo",
-          "Azul",
-          "Amarillo"
-        ],
-        "fr": [
-          "Rouge",
-          "Bleu",
-          "Jaune"
-        ],
-        "he": [
-          "אדום",
-          "כחול",
-          "צהוב"
-        ]
-      },
-      "correctIndex": 1
+    "en": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/en/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.42,
+      0.67,
+      1.03,
+      1.34,
+      1.64,
+      1.95,
+      2.13,
+      2.43,
+      2.8,
+      3.16,
+      3.41,
+      3.71,
+      4.26,
+      4.63,
+      5.05,
+      5.54,
+      5.84,
+      6.15,
+      6.39,
+      6.88,
+      7.18,
+      7.49,
+      7.85,
+      8.1,
+      8.64,
+      8.83,
+      9.19,
+      9.5,
+      9.8,
+      9.98,
+      10.41,
+      10.78,
+      10.9,
+      11.26,
+      11.75
+     ]
     },
-    {
-      "id": "guest3-q3",
-      "prompt": {
-        "en": "What else in your home is that color?",
-        "es": "¿Qué más hay en tu casa de ese color?",
-        "fr": "Qu'y a-t-il d'autre de cette couleur chez toi ?",
-        "he": "מה עוד בבית שלכם בצבע הזה?"
-      },
-      "options": {
-        "en": [
-          "The pillow",
-          "The door",
-          "The chair"
-        ],
-        "es": [
-          "La almohada",
-          "La puerta",
-          "La silla"
-        ],
-        "fr": [
-          "L'oreiller",
-          "La porte",
-          "La chaise"
-        ],
-        "he": [
-          "הכרית",
-          "הדלת",
-          "הכיסא"
-        ]
-      },
-      "correctIndex": 2
+    "es": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/es/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.6,
+      1.36,
+      1.63,
+      2.11,
+      2.32,
+      2.59,
+      3.07,
+      3.62,
+      4.1,
+      4.31,
+      4.58,
+      5.13,
+      5.48,
+      5.89,
+      6.44,
+      6.71,
+      7.19,
+      7.47,
+      7.88,
+      8.08,
+      8.36,
+      8.84,
+      9.11,
+      9.73,
+      10.01,
+      10.49,
+      10.9,
+      11.1,
+      11.38,
+      11.86,
+      12.48,
+      12.82,
+      13.44,
+      13.78
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/fr/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.97,
+      1.21,
+      1.75,
+      1.99,
+      2.36,
+      2.6,
+      2.84,
+      3.26,
+      3.69,
+      3.87,
+      4.23,
+      4.47,
+      4.71,
+      5.32,
+      5.74,
+      6.1,
+      6.41,
+      6.65,
+      6.89,
+      7.25,
+      7.55,
+      7.92,
+      8.16,
+      8.64,
+      8.94,
+      9.31,
+      9.55,
+      9.79,
+      10.15,
+      10.52,
+      10.76,
+      11.0,
+      11.42,
+      11.79,
+      12.03,
+      12.57,
+      13.05,
+      13.66
+     ]
     }
-  ],
-  "mixed": {
-    "topic": "colors",
-    "titles": {
-      "ar": "ما هذا اللون؟",
-      "en": "What Color?",
-      "es": "¿Qué color?",
-      "fr": "Quelle couleur ?",
-      "he": "איזה צבע?"
+   }
+  },
+  {
+   "id": "davids-guest-3-colors-4",
+   "image": {
+    "key": "davids-guest-3-colors/page-04.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "David draws a big sun and a little cloud. Aunt Sarah says: The sun is yellow, and the cloud is white! A yellow sun and a white cloud in the blue sky.",
+    "es": "David dibuja un sol grande y una nube pequeña. tía Sara dice: ¡El sol es amarillo y la nube es blanca! Un sol amarillo y una nube blanca en el cielo azul.",
+    "fr": "David dessine un grand soleil et un petit nuage. tante Sara dit : Le soleil est jaune et le nuage est blanc ! Un soleil jaune et un nuage blanc dans le ciel bleu.",
+    "he": "דוד מצייר שמש גדולה וענן קטן. דודה שרה אומרת: השמש צהובה, והענן לבן! שמש צהובה וענן לבן בשמיים הכחולים."
+   },
+   "textNikud": "דָּוִד מְצַיֵּר שֶׁמֶשׁ גְּדוֹלָה וְעָנָן קָטָן. דּוֹדָה שָׂרָה אוֹמֶרֶת: הַשֶּׁמֶשׁ צְהֻבָּה, וְהֶעָנָן לָבָן! שֶׁמֶשׁ צְהֻבָּה וְעָנָן לָבָן בַּשָּׁמַיִם הַכְּחֻלִּים.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/he/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.59,
+      1.24,
+      1.71,
+      2.36,
+      2.92,
+      3.57,
+      4.13,
+      4.6,
+      5.44,
+      6.0,
+      6.84,
+      7.49,
+      8.14,
+      8.61,
+      9.26,
+      9.82,
+      10.29,
+      11.03
+     ]
     },
-    "concepts": [
-      "red",
-      "blue",
-      "green",
-      "yellow",
-      "white",
-      "black",
-      "color",
-      "rainbow"
-    ],
-    "lines": [
-      {
-        "id": "p1-narrator",
-        "pageIndex": 0,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [
-          "color"
-        ],
-        "text": {
-          "ar": "طق طق! في الصباح جاءت {rachel} للزيارة، مع حقيبة مليئة بالألوان.",
-          "en": "Knock knock! In the morning, {rachel} comes to visit, with a bag full of colors.",
-          "es": "¡Toc, toc! Por la mañana, {rachel} viene de visita, con una bolsa llena de colores.",
-          "fr": "Toc toc ! Le matin, {rachel} vient en visite, avec un sac plein de couleurs.",
-          "he": "טוק טוק! בבוקר {rachel} באה לבקר, עם תיק מלא צבעים."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p1-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.51,
-              1.06,
-              1.61,
-              2.07,
-              2.62,
-              3.01,
-              3.64,
-              3.95,
-              4.34,
-              4.73
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p1-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.46,
-              0.91,
-              1.1,
-              1.35,
-              1.89,
-              2.19,
-              2.58,
-              2.92,
-              3.12,
-              3.56,
-              3.86,
-              4.01,
-              4.25,
-              4.55,
-              4.74
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p1-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.46,
-              0.97,
-              1.31,
-              1.99,
-              2.5,
-              3.09,
-              3.68,
-              4.62,
-              4.95,
-              5.55,
-              6.14
-            ]
-          }
-        }
-      },
-      {
-        "id": "p1-guest",
-        "pageIndex": 0,
-        "speaker": "rachel",
-        "minDosage": 2,
-        "concepts": [
-          "hello",
-          "color"
-        ],
-        "text": {
-          "ar": "مرحبا، {david}! مرحبا! عندي ألوان!",
-          "en": "Hello, {david}! Hello! I have colors!",
-          "es": "¡Hola, {david}! ¡Hola! ¡Tengo colores!",
-          "fr": "Bonjour, {david} ! Bonjour ! J'ai des couleurs !",
-          "he": "שלום, {david}! שלום! יש לי צבעים!"
-        },
-        "short": {
-          "ar": "مرحبا!",
-          "en": "Hello!",
-          "es": "¡Hola!",
-          "fr": "Bonjour !",
-          "he": "שלום!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p1-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.84,
-              1.46,
-              2.18,
-              2.54,
-              2.9
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p1-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.76,
-              1.4,
-              2.04,
-              2.25,
-              2.68
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p1-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.88,
-              1.55,
-              2.31,
-              2.81
-            ]
-          }
-        }
-      },
-      {
-        "id": "p1-echo",
-        "pageIndex": 0,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "hello",
-          "color"
-        ],
-        "text": {
-          "ar": "تقول {rachel} مرحبا وتظهر الألوان.",
-          "en": "{rachel} says hello and shows the colors.",
-          "es": "{rachel} dice hola y muestra los colores.",
-          "fr": "{rachel} dit bonjour et montre les couleurs.",
-          "he": "{rachel} אומרת שלום ומראה את הצבעים."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p1-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.55,
-              1.05,
-              1.55,
-              1.98,
-              2.47,
-              2.76
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p1-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.46,
-              0.92,
-              1.26,
-              1.66,
-              1.95,
-              2.35,
-              2.64
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p1-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.72,
-              1.41,
-              2.11,
-              2.81,
-              3.5
-            ]
-          }
-        }
-      },
-      {
-        "id": "p2-narrator",
-        "pageIndex": 1,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [],
-        "text": {
-          "ar": "نرسم بيت {david}. أولا السطح.",
-          "en": "We draw {david}'s house. First the roof.",
-          "es": "Dibujamos la casa de {david}. Primero el tejado.",
-          "fr": "On dessine la maison de {david}. D'abord le toit.",
-          "he": "מציירים את הבית של {david}. קודם הגג."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p2-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.92,
-              1.27,
-              1.8,
-              2.16,
-              2.78,
-              3.31
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p2-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.38,
-              0.78,
-              1.31,
-              1.9,
-              2.36,
-              2.69
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p2-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.73,
-              1.24,
-              2.05,
-              2.66
-            ]
-          }
-        }
-      },
-      {
-        "id": "p2-guest",
-        "pageIndex": 1,
-        "speaker": "rachel",
-        "minDosage": 2,
-        "concepts": [
-          "red",
-          "color"
-        ],
-        "text": {
-          "ar": "السطح أحمر! يا له من لون جميل، أحمر!",
-          "en": "The roof is red! What a pretty color — red!",
-          "es": "¡El tejado es rojo! Qué color tan bonito: ¡rojo!",
-          "fr": "Le toit est rouge ! Quelle belle couleur : rouge !",
-          "he": "הגג אדום! איזה צבע יפה — אדום!"
-        },
-        "short": {
-          "ar": "أحمر!",
-          "en": "Red!",
-          "es": "¡Rojo!",
-          "fr": "Rouge !",
-          "he": "אדום!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p2-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.57,
-              1.3,
-              1.84,
-              2.3,
-              2.75,
-              2.93
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p2-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.44,
-              0.83,
-              1.09,
-              1.54,
-              1.92,
-              2.11,
-              2.63,
-              3.08,
-              3.21
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p2-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.79,
-              1.55,
-              1.93,
-              2.31,
-              2.69,
-              3.16,
-              3.92
-            ]
-          }
-        }
-      },
-      {
-        "id": "p2-echo",
-        "pageIndex": 1,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "red"
-        ],
-        "text": {
-          "ar": "سطح أحمر على بيت {david}.",
-          "en": "A red roof on {david}'s house.",
-          "es": "Un tejado rojo en la casa de {david}.",
-          "fr": "Un toit rouge sur la maison de {david}.",
-          "he": "גג אדום על הבית של {david}."
-        },
-        "audio": {
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p2-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.59,
-              1.16,
-              1.63,
-              2.1
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p2-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.32,
-              0.65,
-              1.06,
-              1.32,
-              1.86
-            ]
-          },
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p2-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.53,
-              1.13,
-              1.54,
-              2.15,
-              2.55
-            ]
-          }
-        }
-      },
-      {
-        "id": "p3-narrator",
-        "pageIndex": 2,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [],
-        "text": {
-          "ar": "الآن نرسم السماء وشجرة كبيرة بجانب البيت.",
-          "en": "Now we draw the sky and a big tree next to the house.",
-          "es": "Ahora dibujamos el cielo y un árbol grande junto a la casa.",
-          "fr": "Maintenant, on dessine le ciel et un grand arbre à côté de la maison.",
-          "he": "עכשיו מציירים שמיים ועץ גדול ליד הבית."
-        },
-        "audio": {
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p3-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.44,
-              0.7,
-              1.09,
-              1.41,
-              1.73,
-              2.05,
-              2.25,
-              2.57,
-              2.96,
-              3.34,
-              3.6,
-              3.92
-            ]
-          },
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p3-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.83,
-              1.73,
-              2.44,
-              2.94,
-              3.55,
-              4.05
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p3-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.68,
-              1.24,
-              1.98,
-              2.63,
-              3.28,
-              3.93
-            ]
-          }
-        }
-      },
-      {
-        "id": "p3-guest",
-        "pageIndex": 2,
-        "speaker": "rachel",
-        "minDosage": 2,
-        "concepts": [
-          "blue",
-          "green"
-        ],
-        "text": {
-          "ar": "السماء زرقاء، والشجرة خضراء!",
-          "en": "The sky is blue, and the tree is green!",
-          "es": "¡El cielo es azul y el árbol es verde!",
-          "fr": "Le ciel est bleu et l'arbre est vert !",
-          "he": "השמיים כחולים, והעץ ירוק!"
-        },
-        "short": {
-          "ar": "أزرق!",
-          "en": "Blue!",
-          "es": "¡Azul!",
-          "fr": "Bleu !",
-          "he": "כחול!"
-        },
-        "audio": {
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p3-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.42,
-              0.73,
-              0.97,
-              1.45,
-              1.76,
-              2.06,
-              2.43,
-              2.67
-            ]
-          },
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p3-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.85,
-              1.76,
-              2.31
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p3-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.86,
-              1.69,
-              2.52
-            ]
-          }
-        }
-      },
-      {
-        "id": "p3-echo",
-        "pageIndex": 2,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "blue",
-          "green",
-          "color"
-        ],
-        "text": {
-          "ar": "سماء زرقاء وشجرة خضراء، يا لها من ألوان جميلة!",
-          "en": "A blue sky and a green tree — what pretty colors!",
-          "es": "Un cielo azul y un árbol verde: ¡qué colores tan bonitos!",
-          "fr": "Un ciel bleu et un arbre vert : quelles belles couleurs !",
-          "he": "שמיים כחולים ועץ ירוק — איזה צבעים יפים!"
-        },
-        "audio": {
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p3-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.3,
-              0.66,
-              0.96,
-              1.26,
-              1.44,
-              1.87,
-              2.23,
-              2.35,
-              2.71,
-              3.19
-            ]
-          },
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p3-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.76,
-              1.49,
-              1.95,
-              2.49,
-              2.68,
-              3.22,
-              3.86
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p3-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.73,
-              1.45,
-              2.17,
-              3.09,
-              3.5,
-              4.01,
-              4.42,
-              5.14
-            ]
-          }
-        }
-      },
-      {
-        "id": "p4-narrator",
-        "pageIndex": 3,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [],
-        "text": {
-          "ar": "يرسم {david} شمسا كبيرة وغيمة صغيرة.",
-          "en": "{david} draws a big sun and a little cloud.",
-          "es": "{david} dibuja un sol grande y una nube pequeña.",
-          "fr": "{david} dessine un grand soleil et un petit nuage.",
-          "he": "{david} מצייר שמש גדולה וענן קטן."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p4-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.62,
-              1.31,
-              1.81,
-              2.5,
-              3.1
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p4-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.59,
-              1.06,
-              1.26,
-              1.6,
-              1.93,
-              2.27,
-              2.47,
-              3.01
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p4-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.78,
-              1.44,
-              2.1,
-              2.87,
-              3.65
-            ]
-          }
-        }
-      },
-      {
-        "id": "p4-guest",
-        "pageIndex": 3,
-        "speaker": "rachel",
-        "minDosage": 2,
-        "concepts": [
-          "yellow",
-          "white"
-        ],
-        "text": {
-          "ar": "الشمس صفراء، والغيمة بيضاء!",
-          "en": "The sun is yellow, and the cloud is white!",
-          "es": "¡El sol es amarillo y la nube es blanca!",
-          "fr": "Le soleil est jaune et le nuage est blanc !",
-          "he": "השמש צהובה, והענן לבן!"
-        },
-        "short": {
-          "ar": "أصفر!",
-          "en": "Yellow!",
-          "es": "¡Amarillo!",
-          "fr": "Jaune !",
-          "he": "צהוב!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p4-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.8,
-              1.81,
-              2.6
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p4-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.44,
-              0.77,
-              1.03,
-              1.67,
-              2,
-              2.32,
-              2.77,
-              3.03
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p4-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.8,
-              1.68,
-              2.56
-            ]
-          }
-        }
-      },
-      {
-        "id": "p4-echo",
-        "pageIndex": 3,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "yellow",
-          "white",
-          "blue"
-        ],
-        "text": {
-          "ar": "شمس صفراء وغيمة بيضاء في السماء الزرقاء.",
-          "en": "A yellow sun and a white cloud in the blue sky.",
-          "es": "Un sol amarillo y una nube blanca en el cielo azul.",
-          "fr": "Un soleil jaune et un nuage blanc dans le ciel bleu.",
-          "he": "שמש צהובה וענן לבן בשמיים הכחולים."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p4-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.65,
-              1.4,
-              2.04,
-              2.57,
-              3.42
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p4-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.63,
-              1.33,
-              2.04,
-              2.75,
-              3.16,
-              3.97
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p4-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.32,
-              0.84,
-              1.17,
-              1.5,
-              1.7,
-              2.16,
-              2.61,
-              2.88,
-              3.21,
-              3.6
-            ]
-          }
-        }
-      },
-      {
-        "id": "p5-narrator",
-        "pageIndex": 4,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [
-          "green"
-        ],
-        "text": {
-          "ar": "من يختبئ في الرسم، خلف الشجرة الخضراء؟",
-          "en": "Who is hiding in the drawing, behind the green tree?",
-          "es": "¿Quién se esconde en el dibujo, detrás del árbol verde?",
-          "fr": "Qui se cache dans le dessin, derrière l'arbre vert ?",
-          "he": "מי מתחבא בציור, מאחורי העץ הירוק?"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p5-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.47,
-              1.08,
-              1.87,
-              2.57,
-              3.01
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p5-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.38,
-              0.59,
-              1.01,
-              1.22,
-              1.48,
-              2.06,
-              2.48,
-              2.74,
-              3.11
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p5-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.43,
-              0.97,
-              1.28,
-              1.98,
-              2.37,
-              2.99
-            ]
-          }
-        }
-      },
-      {
-        "id": "p5-guest",
-        "pageIndex": 4,
-        "speaker": "rachel",
-        "minDosage": 2,
-        "concepts": [
-          "black"
-        ],
-        "text": {
-          "ar": "قطة سوداء! القطة السوداء تختبئ!",
-          "en": "A black cat! The black cat is hiding!",
-          "es": "¡Un gato negro! ¡El gato negro se esconde!",
-          "fr": "Un chat noir ! Le chat noir se cache !",
-          "he": "חתול שחור! החתול השחור מתחבא!"
-        },
-        "short": {
-          "ar": "أسود!",
-          "en": "Black!",
-          "es": "¡Negro!",
-          "fr": "Noir !",
-          "he": "שחור!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p5-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.67,
-              1.39,
-              2.03,
-              2.66
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p5-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.3,
-              0.73,
-              1.15,
-              1.46,
-              1.88,
-              2.19,
-              2.43
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p5-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.55,
-              1.33,
-              1.93,
-              2.71
-            ]
-          }
-        }
-      },
-      {
-        "id": "p5-echo",
-        "pageIndex": 4,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "black"
-        ],
-        "text": {
-          "ar": "قطة سوداء صغيرة تختبئ خلف الشجرة.",
-          "en": "A little black cat hides behind the tree.",
-          "es": "Un gatito negro se esconde detrás del árbol.",
-          "fr": "Un petit chat noir se cache derrière l'arbre.",
-          "he": "חתול שחור קטן מתחבא מאחורי העץ."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p5-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.68,
-              1.24,
-              1.7,
-              2.35,
-              3.1
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p5-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.28,
-              0.71,
-              1.09,
-              1.36,
-              1.73,
-              2.16,
-              2.43
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p5-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.64,
-              1.38,
-              2.11,
-              2.84,
-              3.37
-            ]
-          }
-        }
-      },
-      {
-        "id": "p6-narrator",
-        "pageIndex": 5,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [
-          "green"
-        ],
-        "text": {
-          "ar": "يا للعجب! يلون {david} السماء بالأخضر، مثل شجرة!",
-          "en": "Oh no! {david} paints the sky green, like a tree!",
-          "es": "¡Ay! {david} pinta el cielo de verde, ¡como un árbol!",
-          "fr": "Oh là là ! {david} peint le ciel en vert, comme un arbre !",
-          "he": "אוי! {david} צובע את השמיים בירוק, כמו עץ!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p6-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.73,
-              1.17,
-              1.7,
-              2.05,
-              2.75,
-              3.54,
-              3.98
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p6-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.36,
-              0.72,
-              1.14,
-              1.63,
-              1.93,
-              2.23,
-              2.77,
-              3.13,
-              3.31
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p6-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.45,
-              1.18,
-              1.67,
-              2.16,
-              2.81,
-              3.71,
-              4.12
-            ]
-          }
-        }
-      },
-      {
-        "id": "p6-guest",
-        "pageIndex": 5,
-        "speaker": "rachel",
-        "minDosage": 2,
-        "concepts": [
-          "green",
-          "color",
-          "blue"
-        ],
-        "text": {
-          "ar": "ها ها! سماء خضراء؟ ما لون السماء؟ أزرق!",
-          "en": "Ha ha! A green sky? What color is the sky — blue!",
-          "es": "¡Ja, ja! ¿Un cielo verde? ¿De qué color es el cielo? ¡Azul!",
-          "fr": "Ha ha ! Un ciel vert ? De quelle couleur est le ciel ? Bleu !",
-          "he": "חה חה! שמיים ירוקים? איזה צבע השמיים — כחול!"
-        },
-        "short": {
-          "ar": "أزرق!",
-          "en": "Blue!",
-          "es": "¡Azul!",
-          "fr": "Bleu !",
-          "he": "כחול!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p6-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.48,
-              1.02,
-              1.65,
-              2.55,
-              3.1,
-              3.55,
-              4.27,
-              4.45
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p6-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.49,
-              1.04,
-              1.59,
-              2.42,
-              2.79,
-              3.25,
-              4.17
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p6-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.41,
-              0.85,
-              1.07,
-              1.59,
-              2.1,
-              2.54,
-              3.05,
-              3.35,
-              3.71,
-              4.08,
-              4.23
-            ]
-          }
-        }
-      },
-      {
-        "id": "p6-echo",
-        "pageIndex": 5,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "green",
-          "blue"
-        ],
-        "text": {
-          "ar": "السماء الخضراء مضحكة. السماء زرقاء!",
-          "en": "A green sky is funny. The sky is blue!",
-          "es": "Un cielo verde es divertido. ¡El cielo es azul!",
-          "fr": "Un ciel vert, c'est drôle. Le ciel est bleu !",
-          "he": "שמיים ירוקים זה מצחיק. השמיים כחולים!"
-        },
-        "audio": {
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p6-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.32,
-              0.78,
-              1.12,
-              1.38,
-              1.98,
-              2.31,
-              2.64,
-              2.91
-            ]
-          },
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p6-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.69,
-              1.33,
-              1.66,
-              2.38,
-              3.03
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p6-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.98,
-              1.94,
-              2.9,
-              3.76
-            ]
-          }
-        }
-      },
-      {
-        "id": "p7-narrator",
-        "pageIndex": 6,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [
-          "rainbow"
-        ],
-        "text": {
-          "ar": "الآن نرسم قوس قزح كبيرا فوق البيت.",
-          "en": "Now we draw a big rainbow over the house.",
-          "es": "Ahora dibujamos un gran arcoíris sobre la casa.",
-          "fr": "Maintenant, on dessine un grand arc-en-ciel au-dessus de la maison.",
-          "he": "עכשיו מציירים קשת גדולה מעל הבית."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p7-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.72,
-              1.5,
-              1.93,
-              2.54,
-              2.97
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p7-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.74,
-              1.36,
-              1.87,
-              2.39,
-              3.11,
-              3.62
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p7-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.42,
-              0.66,
-              1.03,
-              1.21,
-              1.51,
-              2.05,
-              2.41,
-              2.72
-            ]
-          }
-        }
-      },
-      {
-        "id": "p7-guest",
-        "pageIndex": 6,
-        "speaker": "rachel",
-        "minDosage": 2,
-        "concepts": [
-          "rainbow",
-          "red",
-          "yellow",
-          "green",
-          "blue",
-          "color"
-        ],
-        "text": {
-          "ar": "قوس قزح! أحمر، أصفر، أخضر، أزرق، كل الألوان!",
-          "en": "A rainbow! Red, yellow, green, blue — all the colors!",
-          "es": "¡Un arcoíris! Rojo, amarillo, verde, azul: ¡todos los colores!",
-          "fr": "Un arc-en-ciel ! Rouge, jaune, vert, bleu : toutes les couleurs !",
-          "he": "קשת! אדום, צהוב, ירוק, כחול — כל הצבעים!"
-        },
-        "short": {
-          "ar": "قوس قزح!",
-          "en": "Rainbow!",
-          "es": "¡Arcoíris!",
-          "fr": "Arc-en-ciel !",
-          "he": "קשת!"
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p7-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.63,
-              1.22,
-              1.81,
-              2.4,
-              2.84,
-              2.99,
-              3.28
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p7-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.32,
-              1.05,
-              1.51,
-              2.18,
-              2.78,
-              3.18,
-              3.31,
-              3.64,
-              3.97
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p7-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.6,
-              1.26,
-              2.03,
-              2.79,
-              3.55,
-              4.32,
-              4.7
-            ]
-          }
-        }
-      },
-      {
-        "id": "p7-echo",
-        "pageIndex": 6,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "rainbow",
-          "color",
-          "red",
-          "yellow",
-          "green",
-          "blue",
-          "white",
-          "black"
-        ],
-        "text": {
-          "ar": "قوس قزح بكل الألوان: أحمر وأصفر، أخضر وأزرق، أبيض وأسود.",
-          "en": "A rainbow in all the colors: red and yellow, green and blue, white and black.",
-          "es": "Un arcoíris con todos los colores: rojo y amarillo, verde y azul, blanco y negro.",
-          "fr": "Un arc-en-ciel de toutes les couleurs : rouge et jaune, vert et bleu, blanc et noir.",
-          "he": "קשת בכל הצבעים: אדום וצהוב, ירוק וכחול, לבן ושחור."
-        },
-        "audio": {
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p7-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.31,
-              0.86,
-              1.11,
-              1.42,
-              1.72,
-              2.34,
-              2.65,
-              2.96,
-              3.57,
-              4.01,
-              4.31,
-              4.81,
-              5.24,
-              5.55
-            ]
-          },
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p7-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.62,
-              1.12,
-              2.13,
-              2.73,
-              3.64,
-              4.24,
-              5.14,
-              5.64
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p7-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.57,
-              1.03,
-              1.48,
-              2.47,
-              3.02,
-              3.83,
-              4.38,
-              5.19,
-              5.73
-            ]
-          }
-        }
-      },
-      {
-        "id": "p8-narrator",
-        "pageIndex": 7,
-        "speaker": "narrator",
-        "minDosage": 4,
-        "concepts": [],
-        "text": {
-          "ar": "نعلق الرسم على الحائط. بيت {david} يبتسم.",
-          "en": "We hang the drawing on the wall. {david}'s house smiles.",
-          "es": "Colgamos el dibujo en la pared. La casa de {david} sonríe.",
-          "fr": "On accroche le dessin au mur. La maison de {david} sourit.",
-          "he": "תולים את הציור על הקיר. הבית של {david} מחייך."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p8-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.73,
-              1.08,
-              1.68,
-              2.03,
-              2.73,
-              3.25,
-              3.6,
-              4.03
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p8-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.32,
-              0.62,
-              0.87,
-              1.33,
-              1.53,
-              1.78,
-              2.18,
-              2.58,
-              2.93
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p8-narrator.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.67,
-              1.32,
-              1.78,
-              2.7,
-              3.16,
-              3.72
-            ]
-          }
-        }
-      },
-      {
-        "id": "p8-guest",
-        "pageIndex": 7,
-        "speaker": "rachel",
-        "minDosage": 2,
-        "concepts": [
-          "thank-you",
-          "goodbye"
-        ],
-        "text": {
-          "ar": "شكرا، {david}! شكرا! إلى اللقاء!",
-          "en": "Thank you, {david}! Thank you! Goodbye!",
-          "es": "¡Gracias, {david}! ¡Gracias! ¡Adiós!",
-          "fr": "Merci, {david} ! Merci ! Au revoir !",
-          "he": "תודה, {david}! תודה! להתראות!"
-        },
-        "short": {
-          "ar": "إلى اللقاء!",
-          "en": "Goodbye!",
-          "es": "¡Adiós!",
-          "fr": "Au revoir !",
-          "he": "להתראות!"
-        },
-        "audio": {
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p8-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.48,
-              0.84,
-              1.3,
-              1.67,
-              2.03
-            ]
-          },
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p8-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.83,
-              1.45,
-              2.15
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p8-guest.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.73,
-              1.33,
-              1.94,
-              2.32
-            ]
-          }
-        }
-      },
-      {
-        "id": "p8-echo",
-        "pageIndex": 7,
-        "speaker": "narrator",
-        "minDosage": 3,
-        "concepts": [
-          "goodbye",
-          "rainbow"
-        ],
-        "text": {
-          "ar": "إلى اللقاء، {rachel}! الرسم مع قوس قزح يبقى على الحائط.",
-          "en": "Goodbye, {rachel}! The drawing with the rainbow stays on the wall.",
-          "es": "¡Adiós, {rachel}! El dibujo con el arcoíris se queda en la pared.",
-          "fr": "Au revoir, {rachel} ! Le dessin avec l'arc-en-ciel reste sur le mur.",
-          "he": "להתראות, {rachel}! הציור עם הקשת נשאר על הקיר."
-        },
-        "audio": {
-          "he": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/he/p8-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.89,
-              1.31,
-              1.94,
-              2.43,
-              2.72,
-              3.14,
-              3.56,
-              3.84
-            ]
-          },
-          "en": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/en/p8-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.67,
-              0.96,
-              1.46,
-              1.71,
-              2.16,
-              2.45,
-              2.7,
-              3.15,
-              3.5,
-              3.7,
-              3.94
-            ]
-          },
-          "ar": {
-            "audio": {
-              "key": "davids-guest-3-colors/audio/mixed/ar/p8-echo.mp3",
-              "mime": "audio/mpeg"
-            },
-            "wordStarts": [
-              0.12,
-              0.51,
-              1.29,
-              1.84,
-              2.54,
-              3.09,
-              3.4,
-              3.79,
-              4.18,
-              4.65,
-              5.04
-            ]
-          }
-        }
-      }
-    ]
+    "en": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/en/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.54,
+      0.96,
+      1.13,
+      1.43,
+      1.73,
+      2.03,
+      2.21,
+      2.68,
+      3.22,
+      3.58,
+      4.0,
+      4.47,
+      4.77,
+      5.07,
+      5.31,
+      5.91,
+      6.2,
+      6.5,
+      6.92,
+      7.16,
+      7.69,
+      7.87,
+      8.35,
+      8.65,
+      8.95,
+      9.13,
+      9.54,
+      9.96,
+      10.2,
+      10.5,
+      10.86
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/es/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.56,
+      1.07,
+      1.32,
+      1.63,
+      2.14,
+      2.33,
+      2.64,
+      3.02,
+      3.71,
+      4.03,
+      4.41,
+      4.91,
+      5.17,
+      5.48,
+      5.73,
+      6.36,
+      6.55,
+      6.81,
+      7.18,
+      7.44,
+      8.07,
+      8.32,
+      8.63,
+      9.27,
+      9.45,
+      9.77,
+      10.15,
+      10.65,
+      10.9,
+      11.16,
+      11.6
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/fr/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.52,
+      1.03,
+      1.26,
+      1.66,
+      2.12,
+      2.35,
+      2.57,
+      2.97,
+      3.49,
+      3.89,
+      4.23,
+      4.52,
+      4.74,
+      4.97,
+      5.43,
+      5.71,
+      6.11,
+      6.34,
+      6.57,
+      6.97,
+      7.26,
+      7.65,
+      7.88,
+      8.11,
+      8.57,
+      8.97,
+      9.2,
+      9.42,
+      9.82,
+      10.22,
+      10.57,
+      10.79,
+      11.14
+     ]
+    }
+   }
+  },
+  {
+   "id": "davids-guest-3-colors-5",
+   "image": {
+    "key": "davids-guest-3-colors/page-05.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "Who is hiding in the drawing, behind the green tree? Aunt Sarah says: A black cat! The black cat is hiding! A little black cat hides behind the tree.",
+    "es": "¿Quién se esconde en el dibujo, detrás del árbol verde? tía Sara dice: ¡Un gato negro! ¡El gato negro se esconde! Un gatito negro se esconde detrás del árbol.",
+    "fr": "Qui se cache dans le dessin, derrière l'arbre vert ? tante Sara dit : Un chat noir ! Le chat noir se cache ! Un petit chat noir se cache derrière l'arbre.",
+    "he": "מי מתחבא בציור, מאחורי העץ הירוק? דודה שרה אומרת: חתול שחור! החתול השחור מתחבא! חתול שחור קטן מתחבא מאחורי העץ."
+   },
+   "textNikud": "מִי מִתְחַבֵּא בַּצִּיּוּר, מֵאֲחוֹרֵי הָעֵץ הַיָּרֹק? דּוֹדָה שָׂרָה אוֹמֶרֶת: חָתוּל שָׁחֹר! הֶחָתוּל הַשָּׁחֹר מִתְחַבֵּא! חָתוּל שָׁחֹר קָטָן מִתְחַבֵּא מֵאֲחוֹרֵי הָעֵץ.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/he/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.47,
+      1.08,
+      1.86,
+      2.56,
+      2.99,
+      3.77,
+      4.29,
+      4.73,
+      5.51,
+      6.03,
+      6.73,
+      7.34,
+      7.95,
+      8.73,
+      9.25,
+      9.77,
+      10.21,
+      10.82,
+      11.51
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/en/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.41,
+      0.64,
+      1.1,
+      1.33,
+      1.62,
+      2.26,
+      2.72,
+      3.01,
+      3.41,
+      3.88,
+      4.22,
+      4.63,
+      5.09,
+      5.26,
+      5.67,
+      6.07,
+      6.36,
+      6.77,
+      7.06,
+      7.29,
+      7.87,
+      8.04,
+      8.5,
+      8.91,
+      9.2,
+      9.6,
+      10.06,
+      10.35
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/es/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.61,
+      0.89,
+      1.51,
+      1.79,
+      2.07,
+      2.77,
+      3.33,
+      3.68,
+      4.16,
+      4.79,
+      5.14,
+      5.56,
+      6.12,
+      6.4,
+      6.81,
+      7.44,
+      7.72,
+      8.14,
+      8.63,
+      8.91,
+      9.67,
+      9.95,
+      10.51,
+      11.0,
+      11.28,
+      11.9,
+      12.46,
+      12.81
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/fr/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.43,
+      0.67,
+      1.1,
+      1.47,
+      1.72,
+      2.33,
+      2.94,
+      3.43,
+      3.8,
+      4.05,
+      4.48,
+      4.85,
+      5.15,
+      5.4,
+      5.64,
+      6.01,
+      6.38,
+      6.63,
+      6.87,
+      7.24,
+      7.61,
+      7.85,
+      8.28,
+      8.53,
+      8.77,
+      9.2,
+      9.57,
+      9.94,
+      10.19,
+      10.62,
+      11.23
+     ]
+    }
+   }
+  },
+  {
+   "id": "davids-guest-3-colors-6",
+   "image": {
+    "key": "davids-guest-3-colors/page-06.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "Oh no! David paints the sky green, like a tree! Aunt Sarah says: Ha ha! A green sky? What color is the sky — blue! A green sky is funny. The sky is blue!",
+    "es": "¡Ay! David pinta el cielo de verde, ¡como un árbol! tía Sara dice: ¡Ja, ja! ¿Un cielo verde? ¿De qué color es el cielo? ¡Azul! Un cielo verde es divertido. ¡El cielo es azul!",
+    "fr": "Oh là là ! David peint le ciel en vert, comme un arbre ! tante Sara dit : Ha ha ! Un ciel vert ? De quelle couleur est le ciel ? Bleu ! Un ciel vert, c'est drôle. Le ciel est bleu !",
+    "he": "אוי! דוד צובע את השמיים בירוק, כמו עץ! דודה שרה אומרת: חה חה! שמיים ירוקים? איזה צבע השמיים — כחול! שמיים ירוקים זה מצחיק. השמיים כחולים!"
+   },
+   "textNikud": "אוֹי! דָּוִד צוֹבֵעַ אֶת הַשָּׁמַיִם בְּיָרֹק, כְּמוֹ עֵץ! דּוֹדָה שָׂרָה אוֹמֶרֶת: חָה חָה! שָׁמַיִם יְרֻקִּים? אֵיזֶה צֶבַע הַשָּׁמַיִם — כָּחֹל! שָׁמַיִם יְרֻקִּים זֶה מַצְחִיק. הַשָּׁמַיִם כְּחֻלִּים!",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/he/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.64,
+      1.02,
+      1.47,
+      1.77,
+      2.36,
+      3.04,
+      3.41,
+      3.86,
+      4.31,
+      4.68,
+      5.36,
+      5.66,
+      6.11,
+      6.63,
+      7.38,
+      7.83,
+      8.2,
+      8.8,
+      8.95,
+      9.55,
+      10.07,
+      10.67,
+      10.97,
+      11.64,
+      12.24
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/en/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.38,
+      0.77,
+      1.23,
+      1.75,
+      2.08,
+      2.41,
+      3.0,
+      3.39,
+      3.58,
+      4.11,
+      4.5,
+      4.96,
+      5.48,
+      5.74,
+      6.13,
+      6.33,
+      6.79,
+      7.24,
+      7.64,
+      8.09,
+      8.36,
+      8.68,
+      9.01,
+      9.14,
+      9.66,
+      9.86,
+      10.32,
+      10.64,
+      10.91,
+      11.49,
+      11.82,
+      12.15,
+      12.41
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/es/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.49,
+      0.93,
+      1.36,
+      1.61,
+      2.04,
+      2.29,
+      2.85,
+      3.22,
+      3.47,
+      4.03,
+      4.34,
+      4.71,
+      5.21,
+      5.58,
+      5.96,
+      6.2,
+      6.64,
+      7.2,
+      7.45,
+      7.76,
+      8.19,
+      8.44,
+      8.69,
+      9.25,
+      9.74,
+      9.99,
+      10.43,
+      10.86,
+      11.11,
+      11.92,
+      12.16,
+      12.6,
+      12.85
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/fr/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.34,
+      0.56,
+      0.79,
+      1.01,
+      1.4,
+      1.78,
+      2.01,
+      2.34,
+      2.56,
+      3.0,
+      3.39,
+      3.61,
+      4.0,
+      4.23,
+      4.61,
+      4.95,
+      5.22,
+      5.45,
+      5.67,
+      5.89,
+      6.11,
+      6.33,
+      6.67,
+      7.0,
+      7.22,
+      7.44,
+      7.89,
+      8.39,
+      8.66,
+      8.88,
+      9.22,
+      9.44,
+      9.77,
+      9.99,
+      10.22,
+      10.55,
+      10.99,
+      11.33,
+      11.82,
+      12.05,
+      12.38,
+      12.66,
+      12.99
+     ]
+    }
+   }
+  },
+  {
+   "id": "davids-guest-3-colors-7",
+   "image": {
+    "key": "davids-guest-3-colors/page-07.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "Now we draw a big rainbow over the house. Aunt Sarah says: A rainbow! Red, yellow, green, blue — all the colors! A rainbow in all the colors: red and yellow, green and blue, white and black.",
+    "es": "Ahora dibujamos un gran arcoíris sobre la casa. tía Sara dice: ¡Un arcoíris! Rojo, amarillo, verde, azul: ¡todos los colores! Un arcoíris con todos los colores: rojo y amarillo, verde y azul, blanco y negro.",
+    "fr": "Maintenant, on dessine un grand arc-en-ciel au-dessus de la maison. tante Sara dit : Un arc-en-ciel ! Rouge, jaune, vert, bleu : toutes les couleurs ! Un arc-en-ciel de toutes les couleurs : rouge et jaune, vert et bleu, blanc et noir.",
+    "he": "עכשיו מציירים קשת גדולה מעל הבית. דודה שרה אומרת: קשת! אדום, צהוב, ירוק, כחול — כל הצבעים! קשת בכל הצבעים: אדום וצהוב, ירוק וכחול, לבן ושחור."
+   },
+   "textNikud": "עַכְשָׁו מְצַיְּרִים קֶשֶׁת גְּדוֹלָה מֵעַל הַבַּיִת. דּוֹדָה שָׂרָה אוֹמֶרֶת: קֶשֶׁת! אָדֹם, צָהֹב, יָרֹק, כָּחֹל — כָּל הַצְּבָעִים! קֶשֶׁת בְּכָל הַצְּבָעִים: אָדֹם וְצָהֹב, יָרֹק וְכָחֹל, לָבָן וְשָׁחֹר.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/he/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.7,
+      1.46,
+      1.87,
+      2.46,
+      2.88,
+      3.55,
+      4.05,
+      4.46,
+      5.22,
+      5.8,
+      6.47,
+      7.14,
+      7.81,
+      8.31,
+      8.48,
+      8.81,
+      9.65,
+      10.06,
+      10.48,
+      11.32,
+      11.82,
+      12.57,
+      13.07,
+      13.82,
+      14.24
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/en/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.44,
+      0.7,
+      1.09,
+      1.28,
+      1.61,
+      2.19,
+      2.58,
+      2.9,
+      3.48,
+      3.87,
+      4.32,
+      4.84,
+      5.04,
+      5.75,
+      6.2,
+      6.85,
+      7.43,
+      7.82,
+      7.95,
+      8.27,
+      8.59,
+      9.24,
+      9.44,
+      10.02,
+      10.28,
+      10.6,
+      10.92,
+      11.57,
+      11.89,
+      12.22,
+      12.86,
+      13.32,
+      13.64,
+      14.16,
+      14.61,
+      14.93
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/es/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.61,
+      1.37,
+      1.65,
+      2.07,
+      2.77,
+      3.25,
+      3.53,
+      4.09,
+      4.44,
+      4.85,
+      5.41,
+      5.69,
+      6.53,
+      7.08,
+      7.92,
+      8.54,
+      9.1,
+      9.59,
+      9.94,
+      10.7,
+      10.98,
+      11.68,
+      12.03,
+      12.51,
+      12.86,
+      13.63,
+      14.04,
+      14.25,
+      15.09,
+      15.58,
+      15.78,
+      16.34,
+      16.9,
+      17.11
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/fr/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.96,
+      1.2,
+      1.74,
+      1.98,
+      2.4,
+      3.06,
+      3.65,
+      3.89,
+      4.13,
+      4.73,
+      5.15,
+      5.51,
+      5.81,
+      6.05,
+      6.29,
+      6.95,
+      7.19,
+      7.73,
+      8.27,
+      8.75,
+      9.11,
+      9.35,
+      9.83,
+      10.12,
+      10.72,
+      10.96,
+      11.2,
+      11.86,
+      12.1,
+      12.58,
+      12.88,
+      13.48,
+      13.72,
+      14.14,
+      14.38,
+      14.92,
+      15.28,
+      15.52,
+      16.0,
+      16.42,
+      16.66
+     ]
+    }
+   }
+  },
+  {
+   "id": "davids-guest-3-colors-8",
+   "image": {
+    "key": "davids-guest-3-colors/page-08.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "en": "We hang the drawing on the wall. David's house smiles. Aunt Sarah says: Thank you, David! Thank you! Goodbye! Goodbye, Aunt Sarah! The drawing with the rainbow stays on the wall.",
+    "es": "Colgamos el dibujo en la pared. La casa de David sonríe. tía Sara dice: ¡Gracias, David! ¡Gracias! ¡Adiós! ¡Adiós, tía Sara! El dibujo con el arcoíris se queda en la pared.",
+    "fr": "On accroche le dessin au mur. La maison de David sourit. tante Sara dit : Merci, David ! Merci ! Au revoir ! Au revoir, tante Sara ! Le dessin avec l'arc-en-ciel reste sur le mur.",
+    "he": "תולים את הציור על הקיר. הבית של דוד מחייך. דודה שרה אומרת: תודה, דוד! תודה! להתראות! להתראות, דודה שרה! הציור עם הקשת נשאר על הקיר."
+   },
+   "textNikud": "תּוֹלִים אֶת הַצִּיּוּר עַל הַקִּיר. הַבַּיִת שֶׁל דָּוִד מְחַיֵּךְ. דּוֹדָה שָׂרָה אוֹמֶרֶת: תּוֹדָה, דָּוִד! תּוֹדָה! לְהִתְרָאוֹת! לְהִתְרָאוֹת, דּוֹדָה שָׂרָה! הַצִּיּוּר עִם הַקֶּשֶׁת נִשְׁאָר עַל הַקִּיר.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/he/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.65,
+      0.96,
+      1.49,
+      1.8,
+      2.4,
+      2.86,
+      3.17,
+      3.55,
+      4.23,
+      4.69,
+      5.07,
+      5.76,
+      6.37,
+      6.9,
+      7.51,
+      8.35,
+      9.18,
+      9.64,
+      10.17,
+      10.71,
+      11.01,
+      11.47,
+      11.93,
+      12.23
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/en/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.35,
+      0.69,
+      0.98,
+      1.5,
+      1.73,
+      2.01,
+      2.47,
+      2.93,
+      3.33,
+      3.91,
+      4.25,
+      4.65,
+      5.11,
+      5.51,
+      5.91,
+      6.43,
+      6.83,
+      7.23,
+      7.86,
+      8.49,
+      8.84,
+      9.35,
+      9.64,
+      10.16,
+      10.5,
+      10.79,
+      11.3,
+      11.71,
+      11.93,
+      12.22
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/es/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.76,
+      1.02,
+      1.53,
+      1.78,
+      2.04,
+      2.61,
+      2.87,
+      3.25,
+      3.51,
+      3.96,
+      4.6,
+      4.92,
+      5.3,
+      5.81,
+      6.52,
+      7.09,
+      7.79,
+      8.37,
+      8.95,
+      9.27,
+      9.78,
+      10.03,
+      10.54,
+      10.86,
+      11.12,
+      11.76,
+      12.01,
+      12.46,
+      12.72,
+      12.97
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "davids-guest-3-colors/audio/fr/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.12,
+      0.37,
+      1.01,
+      1.26,
+      1.77,
+      2.02,
+      2.47,
+      2.72,
+      3.23,
+      3.49,
+      3.93,
+      4.56,
+      5.01,
+      5.39,
+      5.71,
+      5.96,
+      6.53,
+      6.98,
+      7.23,
+      7.68,
+      7.93,
+      8.18,
+      8.69,
+      8.95,
+      9.2,
+      9.83,
+      10.28,
+      10.66,
+      10.91,
+      11.17,
+      11.68,
+      12.06,
+      12.82,
+      13.26,
+      13.58,
+      13.83
+     ]
+    }
+   }
   }
+ ],
+ "sentences": [],
+ "questions": [
+  {
+   "id": "guest3-q1",
+   "prompt": {
+    "en": "What color is the roof in the drawing?",
+    "es": "¿De qué color es el tejado en el dibujo?",
+    "fr": "De quelle couleur est le toit dans le dessin ?",
+    "he": "איזה צבע הגג בציור?"
+   },
+   "options": {
+    "en": [
+     "Red",
+     "Blue",
+     "Green"
+    ],
+    "es": [
+     "Rojo",
+     "Azul",
+     "Verde"
+    ],
+    "fr": [
+     "Rouge",
+     "Bleu",
+     "Vert"
+    ],
+    "he": [
+     "אדום",
+     "כחול",
+     "ירוק"
+    ]
+   },
+   "correctIndex": 0
+  },
+  {
+   "id": "guest3-q2",
+   "prompt": {
+    "en": "Which color do you like best?",
+    "es": "¿Qué color te gusta más?",
+    "fr": "Quelle couleur préfères-tu ?",
+    "he": "איזה צבע אתם הכי אוהבים?"
+   },
+   "options": {
+    "en": [
+     "Red",
+     "Blue",
+     "Yellow"
+    ],
+    "es": [
+     "Rojo",
+     "Azul",
+     "Amarillo"
+    ],
+    "fr": [
+     "Rouge",
+     "Bleu",
+     "Jaune"
+    ],
+    "he": [
+     "אדום",
+     "כחול",
+     "צהוב"
+    ]
+   },
+   "correctIndex": 1
+  },
+  {
+   "id": "guest3-q3",
+   "prompt": {
+    "en": "What else in your home is that color?",
+    "es": "¿Qué más hay en tu casa de ese color?",
+    "fr": "Qu'y a-t-il d'autre de cette couleur chez toi ?",
+    "he": "מה עוד בבית שלכם בצבע הזה?"
+   },
+   "options": {
+    "en": [
+     "The pillow",
+     "The door",
+     "The chair"
+    ],
+    "es": [
+     "La almohada",
+     "La puerta",
+     "La silla"
+    ],
+    "fr": [
+     "L'oreiller",
+     "La porte",
+     "La chaise"
+    ],
+    "he": [
+     "הכרית",
+     "הדלת",
+     "הכיסא"
+    ]
+   },
+   "correctIndex": 2
+  }
+ ],
+ "mixed": {
+  "topic": "colors",
+  "titles": {
+   "ar": "ما هذا اللون؟",
+   "en": "What Color?",
+   "es": "¿Qué color?",
+   "fr": "Quelle couleur ?",
+   "he": "איזה צבע?"
+  },
+  "concepts": [
+   "red",
+   "blue",
+   "green",
+   "yellow",
+   "white",
+   "black",
+   "color",
+   "rainbow"
+  ],
+  "lines": [
+   {
+    "id": "p1-narrator",
+    "pageIndex": 0,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [
+     "color"
+    ],
+    "text": {
+     "ar": "طق طق! في الصباح جاءت {sara} للزيارة، مع حقيبة مليئة بالألوان.",
+     "en": "Knock knock! In the morning, {sara} comes to visit, with a bag full of colors.",
+     "es": "¡Toc, toc! Por la mañana, {sara} viene de visita, con una bolsa llena de colores.",
+     "fr": "Toc toc ! Le matin, {sara} vient en visite, avec un sac plein de couleurs.",
+     "he": "טוק טוק! בבוקר {sara} באה לבקר, עם תיק מלא צבעים."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p1-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.55,
+       1.16,
+       1.77,
+       2.29,
+       2.72,
+       3.15,
+       3.84,
+       4.19,
+       4.62,
+       5.06
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p1-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.5,
+       0.99,
+       1.2,
+       1.47,
+       2.07,
+       2.39,
+       2.77,
+       3.15,
+       3.37,
+       3.85,
+       4.18,
+       4.34,
+       4.61,
+       4.94,
+       5.15
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p1-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.47,
+       0.99,
+       1.34,
+       2.04,
+       2.56,
+       3.17,
+       3.69,
+       4.65,
+       5.0,
+       5.61,
+       6.22
+      ]
+     }
+    }
+   },
+   {
+    "id": "p1-guest",
+    "pageIndex": 0,
+    "speaker": "sara",
+    "minDosage": 2,
+    "concepts": [
+     "hello",
+     "color"
+    ],
+    "text": {
+     "ar": "مرحبا، {david}! مرحبا! عندي ألوان!",
+     "en": "Hello, {david}! Hello! I have colors!",
+     "es": "¡Hola, {david}! ¡Hola! ¡Tengo colores!",
+     "fr": "Bonjour, {david} ! Bonjour ! J'ai des couleurs !",
+     "he": "שלום, {david}! שלום! יש לי צבעים!"
+    },
+    "short": {
+     "ar": "مرحبا!",
+     "en": "Hello!",
+     "es": "¡Hola!",
+     "fr": "Bonjour !",
+     "he": "שלום!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p1-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.84,
+       1.46,
+       2.18,
+       2.54,
+       2.9
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p1-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.76,
+       1.4,
+       2.04,
+       2.25,
+       2.68
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p1-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.88,
+       1.55,
+       2.31,
+       2.81
+      ]
+     }
+    }
+   },
+   {
+    "id": "p1-echo",
+    "pageIndex": 0,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "hello",
+     "color"
+    ],
+    "text": {
+     "ar": "تقول {sara} مرحبا وتظهر الألوان.",
+     "en": "{sara} says hello and shows the colors.",
+     "es": "{sara} dice hola y muestra los colores.",
+     "fr": "{sara} dit bonjour et montre les couleurs.",
+     "he": "{sara} אומרת שלום ומראה את הצבעים."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p1-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.59,
+       0.98,
+       1.53,
+       2.0,
+       2.54,
+       2.86
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p1-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.46,
+       0.86,
+       1.2,
+       1.6,
+       1.88,
+       2.28,
+       2.56
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p1-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.6,
+       1.15,
+       1.63,
+       2.18,
+       2.74
+      ]
+     }
+    }
+   },
+   {
+    "id": "p2-narrator",
+    "pageIndex": 1,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [],
+    "text": {
+     "ar": "نرسم بيت {david}. أولا السطح.",
+     "en": "We draw {david}'s house. First the roof.",
+     "es": "Dibujamos la casa de {david}. Primero el tejado.",
+     "fr": "On dessine la maison de {david}. D'abord le toit.",
+     "he": "מציירים את הבית של {david}. קודם הגג."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p2-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.92,
+       1.27,
+       1.8,
+       2.16,
+       2.78,
+       3.31
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p2-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.38,
+       0.78,
+       1.31,
+       1.9,
+       2.36,
+       2.69
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p2-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.73,
+       1.24,
+       2.05,
+       2.66
+      ]
+     }
+    }
+   },
+   {
+    "id": "p2-guest",
+    "pageIndex": 1,
+    "speaker": "sara",
+    "minDosage": 2,
+    "concepts": [
+     "red",
+     "color"
+    ],
+    "text": {
+     "ar": "السطح أحمر! يا له من لون جميل، أحمر!",
+     "en": "The roof is red! What a pretty color — red!",
+     "es": "¡El tejado es rojo! Qué color tan bonito: ¡rojo!",
+     "fr": "Le toit est rouge ! Quelle belle couleur : rouge !",
+     "he": "הגג אדום! איזה צבע יפה — אדום!"
+    },
+    "short": {
+     "ar": "أحمر!",
+     "en": "Red!",
+     "es": "¡Rojo!",
+     "fr": "Rouge !",
+     "he": "אדום!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p2-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.57,
+       1.3,
+       1.84,
+       2.3,
+       2.75,
+       2.93
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p2-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.44,
+       0.83,
+       1.09,
+       1.54,
+       1.92,
+       2.11,
+       2.63,
+       3.08,
+       3.21
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p2-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.79,
+       1.55,
+       1.93,
+       2.31,
+       2.69,
+       3.16,
+       3.92
+      ]
+     }
+    }
+   },
+   {
+    "id": "p2-echo",
+    "pageIndex": 1,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "red"
+    ],
+    "text": {
+     "ar": "سطح أحمر على بيت {david}.",
+     "en": "A red roof on {david}'s house.",
+     "es": "Un tejado rojo en la casa de {david}.",
+     "fr": "Un toit rouge sur la maison de {david}.",
+     "he": "גג אדום על הבית של {david}."
+    },
+    "audio": {
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p2-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.59,
+       1.16,
+       1.63,
+       2.1
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p2-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.32,
+       0.65,
+       1.06,
+       1.32,
+       1.86
+      ]
+     },
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p2-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.53,
+       1.13,
+       1.54,
+       2.15,
+       2.55
+      ]
+     }
+    }
+   },
+   {
+    "id": "p3-narrator",
+    "pageIndex": 2,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [],
+    "text": {
+     "ar": "الآن نرسم السماء وشجرة كبيرة بجانب البيت.",
+     "en": "Now we draw the sky and a big tree next to the house.",
+     "es": "Ahora dibujamos el cielo y un árbol grande junto a la casa.",
+     "fr": "Maintenant, on dessine le ciel et un grand arbre à côté de la maison.",
+     "he": "עכשיו מציירים שמיים ועץ גדול ליד הבית."
+    },
+    "audio": {
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p3-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.44,
+       0.7,
+       1.09,
+       1.41,
+       1.73,
+       2.05,
+       2.25,
+       2.57,
+       2.96,
+       3.34,
+       3.6,
+       3.92
+      ]
+     },
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p3-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.83,
+       1.73,
+       2.44,
+       2.94,
+       3.55,
+       4.05
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p3-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.68,
+       1.24,
+       1.98,
+       2.63,
+       3.28,
+       3.93
+      ]
+     }
+    }
+   },
+   {
+    "id": "p3-guest",
+    "pageIndex": 2,
+    "speaker": "sara",
+    "minDosage": 2,
+    "concepts": [
+     "blue",
+     "green"
+    ],
+    "text": {
+     "ar": "السماء زرقاء، والشجرة خضراء!",
+     "en": "The sky is blue, and the tree is green!",
+     "es": "¡El cielo es azul y el árbol es verde!",
+     "fr": "Le ciel est bleu et l'arbre est vert !",
+     "he": "השמיים כחולים, והעץ ירוק!"
+    },
+    "short": {
+     "ar": "أزرق!",
+     "en": "Blue!",
+     "es": "¡Azul!",
+     "fr": "Bleu !",
+     "he": "כחול!"
+    },
+    "audio": {
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p3-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.42,
+       0.73,
+       0.97,
+       1.45,
+       1.76,
+       2.06,
+       2.43,
+       2.67
+      ]
+     },
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p3-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.85,
+       1.76,
+       2.31
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p3-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.86,
+       1.69,
+       2.52
+      ]
+     }
+    }
+   },
+   {
+    "id": "p3-echo",
+    "pageIndex": 2,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "blue",
+     "green",
+     "color"
+    ],
+    "text": {
+     "ar": "سماء زرقاء وشجرة خضراء، يا لها من ألوان جميلة!",
+     "en": "A blue sky and a green tree — what pretty colors!",
+     "es": "Un cielo azul y un árbol verde: ¡qué colores tan bonitos!",
+     "fr": "Un ciel bleu et un arbre vert : quelles belles couleurs !",
+     "he": "שמיים כחולים ועץ ירוק — איזה צבעים יפים!"
+    },
+    "audio": {
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p3-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.3,
+       0.66,
+       0.96,
+       1.26,
+       1.44,
+       1.87,
+       2.23,
+       2.35,
+       2.71,
+       3.19
+      ]
+     },
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p3-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.76,
+       1.49,
+       1.95,
+       2.49,
+       2.68,
+       3.22,
+       3.86
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p3-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.73,
+       1.45,
+       2.17,
+       3.09,
+       3.5,
+       4.01,
+       4.42,
+       5.14
+      ]
+     }
+    }
+   },
+   {
+    "id": "p4-narrator",
+    "pageIndex": 3,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [],
+    "text": {
+     "ar": "يرسم {david} شمسا كبيرة وغيمة صغيرة.",
+     "en": "{david} draws a big sun and a little cloud.",
+     "es": "{david} dibuja un sol grande y una nube pequeña.",
+     "fr": "{david} dessine un grand soleil et un petit nuage.",
+     "he": "{david} מצייר שמש גדולה וענן קטן."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p4-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.62,
+       1.31,
+       1.81,
+       2.5,
+       3.1
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p4-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.59,
+       1.06,
+       1.26,
+       1.6,
+       1.93,
+       2.27,
+       2.47,
+       3.01
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p4-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.78,
+       1.44,
+       2.1,
+       2.87,
+       3.65
+      ]
+     }
+    }
+   },
+   {
+    "id": "p4-guest",
+    "pageIndex": 3,
+    "speaker": "sara",
+    "minDosage": 2,
+    "concepts": [
+     "yellow",
+     "white"
+    ],
+    "text": {
+     "ar": "الشمس صفراء، والغيمة بيضاء!",
+     "en": "The sun is yellow, and the cloud is white!",
+     "es": "¡El sol es amarillo y la nube es blanca!",
+     "fr": "Le soleil est jaune et le nuage est blanc !",
+     "he": "השמש צהובה, והענן לבן!"
+    },
+    "short": {
+     "ar": "أصفر!",
+     "en": "Yellow!",
+     "es": "¡Amarillo!",
+     "fr": "Jaune !",
+     "he": "צהוב!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p4-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.8,
+       1.81,
+       2.6
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p4-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.44,
+       0.77,
+       1.03,
+       1.67,
+       2,
+       2.32,
+       2.77,
+       3.03
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p4-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.8,
+       1.68,
+       2.56
+      ]
+     }
+    }
+   },
+   {
+    "id": "p4-echo",
+    "pageIndex": 3,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "yellow",
+     "white",
+     "blue"
+    ],
+    "text": {
+     "ar": "شمس صفراء وغيمة بيضاء في السماء الزرقاء.",
+     "en": "A yellow sun and a white cloud in the blue sky.",
+     "es": "Un sol amarillo y una nube blanca en el cielo azul.",
+     "fr": "Un soleil jaune et un nuage blanc dans le ciel bleu.",
+     "he": "שמש צהובה וענן לבן בשמיים הכחולים."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p4-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.65,
+       1.4,
+       2.04,
+       2.57,
+       3.42
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p4-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.63,
+       1.33,
+       2.04,
+       2.75,
+       3.16,
+       3.97
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p4-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.32,
+       0.84,
+       1.17,
+       1.5,
+       1.7,
+       2.16,
+       2.61,
+       2.88,
+       3.21,
+       3.6
+      ]
+     }
+    }
+   },
+   {
+    "id": "p5-narrator",
+    "pageIndex": 4,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [
+     "green"
+    ],
+    "text": {
+     "ar": "من يختبئ في الرسم، خلف الشجرة الخضراء؟",
+     "en": "Who is hiding in the drawing, behind the green tree?",
+     "es": "¿Quién se esconde en el dibujo, detrás del árbol verde?",
+     "fr": "Qui se cache dans le dessin, derrière l'arbre vert ?",
+     "he": "מי מתחבא בציור, מאחורי העץ הירוק?"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p5-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.47,
+       1.08,
+       1.87,
+       2.57,
+       3.01
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p5-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.38,
+       0.59,
+       1.01,
+       1.22,
+       1.48,
+       2.06,
+       2.48,
+       2.74,
+       3.11
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p5-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.43,
+       0.97,
+       1.28,
+       1.98,
+       2.37,
+       2.99
+      ]
+     }
+    }
+   },
+   {
+    "id": "p5-guest",
+    "pageIndex": 4,
+    "speaker": "sara",
+    "minDosage": 2,
+    "concepts": [
+     "black"
+    ],
+    "text": {
+     "ar": "قطة سوداء! القطة السوداء تختبئ!",
+     "en": "A black cat! The black cat is hiding!",
+     "es": "¡Un gato negro! ¡El gato negro se esconde!",
+     "fr": "Un chat noir ! Le chat noir se cache !",
+     "he": "חתול שחור! החתול השחור מתחבא!"
+    },
+    "short": {
+     "ar": "أسود!",
+     "en": "Black!",
+     "es": "¡Negro!",
+     "fr": "Noir !",
+     "he": "שחור!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p5-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.67,
+       1.39,
+       2.03,
+       2.66
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p5-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.3,
+       0.73,
+       1.15,
+       1.46,
+       1.88,
+       2.19,
+       2.43
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p5-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.55,
+       1.33,
+       1.93,
+       2.71
+      ]
+     }
+    }
+   },
+   {
+    "id": "p5-echo",
+    "pageIndex": 4,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "black"
+    ],
+    "text": {
+     "ar": "قطة سوداء صغيرة تختبئ خلف الشجرة.",
+     "en": "A little black cat hides behind the tree.",
+     "es": "Un gatito negro se esconde detrás del árbol.",
+     "fr": "Un petit chat noir se cache derrière l'arbre.",
+     "he": "חתול שחור קטן מתחבא מאחורי העץ."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p5-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.68,
+       1.24,
+       1.7,
+       2.35,
+       3.1
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p5-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.28,
+       0.71,
+       1.09,
+       1.36,
+       1.73,
+       2.16,
+       2.43
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p5-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.64,
+       1.38,
+       2.11,
+       2.84,
+       3.37
+      ]
+     }
+    }
+   },
+   {
+    "id": "p6-narrator",
+    "pageIndex": 5,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [
+     "green"
+    ],
+    "text": {
+     "ar": "يا للعجب! يلون {david} السماء بالأخضر، مثل شجرة!",
+     "en": "Oh no! {david} paints the sky green, like a tree!",
+     "es": "¡Ay! {david} pinta el cielo de verde, ¡como un árbol!",
+     "fr": "Oh là là ! {david} peint le ciel en vert, comme un arbre !",
+     "he": "אוי! {david} צובע את השמיים בירוק, כמו עץ!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p6-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.73,
+       1.17,
+       1.7,
+       2.05,
+       2.75,
+       3.54,
+       3.98
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p6-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.36,
+       0.72,
+       1.14,
+       1.63,
+       1.93,
+       2.23,
+       2.77,
+       3.13,
+       3.31
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p6-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.45,
+       1.18,
+       1.67,
+       2.16,
+       2.81,
+       3.71,
+       4.12
+      ]
+     }
+    }
+   },
+   {
+    "id": "p6-guest",
+    "pageIndex": 5,
+    "speaker": "sara",
+    "minDosage": 2,
+    "concepts": [
+     "green",
+     "color",
+     "blue"
+    ],
+    "text": {
+     "ar": "ها ها! سماء خضراء؟ ما لون السماء؟ أزرق!",
+     "en": "Ha ha! A green sky? What color is the sky — blue!",
+     "es": "¡Ja, ja! ¿Un cielo verde? ¿De qué color es el cielo? ¡Azul!",
+     "fr": "Ha ha ! Un ciel vert ? De quelle couleur est le ciel ? Bleu !",
+     "he": "חה חה! שמיים ירוקים? איזה צבע השמיים — כחול!"
+    },
+    "short": {
+     "ar": "أزرق!",
+     "en": "Blue!",
+     "es": "¡Azul!",
+     "fr": "Bleu !",
+     "he": "כחול!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p6-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.48,
+       1.02,
+       1.65,
+       2.55,
+       3.1,
+       3.55,
+       4.27,
+       4.45
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p6-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.49,
+       1.04,
+       1.59,
+       2.42,
+       2.79,
+       3.25,
+       4.17
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p6-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.41,
+       0.85,
+       1.07,
+       1.59,
+       2.1,
+       2.54,
+       3.05,
+       3.35,
+       3.71,
+       4.08,
+       4.23
+      ]
+     }
+    }
+   },
+   {
+    "id": "p6-echo",
+    "pageIndex": 5,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "green",
+     "blue"
+    ],
+    "text": {
+     "ar": "السماء الخضراء مضحكة. السماء زرقاء!",
+     "en": "A green sky is funny. The sky is blue!",
+     "es": "Un cielo verde es divertido. ¡El cielo es azul!",
+     "fr": "Un ciel vert, c'est drôle. Le ciel est bleu !",
+     "he": "שמיים ירוקים זה מצחיק. השמיים כחולים!"
+    },
+    "audio": {
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p6-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.32,
+       0.78,
+       1.12,
+       1.38,
+       1.98,
+       2.31,
+       2.64,
+       2.91
+      ]
+     },
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p6-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.69,
+       1.33,
+       1.66,
+       2.38,
+       3.03
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p6-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.98,
+       1.94,
+       2.9,
+       3.76
+      ]
+     }
+    }
+   },
+   {
+    "id": "p7-narrator",
+    "pageIndex": 6,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [
+     "rainbow"
+    ],
+    "text": {
+     "ar": "الآن نرسم قوس قزح كبيرا فوق البيت.",
+     "en": "Now we draw a big rainbow over the house.",
+     "es": "Ahora dibujamos un gran arcoíris sobre la casa.",
+     "fr": "Maintenant, on dessine un grand arc-en-ciel au-dessus de la maison.",
+     "he": "עכשיו מציירים קשת גדולה מעל הבית."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p7-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.72,
+       1.5,
+       1.93,
+       2.54,
+       2.97
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p7-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.74,
+       1.36,
+       1.87,
+       2.39,
+       3.11,
+       3.62
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p7-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.42,
+       0.66,
+       1.03,
+       1.21,
+       1.51,
+       2.05,
+       2.41,
+       2.72
+      ]
+     }
+    }
+   },
+   {
+    "id": "p7-guest",
+    "pageIndex": 6,
+    "speaker": "sara",
+    "minDosage": 2,
+    "concepts": [
+     "rainbow",
+     "red",
+     "yellow",
+     "green",
+     "blue",
+     "color"
+    ],
+    "text": {
+     "ar": "قوس قزح! أحمر، أصفر، أخضر، أزرق، كل الألوان!",
+     "en": "A rainbow! Red, yellow, green, blue — all the colors!",
+     "es": "¡Un arcoíris! Rojo, amarillo, verde, azul: ¡todos los colores!",
+     "fr": "Un arc-en-ciel ! Rouge, jaune, vert, bleu : toutes les couleurs !",
+     "he": "קשת! אדום, צהוב, ירוק, כחול — כל הצבעים!"
+    },
+    "short": {
+     "ar": "قوس قزح!",
+     "en": "Rainbow!",
+     "es": "¡Arcoíris!",
+     "fr": "Arc-en-ciel !",
+     "he": "קשת!"
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p7-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.63,
+       1.22,
+       1.81,
+       2.4,
+       2.84,
+       2.99,
+       3.28
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p7-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.32,
+       1.05,
+       1.51,
+       2.18,
+       2.78,
+       3.18,
+       3.31,
+       3.64,
+       3.97
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p7-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.6,
+       1.26,
+       2.03,
+       2.79,
+       3.55,
+       4.32,
+       4.7
+      ]
+     }
+    }
+   },
+   {
+    "id": "p7-echo",
+    "pageIndex": 6,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "rainbow",
+     "color",
+     "red",
+     "yellow",
+     "green",
+     "blue",
+     "white",
+     "black"
+    ],
+    "text": {
+     "ar": "قوس قزح بكل الألوان: أحمر وأصفر، أخضر وأزرق، أبيض وأسود.",
+     "en": "A rainbow in all the colors: red and yellow, green and blue, white and black.",
+     "es": "Un arcoíris con todos los colores: rojo y amarillo, verde y azul, blanco y negro.",
+     "fr": "Un arc-en-ciel de toutes les couleurs : rouge et jaune, vert et bleu, blanc et noir.",
+     "he": "קשת בכל הצבעים: אדום וצהוב, ירוק וכחול, לבן ושחור."
+    },
+    "audio": {
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p7-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.31,
+       0.86,
+       1.11,
+       1.42,
+       1.72,
+       2.34,
+       2.65,
+       2.96,
+       3.57,
+       4.01,
+       4.31,
+       4.81,
+       5.24,
+       5.55
+      ]
+     },
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p7-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.62,
+       1.12,
+       2.13,
+       2.73,
+       3.64,
+       4.24,
+       5.14,
+       5.64
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p7-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.57,
+       1.03,
+       1.48,
+       2.47,
+       3.02,
+       3.83,
+       4.38,
+       5.19,
+       5.73
+      ]
+     }
+    }
+   },
+   {
+    "id": "p8-narrator",
+    "pageIndex": 7,
+    "speaker": "narrator",
+    "minDosage": 4,
+    "concepts": [],
+    "text": {
+     "ar": "نعلق الرسم على الحائط. بيت {david} يبتسم.",
+     "en": "We hang the drawing on the wall. {david}'s house smiles.",
+     "es": "Colgamos el dibujo en la pared. La casa de {david} sonríe.",
+     "fr": "On accroche le dessin au mur. La maison de {david} sourit.",
+     "he": "תולים את הציור על הקיר. הבית של {david} מחייך."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p8-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.73,
+       1.08,
+       1.68,
+       2.03,
+       2.73,
+       3.25,
+       3.6,
+       4.03
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p8-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.32,
+       0.62,
+       0.87,
+       1.33,
+       1.53,
+       1.78,
+       2.18,
+       2.58,
+       2.93
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p8-narrator.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.67,
+       1.32,
+       1.78,
+       2.7,
+       3.16,
+       3.72
+      ]
+     }
+    }
+   },
+   {
+    "id": "p8-guest",
+    "pageIndex": 7,
+    "speaker": "sara",
+    "minDosage": 2,
+    "concepts": [
+     "thank-you",
+     "goodbye"
+    ],
+    "text": {
+     "ar": "شكرا، {david}! شكرا! إلى اللقاء!",
+     "en": "Thank you, {david}! Thank you! Goodbye!",
+     "es": "¡Gracias, {david}! ¡Gracias! ¡Adiós!",
+     "fr": "Merci, {david} ! Merci ! Au revoir !",
+     "he": "תודה, {david}! תודה! להתראות!"
+    },
+    "short": {
+     "ar": "إلى اللقاء!",
+     "en": "Goodbye!",
+     "es": "¡Adiós!",
+     "fr": "Au revoir !",
+     "he": "להתראות!"
+    },
+    "audio": {
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p8-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.48,
+       0.84,
+       1.3,
+       1.67,
+       2.03
+      ]
+     },
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p8-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.83,
+       1.45,
+       2.15
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p8-guest.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.73,
+       1.33,
+       1.94,
+       2.32
+      ]
+     }
+    }
+   },
+   {
+    "id": "p8-echo",
+    "pageIndex": 7,
+    "speaker": "narrator",
+    "minDosage": 3,
+    "concepts": [
+     "goodbye",
+     "rainbow"
+    ],
+    "text": {
+     "ar": "إلى اللقاء، {sara}! الرسم مع قوس قزح يبقى على الحائط.",
+     "en": "Goodbye, {sara}! The drawing with the rainbow stays on the wall.",
+     "es": "¡Adiós, {sara}! El dibujo con el arcoíris se queda en la pared.",
+     "fr": "Au revoir, {sara} ! Le dessin avec l'arc-en-ciel reste sur le mur.",
+     "he": "להתראות, {sara}! הציור עם הקשת נשאר על הקיר."
+    },
+    "audio": {
+     "he": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/he/p8-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.93,
+       1.37,
+       1.88,
+       2.4,
+       2.69,
+       3.13,
+       3.57,
+       3.87
+      ]
+     },
+     "en": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/en/p8-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.68,
+       0.98,
+       1.43,
+       1.69,
+       2.14,
+       2.45,
+       2.7,
+       3.15,
+       3.51,
+       3.71,
+       3.96
+      ]
+     },
+     "ar": {
+      "audio": {
+       "key": "davids-guest-3-colors/audio/mixed/ar/p8-echo.mp3",
+       "mime": "audio/mpeg"
+      },
+      "wordStarts": [
+       0.12,
+       0.52,
+       1.32,
+       1.88,
+       2.52,
+       3.08,
+       3.4,
+       3.8,
+       4.2,
+       4.68,
+       5.08
+      ]
+     }
+    }
+   }
+  ]
+ }
 }
