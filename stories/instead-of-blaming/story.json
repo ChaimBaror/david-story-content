@@ -1,0 +1,1184 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": 1,
+ "id": "instead-of-blaming",
+ "slug": "instead-of-blaming",
+ "status": "approved",
+ "publishedAt": "2026-12-31",
+ "updatedAt": "2026-12-31T15:37:04.000Z",
+ "featured": false,
+ "availableLanguages": [
+  "he",
+  "en",
+  "es",
+  "fr"
+ ],
+ "level": "A1",
+ "audience": "kids",
+ "ageGroup": "3-5",
+ "minutes": 3,
+ "topics": [
+  "ערכים",
+  "חברות"
+ ],
+ "values": [
+  "הבנה",
+  "סליחה",
+  "חברות"
+ ],
+ "tags": [
+  "דייל קארנגי",
+  "הבנה"
+ ],
+ "titles": {
+  "he": "במקום להאשים",
+  "en": "Instead of Blaming",
+  "es": "En lugar de culpar",
+  "fr": "Au lieu d'accuser"
+ },
+ "summaries": {
+  "he": "מיץ נשפך על הציור של יעל והיא מאשימה את בת־דודתה נועה. דוד מלמד: במקום להאשים — שואלים, מבינים, ומתקנים יחד.",
+  "en": "Juice spills on Yael's drawing and she blames her cousin Noa. Uncle David teaches: instead of blaming — ask, understand, and fix it together.",
+  "es": "El jugo se derrama sobre el dibujo de Yael y ella culpa a su prima Noa. El tío David enseña: en lugar de culpar, preguntamos, entendemos y lo arreglamos juntas.",
+  "fr": "Du jus se renverse sur le dessin de Yaël et elle accuse sa cousine Noa. L'oncle David enseigne : au lieu d'accuser, on demande, on comprend, et on répare ensemble."
+ },
+ "credits": {
+  "author": "סיפור מקורי של סיפורי דוד",
+  "illustrator": "סיפורי דוד",
+  "source": "סיפור מקורי של סיפורי דוד בהשראת עקרון ההבנה במקום ביקורת של דייל קארנגי"
+ },
+ "cover": {
+  "key": "instead-of-blaming/cover.svg",
+  "mime": "image/svg+xml"
+ },
+ "pages": [
+  {
+   "id": "blame-1",
+   "image": {
+    "key": "instead-of-blaming/page-01.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "אחר הצהרים ישבו יעל ונועה ליד השלחן של דוד דוד וצירו. יעל צירה בית ועץ גדול. תראי, נועה! כמעט סימתי!",
+    "en": "In the afternoon, Yael and Noa sat at Uncle David's table and drew pictures. Yael drew a house and a big tree. Look, Noa! I am almost finished!",
+    "es": "Por la tarde, Yael y Noa se sentaron a la mesa del tío David y dibujaron. Yael dibujó una casa y un árbol grande. ¡Mira, Noa! ¡Ya casi termino!",
+    "fr": "L'après-midi, Yaël et Noa étaient assises à la table de l'oncle David et dessinaient. Yaël a dessiné une maison et un grand arbre. Regarde, Noa ! J'ai presque fini !"
+   },
+   "textNikud": "אַחַר הַצָּהֳרַיִם יָשְׁבוּ יָעֵל וְנוֹעָה לְיַד הַשֻּׁלְחָן שֶׁל דּוֹד דָּוִד וְצִיְּרוּ. יָעֵל צִיְּרָה בַּיִת וְעֵץ גָּדוֹל. תִּרְאִי, נוֹעָה! כִּמְעַט סִיַּמְתִּי!",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "instead-of-blaming/audio/he/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.43,
+      1.22,
+      1.75,
+      2.08,
+      2.61,
+      2.94,
+      3.67,
+      3.94,
+      4.27,
+      4.66,
+      5.59,
+      5.92,
+      6.45,
+      6.85,
+      7.18,
+      7.9,
+      8.5,
+      9.16,
+      9.69
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "instead-of-blaming/audio/en/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.28,
+      0.55,
+      1.46,
+      1.82,
+      2.09,
+      2.36,
+      2.63,
+      2.81,
+      3.27,
+      3.9,
+      4.35,
+      4.62,
+      4.99,
+      6.07,
+      6.43,
+      6.79,
+      6.98,
+      7.43,
+      7.7,
+      7.88,
+      8.15,
+      8.88,
+      9.33,
+      9.96,
+      10.14,
+      10.32,
+      10.87
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "instead-of-blaming/audio/es/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.43,
+      0.65,
+      1.31,
+      1.75,
+      1.97,
+      2.3,
+      2.53,
+      3.41,
+      3.63,
+      3.85,
+      4.29,
+      4.62,
+      4.95,
+      5.5,
+      5.72,
+      7.16,
+      7.6,
+      8.26,
+      8.59,
+      9.03,
+      9.25,
+      9.47,
+      10.02,
+      11.12,
+      11.79,
+      12.56,
+      12.89,
+      13.33
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "instead-of-blaming/audio/fr/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      1.07,
+      1.36,
+      1.51,
+      1.73,
+      2.25,
+      2.77,
+      2.92,
+      3.07,
+      3.44,
+      3.59,
+      4.11,
+      4.48,
+      4.63,
+      5.75,
+      6.04,
+      6.19,
+      6.71,
+      6.93,
+      7.38,
+      7.53,
+      7.68,
+      8.05,
+      8.72,
+      9.31,
+      9.53,
+      9.91,
+      10.2,
+      10.72,
+      11.02
+     ]
+    }
+   }
+  },
+  {
+   "id": "blame-2",
+   "image": {
+    "key": "instead-of-blaming/page-02.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "נועה הביאה מגש עם שתי כוסות מיץ. פתאום כוס אחת התהפכה, והמיץ נשפך על הציור של יעל!",
+    "en": "Noa brought a tray with two cups of juice. Suddenly one cup tipped over, and the juice spilled on Yael's drawing!",
+    "es": "Noa trajo una bandeja con dos vasos de jugo. De pronto un vaso se volcó, ¡y el jugo se derramó sobre el dibujo de Yael!",
+    "fr": "Noa a apporté un plateau avec deux verres de jus. Soudain, un verre s'est renversé, et le jus s'est répandu sur le dessin de Yaël !"
+   },
+   "textNikud": "נוֹעָה הֵבִיאָה מַגָּשׁ עִם שְׁתֵּי כּוֹסוֹת מִיץ. פִּתְאוֹם כּוֹס אַחַת הִתְהַפְּכָה, וְהַמִּיץ נִשְׁפַּךְ עַל הַצִּיּוּר שֶׁל יָעֵל!",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "instead-of-blaming/audio/he/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.46,
+      0.93,
+      1.35,
+      1.53,
+      1.94,
+      2.42,
+      2.89,
+      3.43,
+      3.73,
+      4.02,
+      4.8,
+      5.33,
+      5.93,
+      6.1,
+      6.7,
+      6.94
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "instead-of-blaming/audio/en/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.33,
+      0.87,
+      1.03,
+      1.34,
+      1.65,
+      1.88,
+      2.19,
+      2.35,
+      3.04,
+      3.66,
+      3.89,
+      4.13,
+      4.59,
+      4.98,
+      5.21,
+      5.44,
+      5.83,
+      6.37,
+      6.53,
+      6.99
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "instead-of-blaming/audio/es/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.39,
+      0.88,
+      1.17,
+      1.86,
+      2.15,
+      2.44,
+      2.93,
+      3.13,
+      3.91,
+      4.1,
+      4.69,
+      4.88,
+      5.27,
+      5.47,
+      6.06,
+      6.25,
+      6.45,
+      6.84,
+      7.03,
+      7.72,
+      8.2,
+      8.4,
+      8.99,
+      9.18
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "instead-of-blaming/audio/fr/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.33,
+      0.48,
+      1.01,
+      1.16,
+      1.69,
+      1.99,
+      2.29,
+      2.74,
+      2.89,
+      3.42,
+      4.03,
+      4.18,
+      4.55,
+      4.93,
+      5.61,
+      5.76,
+      5.91,
+      6.14,
+      6.52,
+      7.05,
+      7.27,
+      7.42,
+      7.88,
+      8.03,
+      8.33
+     ]
+    }
+   }
+  },
+  {
+   "id": "blame-3",
+   "image": {
+    "key": "instead-of-blaming/page-03.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "נועה! הרסת לי את הציור! העינים של נועה התמלאו בדמעות.",
+    "en": "Noa! You ruined my drawing! Noa's eyes filled with tears.",
+    "es": "¡Noa! ¡Arruinaste mi dibujo! Los ojos de Noa se llenaron de lágrimas.",
+    "fr": "Noa ! Tu as abîmé mon dessin ! Les yeux de Noa se sont remplis de larmes."
+   },
+   "textNikud": "נוֹעָה! הָרַסְתְּ לִי אֶת הַצִּיּוּר! הָעֵינַיִם שֶׁל נוֹעָה הִתְמַלְּאוּ בִּדְמָעוֹת.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "instead-of-blaming/audio/he/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.72,
+      1.28,
+      1.46,
+      1.65,
+      2.52,
+      3.14,
+      3.39,
+      3.76,
+      4.5
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "instead-of-blaming/audio/en/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.73,
+      1.01,
+      1.55,
+      1.73,
+      2.73,
+      3.18,
+      3.54,
+      4.08,
+      4.45
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "instead-of-blaming/audio/es/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.79,
+      1.74,
+      1.91,
+      2.77,
+      3.03,
+      3.37,
+      3.55,
+      3.8,
+      3.98,
+      4.67,
+      4.84
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "instead-of-blaming/audio/fr/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.39,
+      0.87,
+      1.07,
+      1.26,
+      1.74,
+      2.03,
+      2.61,
+      3.1,
+      3.39,
+      3.78,
+      3.97,
+      4.26,
+      4.45,
+      4.84,
+      5.52,
+      5.71
+     ]
+    }
+   }
+  },
+  {
+   "id": "blame-4",
+   "image": {
+    "key": "instead-of-blaming/page-04.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "דוד דוד כרע ליד הבנות ואמר בשקט: רגע, יעל. במקום להאשים, קדם שואלים: מה קרה?",
+    "en": "Uncle David knelt beside the girls and said quietly: Wait, Yael. Instead of blaming, first we ask: what happened?",
+    "es": "El tío David se arrodilló junto a las niñas y dijo en voz baja: Espera, Yael. En lugar de culpar, primero preguntamos: ¿qué pasó?",
+    "fr": "L'oncle David s'est agenouillé près des filles et a dit doucement : Attends, Yaël. Au lieu d'accuser, on demande d'abord : que s'est-il passé ?"
+   },
+   "textNikud": "דּוֹד דָּוִד כָּרַע לְיַד הַבָּנוֹת וְאָמַר בְּשֶׁקֶט: רֶגַע, יָעֵל. בִּמְקוֹם לְהַאֲשִׁים, קֹדֶם שׁוֹאֲלִים: מַה קָרָה?",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "instead-of-blaming/audio/he/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.44,
+      0.85,
+      1.26,
+      1.61,
+      2.22,
+      2.7,
+      3.59,
+      4.0,
+      4.62,
+      5.24,
+      6.06,
+      6.4,
+      7.36,
+      7.57
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "instead-of-blaming/audio/en/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.49,
+      0.88,
+      1.26,
+      1.73,
+      1.96,
+      2.35,
+      2.58,
+      2.89,
+      3.75,
+      4.13,
+      4.76,
+      5.3,
+      5.45,
+      6.07,
+      6.46,
+      6.62,
+      7.16,
+      7.47
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "instead-of-blaming/audio/es/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.24,
+      0.46,
+      0.82,
+      0.96,
+      1.61,
+      1.97,
+      2.11,
+      2.33,
+      2.69,
+      2.83,
+      3.12,
+      3.26,
+      3.48,
+      4.06,
+      4.56,
+      5.14,
+      5.28,
+      5.64,
+      5.78,
+      6.29,
+      6.79,
+      7.87,
+      8.16
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "instead-of-blaming/audio/fr/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.52,
+      0.82,
+      1.12,
+      1.72,
+      1.96,
+      2.14,
+      2.5,
+      2.62,
+      2.74,
+      2.92,
+      3.46,
+      3.76,
+      4.24,
+      4.72,
+      4.84,
+      5.08,
+      5.68,
+      5.8,
+      6.22,
+      6.64,
+      6.94,
+      7.12,
+      7.6,
+      7.9
+     ]
+    }
+   }
+  },
+  {
+   "id": "blame-5",
+   "image": {
+    "key": "instead-of-blaming/page-05.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "נועה, מה קרה? המגש היה כבד, והכוס החליקה. נסיתי לתפס אותה, אבל לא הצלחתי.",
+    "en": "Noa, what happened? The tray was heavy, and the cup slipped. I tried to catch it, but I couldn't.",
+    "es": "Noa, ¿qué pasó? La bandeja era pesada y el vaso se resbaló. Intenté agarrarlo, pero no pude.",
+    "fr": "Noa, que s'est-il passé ? Le plateau était lourd, et le verre a glissé. J'ai essayé de l'attraper, mais je n'ai pas réussi."
+   },
+   "textNikud": "נוֹעָה, מַה קָרָה? הַמַּגָּשׁ הָיָה כָּבֵד, וְהַכּוֹס הֶחֱלִיקָה. נִסִּיתִי לִתְפֹּס אוֹתָהּ, אֲבָל לֹא הִצְלַחְתִּי.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "instead-of-blaming/audio/he/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.43,
+      0.58,
+      1.0,
+      1.48,
+      1.72,
+      2.05,
+      2.48,
+      3.14,
+      3.57,
+      3.95,
+      4.33,
+      4.57,
+      4.71
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "instead-of-blaming/audio/en/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.33,
+      0.56,
+      1.24,
+      1.41,
+      1.64,
+      1.81,
+      2.16,
+      2.33,
+      2.5,
+      2.67,
+      3.3,
+      3.41,
+      3.7,
+      3.81,
+      4.1,
+      4.27,
+      4.44,
+      4.56
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "instead-of-blaming/audio/es/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.43,
+      0.76,
+      1.42,
+      1.59,
+      2.17,
+      2.42,
+      2.91,
+      3.08,
+      3.24,
+      3.57,
+      3.74,
+      4.65,
+      5.23,
+      6.05,
+      6.38,
+      6.55
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "instead-of-blaming/audio/fr/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.32,
+      0.49,
+      0.93,
+      1.21,
+      1.48,
+      1.6,
+      1.98,
+      2.26,
+      2.59,
+      2.7,
+      2.81,
+      3.09,
+      3.2,
+      3.75,
+      3.98,
+      4.31,
+      4.42,
+      5.03,
+      5.25,
+      5.36,
+      5.58,
+      5.75
+     ]
+    }
+   }
+  },
+  {
+   "id": "blame-6",
+   "image": {
+    "key": "instead-of-blaming/page-06.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "עכשו יעל הבינה. נועה לא רצתה להרס את הציור. סליחה שצעקתי, נועה. וסליחה על המיץ, יעל.",
+    "en": "Now Yael understood. Noa did not want to ruin the drawing. I'm sorry I shouted, Noa. And I'm sorry about the juice, Yael.",
+    "es": "Ahora Yael entendió. Noa no quería arruinar el dibujo. Perdón por gritar, Noa. Y perdón por el jugo, Yael.",
+    "fr": "Maintenant, Yaël a compris. Noa ne voulait pas abîmer le dessin. Pardon d'avoir crié, Noa. Et pardon pour le jus, Yaël."
+   },
+   "textNikud": "עַכְשָׁו יָעֵל הֵבִינָה. נוֹעָה לֹא רָצְתָה לְהָרֹס אֶת הַצִּיּוּר. סְלִיחָה שֶׁצָּעַקְתִּי, נוֹעָה. וּסְלִיחָה עַל הַמִּיץ, יָעֵל.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "instead-of-blaming/audio/he/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.64,
+      0.97,
+      1.78,
+      2.18,
+      2.38,
+      2.85,
+      3.32,
+      3.52,
+      4.46,
+      4.99,
+      6.0,
+      6.67,
+      7.34,
+      7.54,
+      8.08
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "instead-of-blaming/audio/en/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.35,
+      0.69,
+      1.88,
+      2.13,
+      2.38,
+      2.64,
+      2.98,
+      3.14,
+      3.48,
+      3.74,
+      4.67,
+      4.92,
+      5.34,
+      5.51,
+      6.19,
+      6.78,
+      7.03,
+      7.29,
+      7.71,
+      8.13,
+      8.39,
+      8.9
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "instead-of-blaming/audio/es/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.55,
+      0.92,
+      2.01,
+      2.28,
+      2.46,
+      3.01,
+      3.74,
+      3.92,
+      4.83,
+      5.37,
+      5.65,
+      6.28,
+      6.92,
+      7.1,
+      7.65,
+      7.92,
+      8.1,
+      8.55
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "instead-of-blaming/audio/fr/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.97,
+      1.28,
+      1.44,
+      2.3,
+      2.54,
+      2.7,
+      3.25,
+      3.48,
+      3.96,
+      4.11,
+      4.9,
+      5.37,
+      5.92,
+      6.32,
+      6.87,
+      7.02,
+      7.5,
+      7.81,
+      7.97,
+      8.28
+     ]
+    }
+   }
+  },
+  {
+   "id": "blame-7",
+   "image": {
+    "key": "instead-of-blaming/page-07.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "תראו, הכתם הכתם יכול להיות שמש גדולה! יעל ונועה צירו יחד שמש, עננים ופרחים.",
+    "en": "Look, the orange stain can become a big sun! Yael and Noa drew a sun, clouds and flowers together.",
+    "es": "¡Miren, la mancha naranja puede ser un sol grande! Yael y Noa dibujaron juntas un sol, nubes y flores.",
+    "fr": "Regardez, la tache orange peut devenir un grand soleil ! Yaël et Noa ont dessiné ensemble un soleil, des nuages et des fleurs."
+   },
+   "textNikud": "תִּרְאוּ, הַכֶּתֶם הַכָּתֹם יָכוֹל לִהְיוֹת שֶׁמֶשׁ גְּדוֹלָה! יָעֵל וְנוֹעָה צִיְּרוּ יַחַד שֶׁמֶשׁ, עֲנָנִים וּפְרָחִים.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "instead-of-blaming/audio/he/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.76,
+      1.35,
+      1.94,
+      2.38,
+      2.96,
+      3.48,
+      4.43,
+      4.8,
+      5.39,
+      5.97,
+      6.34,
+      6.93,
+      7.51
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "instead-of-blaming/audio/en/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.47,
+      0.7,
+      1.15,
+      1.52,
+      1.75,
+      2.19,
+      2.34,
+      2.57,
+      3.09,
+      3.39,
+      3.62,
+      3.84,
+      4.14,
+      4.29,
+      4.59,
+      5.04,
+      5.26,
+      5.78
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "instead-of-blaming/audio/es/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.68,
+      0.85,
+      1.35,
+      1.93,
+      2.34,
+      2.59,
+      2.76,
+      3.01,
+      3.84,
+      4.17,
+      4.33,
+      4.58,
+      5.33,
+      5.83,
+      5.99,
+      6.33,
+      6.74,
+      6.91
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "instead-of-blaming/audio/fr/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.94,
+      1.13,
+      1.6,
+      2.16,
+      2.53,
+      3.19,
+      3.38,
+      3.84,
+      4.41,
+      4.87,
+      5.25,
+      5.44,
+      5.72,
+      6.0,
+      6.65,
+      7.4,
+      7.59,
+      8.24,
+      8.53,
+      9.09,
+      9.27,
+      9.56
+     ]
+    }
+   }
+  },
+  {
+   "id": "blame-8",
+   "image": {
+    "key": "instead-of-blaming/page-08.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "הציור עכשו יפה יותר! ויעל זכרה: במקום להאשים — שואלים, מבינים, ואז מתקנים יחד.",
+    "en": "The drawing is even prettier now! And Yael remembered: instead of blaming — we ask, we understand, and then we fix it together.",
+    "es": "¡El dibujo ahora es más bonito! Y Yael recordó: en lugar de culpar, preguntamos, entendemos y luego lo arreglamos juntas.",
+    "fr": "Le dessin est encore plus beau maintenant ! Et Yaël s'est souvenue : au lieu d'accuser, on demande, on comprend, et ensuite on répare ensemble."
+   },
+   "textNikud": "הַצִּיּוּר עַכְשָׁו יָפֶה יוֹתֵר! וְיָעֵל זָכְרָה: בִּמְקוֹם לְהַאֲשִׁים — שׁוֹאֲלִים, מְבִינִים, וְאָז מְתַקְּנִים יַחַד.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "instead-of-blaming/audio/he/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.87,
+      1.48,
+      1.86,
+      2.63,
+      3.17,
+      4.01,
+      4.7,
+      5.54,
+      5.7,
+      6.54,
+      7.31,
+      7.69,
+      8.53
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "instead-of-blaming/audio/en/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.35,
+      0.94,
+      1.1,
+      1.44,
+      2.11,
+      2.69,
+      2.94,
+      3.28,
+      4.45,
+      5.03,
+      5.2,
+      5.78,
+      5.95,
+      6.12,
+      6.45,
+      6.62,
+      7.54,
+      7.79,
+      8.12,
+      8.29,
+      8.54,
+      8.71
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "instead-of-blaming/audio/es/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.34,
+      0.83,
+      1.24,
+      1.4,
+      1.64,
+      2.45,
+      2.61,
+      2.94,
+      3.83,
+      3.99,
+      4.4,
+      4.56,
+      5.13,
+      6.1,
+      6.91,
+      7.07,
+      7.48,
+      7.64,
+      8.45
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "instead-of-blaming/audio/fr/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.25,
+      0.71,
+      0.94,
+      1.4,
+      1.7,
+      2.01,
+      2.77,
+      3.15,
+      3.3,
+      3.61,
+      3.99,
+      4.6,
+      4.98,
+      5.13,
+      5.44,
+      6.2,
+      6.36,
+      6.97,
+      7.12,
+      7.8,
+      7.96,
+      8.49,
+      8.64,
+      9.1
+     ]
+    }
+   }
+  }
+ ],
+ "sentences": [],
+ "questions": [
+  {
+   "id": "blame-q1",
+   "prompt": {
+    "he": "מה קרה לציור של יעל?",
+    "en": "What happened to Yael's drawing?",
+    "es": "¿Qué le pasó al dibujo de Yael?",
+    "fr": "Qu'est-il arrivé au dessin de Yaël ?"
+   },
+   "options": {
+    "he": [
+     "מיץ נשפך עליו",
+     "הוא נפל מהשולחן",
+     "החתול לקח אותו"
+    ],
+    "en": [
+     "Juice spilled on it",
+     "It fell off the table",
+     "The cat took it"
+    ],
+    "es": [
+     "Se derramó jugo sobre él",
+     "Se cayó de la mesa",
+     "El gato se lo llevó"
+    ],
+    "fr": [
+     "Du jus s'est renversé dessus",
+     "Il est tombé de la table",
+     "Le chat l'a pris"
+    ]
+   },
+   "correctIndex": 0
+  },
+  {
+   "id": "blame-q2",
+   "prompt": {
+    "he": "מה דוד לימד את יעל?",
+    "en": "What did Uncle David teach Yael?",
+    "es": "¿Qué le enseñó el tío David a Yael?",
+    "fr": "Qu'a appris l'oncle David à Yaël ?"
+   },
+   "options": {
+    "he": [
+     "במקום להאשים, קודם שואלים מה קרה",
+     "לא לצייר עם נועה",
+     "לצעוק חזק יותר"
+    ],
+    "en": [
+     "Instead of blaming, first ask what happened",
+     "Not to draw with Noa",
+     "To shout louder"
+    ],
+    "es": [
+     "En lugar de culpar, primero preguntar qué pasó",
+     "No dibujar con Noa",
+     "Gritar más fuerte"
+    ],
+    "fr": [
+     "Au lieu d'accuser, demander d'abord ce qui s'est passé",
+     "Ne pas dessiner avec Noa",
+     "Crier plus fort"
+    ]
+   },
+   "correctIndex": 0
+  },
+  {
+   "id": "blame-q3",
+   "prompt": {
+    "he": "מה הבנות עשו עם הכתם הכתום?",
+    "en": "What did the girls do with the orange stain?",
+    "es": "¿Qué hicieron las niñas con la mancha naranja?",
+    "fr": "Qu'ont fait les filles de la tache orange ?"
+   },
+   "options": {
+    "he": [
+     "הפכו אותו לשמש גדולה",
+     "זרקו את הציור",
+     "כיסו אותו בנייר"
+    ],
+    "en": [
+     "They turned it into a big sun",
+     "They threw the drawing away",
+     "They covered it with paper"
+    ],
+    "es": [
+     "Lo convirtieron en un sol grande",
+     "Tiraron el dibujo",
+     "Lo cubrieron con papel"
+    ],
+    "fr": [
+     "Elles en ont fait un grand soleil",
+     "Elles ont jeté le dessin",
+     "Elles l'ont couvert de papier"
+    ]
+   },
+   "correctIndex": 0
+  }
+ ]
+}
