@@ -1,0 +1,1308 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "id": "a-kind-word",
+  "slug": "a-kind-word",
+  "status": "approved",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-31T11:53:08.583Z",
+  "featured": false,
+  "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+  ],
+  "level": "A1",
+  "audience": "kids",
+  "ageGroup": "3-5",
+  "minutes": 3,
+  "topics": [
+    "ערכים",
+    "משפחה"
+  ],
+  "values": [
+    "הערכה כנה",
+    "עידוד",
+    "אמת"
+  ],
+  "tags": [
+    "דייל קארנגי",
+    "הערכה"
+  ],
+  "titles": {
+    "en": "A Kind Word",
+    "es": "Una palabra amable",
+    "fr": "Un mot gentil",
+    "he": "מילה טובה"
+  },
+  "summaries": {
+    "en": "Yael is frustrated with her drawing, and Noa's exaggerated praise does not help. Uncle David teaches them to see something true and good — and say it.",
+    "es": "Yael está frustrada con su dibujo y el elogio exagerado de Noa no ayuda. El tío David les enseña a ver algo verdadero y bueno, y decirlo.",
+    "fr": "Yaël est frustrée par son dessin et les compliments exagérés de Noa n'aident pas. L'oncle David leur apprend à voir quelque chose de vrai et de bien, et à le dire.",
+    "he": "יעל מתוסכלת מהציור שלה, והשבח המוגזם של נועה לא עוזר. דוד מלמד אותן לראות משהו אמיתי וטוב — ולומר אותו."
+  },
+  "credits": {
+    "author": "סיפור מקורי של סיפורי דוד",
+    "illustrator": "סיפורי דוד",
+    "source": "סיפור מקורי של סיפורי דוד בהשראת עקרון ההערכה הכנה של דייל קארנגי"
+  },
+  "cover": {
+    "key": "a-kind-word/cover.svg",
+    "mime": "image/svg+xml"
+  },
+  "pages": [
+    {
+      "id": "kind-1",
+      "image": {
+        "key": "a-kind-word/page-01.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "One morning in Uncle David's garden, Yael sat drawing a blue bird. Her cousin Noa sat beside her, holding the page. The wing is crooked! I don't know how to draw.",
+        "es": "Una mañana en el jardín del tío David, Yael dibujaba un pájaro azul. Su prima Noa estaba a su lado, sujetando la hoja. ¡El ala está torcida! No sé dibujar.",
+        "fr": "Un matin dans le jardin de l'oncle David, Yaël dessinait un oiseau bleu. Sa cousine Noa était assise près d'elle et tenait la feuille. L'aile est tordue ! Je ne sais pas dessiner.",
+        "he": "בבקר אחד בגנה של דוד דוד, ישבה יעל וצירה צפור כחלה. בתדודתה נעה ישבה לידה והחזיקה את הדף. הכנף עקמה! אני לא יודעת לציר."
+      },
+      "textNikud": "בְּבֹקֶר אֶחָד בַּגִּנָּה שֶׁל דּוֹד דָּוִד, יָשְׁבָה יָעֵל וְצִיְּרָה צִפּוֹר כְּחֻלָּה. בַּת־דּוֹדָתָהּ נֹעָה יָשְׁבָה לְיָדָהּ וְהֶחֱזִיקָה אֶת הַדַּף. הַכָּנָף עֲקֻמָּה! אֲנִי לֹא יוֹדַעַת לְצַיֵּר.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "a-kind-word/audio/he/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.66,
+            1.01,
+            1.71,
+            1.99,
+            2.34,
+            2.83,
+            3.39,
+            3.74,
+            4.44,
+            4.93,
+            5.84,
+            6.89,
+            7.24,
+            7.8,
+            8.35,
+            9.19,
+            9.4,
+            10.1,
+            10.66,
+            11.5,
+            11.85,
+            12.06,
+            12.62
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "a-kind-word/audio/en/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.32,
+            0.83,
+            0.98,
+            1.35,
+            1.86,
+            2.37,
+            2.67,
+            2.89,
+            3.4,
+            3.55,
+            3.84,
+            4.42,
+            4.64,
+            5.08,
+            5.3,
+            5.52,
+            5.96,
+            6.26,
+            6.77,
+            6.99,
+            7.58,
+            7.8,
+            8.09,
+            8.24,
+            9.04,
+            9.19,
+            9.56,
+            9.85,
+            10.07,
+            10.22
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "a-kind-word/audio/es/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.17,
+            0.76,
+            0.95,
+            1.15,
+            1.73,
+            2.03,
+            2.32,
+            2.92,
+            3.3,
+            4.08,
+            4.29,
+            4.88,
+            5.66,
+            5.86,
+            6.35,
+            6.64,
+            7.23,
+            7.42,
+            7.62,
+            8.11,
+            8.99,
+            9.19,
+            9.96,
+            10.27,
+            10.55,
+            10.95,
+            12.03,
+            12.22,
+            12.42
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "a-kind-word/audio/fr/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.25,
+            0.61,
+            0.91,
+            1.06,
+            1.5,
+            1.64,
+            2.16,
+            2.6,
+            2.89,
+            3.55,
+            3.7,
+            4.14,
+            4.73,
+            4.88,
+            5.39,
+            5.61,
+            5.98,
+            6.42,
+            6.72,
+            7.16,
+            7.3,
+            7.75,
+            7.89,
+            8.7,
+            9.14,
+            9.36,
+            9.8,
+            10.17,
+            10.32,
+            10.46,
+            10.76,
+            10.98
+          ]
+        }
+      }
+    },
+    {
+      "id": "kind-2",
+      "image": {
+        "key": "a-kind-word/page-02.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "It's perfect! You're the best artist in the whole world! But Yael put down her pencil and looked down. The big words did not warm her heart.",
+        "es": "¡Es perfecto! ¡Eres la mejor artista del mundo! Pero Yael dejó el lápiz y miró hacia abajo. Las palabras grandes no calentaron su corazón.",
+        "fr": "C'est parfait ! Tu es la meilleure artiste du monde ! Mais Yaël posa son crayon et baissa les yeux. Les grands mots ne réchauffèrent pas son cœur.",
+        "he": "זה משלם! את הצירת הכי טובה בעולם! אבל יעל הניחה את העפרון והביטה למטה. המלים הגדולות לא חממו את לבה."
+      },
+      "textNikud": "זֶה מֻשְׁלָם! אַתְּ הַצַּיֶּרֶת הֲכִי טוֹבָה בָּעוֹלָם! אֲבָל יָעֵל הִנִּיחָה אֶת הָעִפָּרוֹן וְהִבִּיטָה לְמַטָּה. הַמִּלִּים הַגְּדוֹלוֹת לֹא חִמְּמוּ אֶת לִבָּהּ.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "a-kind-word/audio/he/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.31,
+            1.14,
+            1.49,
+            2.25,
+            2.6,
+            3.01,
+            3.91,
+            4.26,
+            4.61,
+            5.23,
+            5.44,
+            6.2,
+            6.96,
+            7.79,
+            8.49,
+            9.32,
+            9.53,
+            10.08,
+            10.29
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "a-kind-word/audio/en/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.44,
+            1.39,
+            1.91,
+            2.17,
+            2.51,
+            3.03,
+            3.2,
+            3.46,
+            3.89,
+            4.66,
+            4.92,
+            5.27,
+            5.53,
+            5.87,
+            6.13,
+            6.65,
+            6.9,
+            7.42,
+            8.11,
+            8.37,
+            8.63,
+            9.06,
+            9.32,
+            9.57,
+            9.92,
+            10.18
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "a-kind-word/audio/es/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.1,
+            1.19,
+            1.63,
+            1.81,
+            2.26,
+            2.9,
+            3.17,
+            3.98,
+            4.33,
+            4.7,
+            5.06,
+            5.24,
+            5.69,
+            5.87,
+            6.22,
+            6.67,
+            7.48,
+            7.75,
+            8.46,
+            9.09,
+            9.27,
+            10.17,
+            10.35
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "a-kind-word/audio/fr/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.43,
+            0.89,
+            1.22,
+            1.35,
+            1.48,
+            1.61,
+            2.2,
+            2.66,
+            2.79,
+            3.12,
+            3.45,
+            3.71,
+            3.97,
+            4.24,
+            4.43,
+            4.83,
+            4.96,
+            5.35,
+            5.55,
+            6.07,
+            6.27,
+            6.67,
+            6.93,
+            7.06,
+            7.91,
+            8.11,
+            8.31
+          ]
+        }
+      }
+    },
+    {
+      "id": "kind-3",
+      "image": {
+        "key": "a-kind-word/page-03.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "That's not true. You're just saying that. I only wanted to help...",
+        "es": "No es verdad. Solo lo dices por decir. Solo quería ayudar...",
+        "fr": "Ce n'est pas vrai. Tu dis ça comme ça. Je voulais seulement aider...",
+        "he": "לא נכון. את רק אומרת ככה. רק רציתי לעזר..."
+      },
+      "textNikud": "לֹא נָכוֹן. אַתְּ רַק אוֹמֶרֶת כָּכָה. רַק רָצִיתִי לַעֲזֹר...",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "a-kind-word/audio/he/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.3,
+            0.98,
+            1.32,
+            1.52,
+            2.07,
+            2.74,
+            2.95,
+            3.49
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "a-kind-word/audio/en/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.48,
+            0.67,
+            1.19,
+            1.57,
+            1.82,
+            2.21,
+            2.72,
+            2.85,
+            3.1,
+            3.49,
+            3.61
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "a-kind-word/audio/es/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.26,
+            0.42,
+            1.23,
+            1.55,
+            1.71,
+            2.11,
+            2.36,
+            3.08,
+            3.4,
+            3.89
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "a-kind-word/audio/fr/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.23,
+            0.54,
+            0.73,
+            1.23,
+            1.36,
+            1.54,
+            1.67,
+            1.98,
+            2.36,
+            2.49,
+            2.93,
+            3.49
+          ]
+        }
+      }
+    },
+    {
+      "id": "kind-4",
+      "image": {
+        "key": "a-kind-word/page-04.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Uncle David came closer, sat beside them, and looked at the drawing quietly. A kind word should be true. Let's look together: what is really good here?",
+        "es": "El tío David se acercó, se sentó junto a ellas y miró el dibujo en silencio. Una palabra amable debe ser verdadera. Miremos juntas: ¿qué hay de bueno aquí de verdad?",
+        "fr": "L'oncle David s'approcha, s'assit près d'elles et regarda le dessin en silence. Un mot gentil doit être vrai. Regardons ensemble : qu'y a-t-il de vraiment bien ici ?",
+        "he": "דוד דוד התקרב, ישב לידן, והביט בציור בשקט. מלה טובה צריכה להיות אמתית. בואו נסתכל יחד, מה באמת טוב כאן?"
+      },
+      "textNikud": "דּוֹד דָּוִד הִתְקָרֵב, יָשַׁב לְיָדָן, וְהִבִּיט בַּצִּיּוּר בְּשֶׁקֶט. מִלָּה טוֹבָה צְרִיכָה לִהְיוֹת אֲמִתִּית. בּוֹאוּ נִסְתַּכֵּל יַחַד, מָה בֶּאֱמֶת טוֹב כָּאן?",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "a-kind-word/audio/he/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.47,
+            0.91,
+            1.65,
+            2.1,
+            2.69,
+            3.35,
+            4.16,
+            5.12,
+            5.57,
+            6.01,
+            6.6,
+            7.19,
+            8.15,
+            8.67,
+            9.48,
+            9.93,
+            10.15,
+            10.74,
+            11.04
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "a-kind-word/audio/en/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.48,
+            0.87,
+            1.17,
+            1.71,
+            1.94,
+            2.4,
+            2.78,
+            3.01,
+            3.47,
+            3.62,
+            3.85,
+            4.39,
+            5.23,
+            5.38,
+            5.69,
+            5.99,
+            6.45,
+            6.61,
+            7.22,
+            7.6,
+            7.91,
+            8.82,
+            9.13,
+            9.28,
+            9.74,
+            10.05
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "a-kind-word/audio/es/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.07,
+            0.38,
+            0.88,
+            1.07,
+            1.77,
+            1.98,
+            2.48,
+            2.98,
+            3.17,
+            3.67,
+            3.87,
+            4.28,
+            4.48,
+            5.08,
+            5.28,
+            6.48,
+            6.78,
+            7.48,
+            8.08,
+            8.47,
+            8.78,
+            10.08,
+            10.78,
+            11.78,
+            12.18,
+            12.47,
+            12.68,
+            13.18,
+            13.58,
+            13.78
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "a-kind-word/audio/fr/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.61,
+            0.97,
+            1.76,
+            2.27,
+            2.56,
+            3.07,
+            3.21,
+            3.72,
+            3.86,
+            4.3,
+            4.44,
+            5.24,
+            5.38,
+            5.6,
+            6.04,
+            6.32,
+            6.61,
+            7.19,
+            7.84,
+            8.42,
+            8.79,
+            9.08,
+            9.51,
+            9.65,
+            10.23,
+            10.52,
+            10.74
+          ]
+        }
+      }
+    },
+    {
+      "id": "kind-5",
+      "image": {
+        "key": "a-kind-word/page-05.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "I saw that you drew every feather slowly, with great patience. And the bird's blue color fits the sky exactly!",
+        "es": "Vi que dibujaste cada pluma despacio, con mucha paciencia. ¡Y el color azul del pájaro combina exactamente con el cielo!",
+        "fr": "J'ai vu que tu as dessiné chaque plume lentement, avec beaucoup de patience. Et le bleu de l'oiseau va exactement avec le ciel !",
+        "he": "ראיתי שצירת כל נוצה לאטלאט, בסבלנות גדולה. והצבע הכחל של הצפור מתאים בדיוק לשמים!"
+      },
+      "textNikud": "רָאִיתִי שֶׁצִּיֵּרְתְּ כָּל נוֹצָה לְאַט־לְאַט, בְּסַבְלָנוּת גְּדוֹלָה. וְהַצֶּבַע הַכָּחֹל שֶׁל הַצִּפּוֹר מַתְאִים בְּדִיּוּק לַשָּׁמַיִם!",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "a-kind-word/audio/he/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.54,
+            1.31,
+            1.54,
+            1.87,
+            2.53,
+            3.25,
+            3.96,
+            4.52,
+            4.96,
+            5.18,
+            5.73,
+            6.17,
+            6.72
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "a-kind-word/audio/en/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.08,
+            0.38,
+            0.77,
+            1.05,
+            1.44,
+            1.94,
+            2.6,
+            3.29,
+            3.67,
+            4.17,
+            5.33,
+            5.62,
+            5.91,
+            6.49,
+            6.88,
+            7.35,
+            7.75,
+            8.04,
+            8.32
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "a-kind-word/audio/es/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.27,
+            0.51,
+            1.26,
+            1.59,
+            2,
+            2.74,
+            2.99,
+            3.41,
+            4.48,
+            4.64,
+            4.81,
+            5.22,
+            5.55,
+            5.8,
+            6.3,
+            6.88,
+            7.78,
+            8.03,
+            8.2
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "a-kind-word/audio/fr/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.4,
+            0.56,
+            0.79,
+            0.94,
+            1.09,
+            1.62,
+            2.08,
+            2.46,
+            3.22,
+            3.53,
+            4.14,
+            4.29,
+            5.2,
+            5.36,
+            5.51,
+            5.81,
+            5.97,
+            6.57,
+            6.73,
+            7.49,
+            7.79,
+            7.95,
+            8.25
+          ]
+        }
+      }
+    },
+    {
+      "id": "kind-6",
+      "image": {
+        "key": "a-kind-word/page-06.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Yael's eyes shone. She picked up her pencil again. Really? When you tell me exactly what is good, I have strength to try again.",
+        "es": "Los ojos de Yael brillaron. Tomó otra vez su lápiz. ¿De verdad? Cuando me dicen exactamente qué está bien, tengo fuerza para intentarlo otra vez.",
+        "fr": "Les yeux de Yaël brillèrent. Elle reprit son crayon. Vraiment ? Quand on me dit exactement ce qui est bien, j'ai la force de réessayer.",
+        "he": "עיניה של יעל זהרו. היא לקחה שוב את העפרון. באמת? כשאומרים לי בדיוק מה טוב, יש לי כח לנסות שוב."
+      },
+      "textNikud": "עֵינֶיהָ שֶׁל יָעֵל זָהֲרוּ. הִיא לָקְחָה שׁוּב אֶת הָעִפָּרוֹן. בֶּאֱמֶת? כְּשֶׁאוֹמְרִים לִי בְּדִיּוּק מָה טוֹב, יֵשׁ לִי כֹּחַ לְנַסּוֹת שׁוּב.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "a-kind-word/audio/he/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.29,
+            0.62,
+            1.05,
+            1.97,
+            2.31,
+            2.9,
+            3.32,
+            3.58,
+            4.84,
+            5.86,
+            7.12,
+            7.38,
+            8.22,
+            8.47,
+            8.9,
+            9.23,
+            9.49,
+            9.91,
+            10.67
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "a-kind-word/audio/en/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.52,
+            0.81,
+            1.44,
+            1.65,
+            2.08,
+            2.22,
+            2.43,
+            2.85,
+            3.49,
+            4.2,
+            4.48,
+            4.69,
+            4.97,
+            5.11,
+            5.61,
+            5.89,
+            6.03,
+            6.38,
+            6.53,
+            6.81,
+            7.37,
+            7.51,
+            7.73
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "a-kind-word/audio/es/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.32,
+            0.61,
+            0.76,
+            1.06,
+            2.01,
+            2.31,
+            2.6,
+            2.82,
+            2.97,
+            3.63,
+            3.85,
+            4.59,
+            5.03,
+            5.17,
+            5.54,
+            6.35,
+            6.57,
+            6.87,
+            7.23,
+            7.6,
+            8.04,
+            8.34,
+            9.07,
+            9.37
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "a-kind-word/audio/fr/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.3,
+            0.56,
+            0.69,
+            0.95,
+            1.87,
+            2.13,
+            2.53,
+            2.72,
+            3.38,
+            3.9,
+            4.23,
+            4.56,
+            4.69,
+            4.82,
+            5.02,
+            5.67,
+            5.81,
+            6,
+            6.2,
+            6.53,
+            6.79,
+            6.92,
+            7.25,
+            7.38
+          ]
+        }
+      }
+    },
+    {
+      "id": "kind-7",
+      "image": {
+        "key": "a-kind-word/page-07.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Yael drew the wing again, round and soft. Then she smiled at Noa. And you, Noa, held the page quietly for a long time. That helped me a lot. You noticed me!",
+        "es": "Yael dibujó el ala otra vez, redonda y suave. Luego sonrió a Noa. Y tú, Noa, sujetaste la hoja en silencio mucho tiempo. Eso me ayudó mucho. ¡Te fijaste en mí!",
+        "fr": "Yaël redessina l'aile, ronde et douce. Puis elle sourit à Noa. Et toi, Noa, tu as tenu la feuille en silence longtemps. Ça m'a beaucoup aidée. Tu m'as remarquée !",
+        "he": "יעל צירה את הכנף שוב, עגלה ורכה. אז היא חיכה אל נעה. ואת, נעה, החזקת את הדף בשקט הרבה זמן. זה עזר לי מאד. שמת לב אלי!"
+      },
+      "textNikud": "יָעֵל צִיְּרָה אֶת הַכָּנָף שׁוּב, עֲגֻלָּה וְרַכָּה. אָז הִיא חִיְּכָה אֶל נֹעָה. וְאַתְּ, נֹעָה, הֶחֱזַקְתְּ אֶת הַדַּף בְּשֶׁקֶט הַרְבֵּה זְמַן. זֶה עָזַר לִי מְאֹד. שַׂמְתְּ לֵב אֵלַי!",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "a-kind-word/audio/he/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.46,
+            1.05,
+            1.27,
+            1.85,
+            2.29,
+            2.87,
+            3.74,
+            3.96,
+            4.25,
+            4.83,
+            5.05,
+            5.71,
+            6.29,
+            6.73,
+            7.53,
+            7.75,
+            8.18,
+            8.84,
+            9.42,
+            10.08,
+            10.3,
+            10.66,
+            10.88,
+            11.53,
+            12.12,
+            12.34
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "a-kind-word/audio/en/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.32,
+            0.76,
+            1.08,
+            1.52,
+            2.17,
+            2.73,
+            3.05,
+            3.94,
+            4.38,
+            4.71,
+            5.37,
+            5.58,
+            6.35,
+            6.68,
+            7.12,
+            7.56,
+            8,
+            8.33,
+            8.77,
+            9.54,
+            9.86,
+            10.08,
+            10.52,
+            11.39,
+            11.84,
+            12.5,
+            12.71,
+            12.94,
+            13.7,
+            14.03,
+            14.79
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "a-kind-word/audio/es/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.47,
+            1.03,
+            1.22,
+            1.5,
+            1.87,
+            2.25,
+            2.9,
+            3.09,
+            3.93,
+            4.4,
+            4.96,
+            5.14,
+            5.8,
+            5.99,
+            6.27,
+            6.64,
+            7.48,
+            7.67,
+            8.04,
+            8.23,
+            8.97,
+            9.44,
+            10.38,
+            10.66,
+            10.84,
+            11.31,
+            12.15,
+            12.43,
+            13.08,
+            13.27
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "a-kind-word/audio/fr/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.43,
+            1.17,
+            1.74,
+            2.15,
+            2.31,
+            3.05,
+            3.38,
+            3.71,
+            4.2,
+            4.36,
+            4.94,
+            5.1,
+            5.43,
+            5.76,
+            5.92,
+            6.09,
+            6.41,
+            6.58,
+            7.15,
+            7.32,
+            7.89,
+            8.96,
+            9.12,
+            9.37,
+            10.02,
+            10.76,
+            10.93,
+            11.25,
+            11.99
+          ]
+        }
+      }
+    },
+    {
+      "id": "kind-8",
+      "image": {
+        "key": "a-kind-word/page-08.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "In the evening they hung the drawing on the wall. The blue bird smiled at them. We don't need to exaggerate. We need to see the real good, and say it.",
+        "es": "Al atardecer colgaron el dibujo en la pared. El pájaro azul les sonreía. No hace falta exagerar. Hay que ver lo bueno de verdad, y decirlo.",
+        "fr": "Le soir, elles accrochèrent le dessin au mur. L'oiseau bleu leur souriait. Pas besoin d'exagérer. Il faut voir le vrai bien, et le dire.",
+        "he": "בערב תלו את הציור על הקיר. הצפור הכחלה חיכה אליהם. לא צריך להגזים. צריך לראות את הטוב האמתי, ולומר אותו."
+      },
+      "textNikud": "בָּעֶרֶב תָּלוּ אֶת הַצִּיּוּר עַל הַקִּיר. הַצִּפּוֹר הַכְּחֻלָּה חִיְּכָה אֲלֵיהֶם. לֹא צָרִיךְ לְהַגְזִים. צָרִיךְ לִרְאוֹת אֶת הַטּוֹב הָאֲמִתִּי, וְלוֹמַר אוֹתוֹ.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "a-kind-word/audio/he/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.53,
+            1.02,
+            1.26,
+            2.06,
+            2.3,
+            3.19,
+            3.99,
+            4.87,
+            5.52,
+            6.48,
+            6.72,
+            7.28,
+            8.41,
+            8.97,
+            9.62,
+            9.86,
+            10.42,
+            11.3,
+            11.95
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "a-kind-word/audio/en/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.25,
+            0.48,
+            1.01,
+            1.31,
+            1.62,
+            1.84,
+            2.37,
+            2.52,
+            2.75,
+            3.36,
+            3.59,
+            3.89,
+            4.19,
+            4.65,
+            4.8,
+            5.4,
+            5.56,
+            5.93,
+            6.24,
+            6.39,
+            7.45,
+            7.6,
+            7.9,
+            8.06,
+            8.28,
+            8.51,
+            8.81,
+            9.19,
+            9.42,
+            9.65
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "a-kind-word/audio/es/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.27,
+            1.02,
+            1.68,
+            1.85,
+            2.35,
+            2.52,
+            2.69,
+            3.44,
+            3.6,
+            4.1,
+            4.44,
+            4.69,
+            5.6,
+            5.77,
+            6.1,
+            6.52,
+            7.52,
+            7.77,
+            8.02,
+            8.27,
+            8.44,
+            8.86,
+            9.02,
+            9.61,
+            9.77
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "a-kind-word/audio/fr/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.06,
+            0.46,
+            0.9,
+            1.95,
+            2.13,
+            2.65,
+            2.83,
+            3.44,
+            4.14,
+            4.49,
+            4.84,
+            5.89,
+            6.15,
+            6.68,
+            7.9,
+            8.08,
+            8.43,
+            8.78,
+            8.95,
+            9.3,
+            9.74,
+            9.91,
+            10.09
+          ]
+        }
+      }
+    }
+  ],
+  "sentences": [],
+  "questions": [
+    {
+      "id": "kind-q1",
+      "prompt": {
+        "en": "Why didn't Noa's first praise help Yael?",
+        "es": "¿Por qué el primer elogio de Noa no ayudó a Yael?",
+        "fr": "Pourquoi le premier compliment de Noa n'a-t-il pas aidé Yaël ?",
+        "he": "למה השבח הראשון של נועה לא עזר ליעל?"
+      },
+      "options": {
+        "en": [
+          "It was exaggerated and not true",
+          "It was too quiet",
+          "Yael did not hear"
+        ],
+        "es": [
+          "Era exagerado y no era verdad",
+          "Era demasiado bajo",
+          "Yael no lo oyó"
+        ],
+        "fr": [
+          "Il était exagéré et pas vrai",
+          "Il était trop faible",
+          "Yaël n'a pas entendu"
+        ],
+        "he": [
+          "הוא היה מוגזם ולא אמיתי",
+          "הוא היה שקט מדי",
+          "יעל לא שמעה"
+        ]
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "kind-q2",
+      "prompt": {
+        "en": "What did Uncle David say he saw in the drawing?",
+        "es": "¿Qué dijo el tío David que vio en el dibujo?",
+        "fr": "Qu'a dit l'oncle David avoir vu dans le dessin ?",
+        "he": "מה דוד אמר שראה בציור?"
+      },
+      "options": {
+        "en": [
+          "Yael drew every feather with patience",
+          "The drawing is perfect",
+          "The bird flew away"
+        ],
+        "es": [
+          "Yael dibujó cada pluma con paciencia",
+          "El dibujo es perfecto",
+          "El pájaro voló"
+        ],
+        "fr": [
+          "Yaël a dessiné chaque plume avec patience",
+          "Le dessin est parfait",
+          "L'oiseau s'est envolé"
+        ],
+        "he": [
+          "יעל ציירה כל נוצה בסבלנות",
+          "הציור מושלם",
+          "הציפור עפה"
+        ]
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "kind-q3",
+      "prompt": {
+        "en": "What did Yael say to Noa at the end?",
+        "es": "¿Qué le dijo Yael a Noa al final?",
+        "fr": "Qu'a dit Yaël à Noa à la fin ?",
+        "he": "מה יעל אמרה לנועה בסוף?"
+      },
+      "options": {
+        "en": [
+          "You held the page quietly and it helped me",
+          "Don't talk to me",
+          "My drawing is the best"
+        ],
+        "es": [
+          "Sujetaste la hoja en silencio y me ayudó",
+          "No me hables",
+          "Mi dibujo es el mejor"
+        ],
+        "fr": [
+          "Tu as tenu la feuille en silence et ça m'a aidée",
+          "Ne me parle pas",
+          "Mon dessin est le meilleur"
+        ],
+        "he": [
+          "את החזקת את הדף בשקט וזה עזר לי",
+          "אל תדברי איתי",
+          "הציור שלי הכי טוב"
+        ]
+      },
+      "correctIndex": 0
+    }
+  ]
+}
