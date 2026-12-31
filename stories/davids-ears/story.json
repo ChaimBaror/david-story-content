@@ -1,0 +1,1269 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "id": "davids-ears",
+  "slug": "davids-ears",
+  "status": "approved",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-31T11:53:08.583Z",
+  "featured": false,
+  "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+  ],
+  "level": "A1",
+  "audience": "kids",
+  "ageGroup": "3-5",
+  "minutes": 3,
+  "topics": [
+    "ערכים",
+    "משפחה"
+  ],
+  "values": [
+    "הקשבה",
+    "כבוד",
+    "סבלנות"
+  ],
+  "tags": [
+    "דייל קארנגי",
+    "הקשבה"
+  ],
+  "titles": {
+    "en": "Uncle David's Ears",
+    "es": "Las orejas del tío David",
+    "fr": "Les oreilles de l'oncle David",
+    "he": "האוזניים של דוד"
+  },
+  "summaries": {
+    "en": "Yael comes to tell Uncle David about her sprout, but his ears are busy. A story about truly listening.",
+    "es": "Yael viene a contarle al tío David sobre su brote, pero sus oídos están ocupados. Un cuento sobre escuchar de verdad.",
+    "fr": "Yaël vient raconter à l'oncle David sa pousse, mais ses oreilles sont occupées. Une histoire sur l'écoute vraie.",
+    "he": "יעל באה לספר לדוד דוד על הנבט שלה, אבל האוזניים שלו עסוקות. סיפור על הקשבה באמת."
+  },
+  "credits": {
+    "author": "סיפור מקורי של סיפורי דוד",
+    "illustrator": "סיפורי דוד",
+    "source": "סיפור מקורי של סיפורי דוד בהשראת עקרון ההקשבה של דייל קארנגי"
+  },
+  "cover": {
+    "key": "davids-ears/cover.svg",
+    "mime": "image/svg+xml"
+  },
+  "pages": [
+    {
+      "id": "ears-1",
+      "image": {
+        "key": "davids-ears/page-01.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "On a sunny morning, Yael came to Uncle David's garden, holding a little pot. Uncle David, look what I have!",
+        "es": "En una mañana soleada, Yael llegó al jardín del tío David con una maceta pequeña. ¡Tío David, mira lo que tengo!",
+        "fr": "Par un matin ensoleillé, Yaël vint au jardin de l'oncle David avec un petit pot. Oncle David, regarde ce que j'ai !",
+        "he": "בבקר שמש באה יעל אל הגנה של דוד דוד, ובידיה עציץ קטן. דוד דוד, תראה מה יש לי!"
+      },
+      "textNikud": "בְּבֹקֶר שֶׁמֶשׁ בָּאָה יָעֵל אֶל הַגִּנָּה שֶׁל דּוֹד דָּוִד, וּבְיָדֶיהָ עֲצִיץ קָטָן. דּוֹד דָּוִד, תִּרְאֶה מַה יֵּשׁ לִי!",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-ears/audio/he/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.59,
+            1.23,
+            1.79,
+            2.24,
+            2.52,
+            3.33,
+            3.7,
+            4.15,
+            4.79,
+            5.79,
+            6.34,
+            7.17,
+            7.62,
+            8.27,
+            9,
+            9.27,
+            9.73
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-ears/audio/en/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.16,
+            0.31,
+            0.67,
+            1.25,
+            1.54,
+            1.83,
+            1.98,
+            2.34,
+            2.85,
+            3.35,
+            3.86,
+            4.01,
+            4.44,
+            4.95,
+            5.31,
+            5.75,
+            6.04,
+            6.33,
+            6.47
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-ears/audio/es/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.26,
+            0.51,
+            1,
+            1.65,
+            1.98,
+            2.38,
+            2.55,
+            3.04,
+            3.28,
+            3.53,
+            3.93,
+            4.18,
+            4.42,
+            4.91,
+            5.81,
+            6.13,
+            6.62,
+            6.95,
+            7.11,
+            7.36
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-ears/audio/fr/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.32,
+            0.47,
+            0.83,
+            1.64,
+            1.94,
+            2.23,
+            2.38,
+            2.82,
+            2.97,
+            3.48,
+            3.85,
+            4.14,
+            4.29,
+            4.66,
+            5.17,
+            5.54,
+            5.98,
+            6.49,
+            6.64,
+            6.86,
+            7.15
+          ]
+        }
+      }
+    },
+    {
+      "id": "ears-2",
+      "image": {
+        "key": "davids-ears/page-02.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "But Uncle David was fixing an old chair. He looked at the chair, not at Yael. In a moment, in a moment... just one more screw.",
+        "es": "Pero el tío David arreglaba una silla vieja. Miraba la silla, no a Yael. Un momento, un momento... solo un tornillo más.",
+        "fr": "Mais l'oncle David réparait une vieille chaise. Il regardait la chaise, pas Yaël. Un moment, un moment... encore une vis.",
+        "he": "אבל דוד דוד תקן כסא ישן. הוא הביט בכסא, ולא ביעל. מעט, מעט... רק עוד ברג אחד."
+      },
+      "textNikud": "אֲבָל דּוֹד דָּוִד תִּקֵּן כִּסֵּא יָשָׁן. הוּא הִבִּיט בַּכִּסֵּא, וְלֹא בְּיָעֵל. מְעַט, מְעַט... רַק עוֹד בֹּרֶג אֶחָד.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-ears/audio/he/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.35,
+            0.87,
+            1.5,
+            2.22,
+            2.94,
+            3.96,
+            4.38,
+            5.09,
+            6.23,
+            6.74,
+            7.98,
+            8.58,
+            9.72,
+            10.03,
+            10.44,
+            11.05
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-ears/audio/en/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.36,
+            0.79,
+            1.23,
+            1.49,
+            2.01,
+            2.18,
+            2.44,
+            3.22,
+            3.39,
+            3.92,
+            4.09,
+            4.35,
+            4.87,
+            5.13,
+            5.3,
+            6,
+            6.17,
+            6.34,
+            6.95,
+            7.12,
+            7.3,
+            8.34,
+            8.68,
+            8.94,
+            9.29
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-ears/audio/es/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.46,
+            0.65,
+            0.92,
+            1.38,
+            2.19,
+            2.47,
+            2.92,
+            3.74,
+            4.29,
+            4.47,
+            5.02,
+            5.2,
+            5.38,
+            6.11,
+            6.29,
+            7.02,
+            7.2,
+            8.39,
+            8.75,
+            8.94,
+            9.66
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-ears/audio/fr/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.37,
+            0.84,
+            1.18,
+            1.72,
+            1.92,
+            2.39,
+            3.07,
+            3.2,
+            3.81,
+            3.95,
+            4.42,
+            4.62,
+            5.16,
+            5.3,
+            5.77,
+            5.9,
+            6.71,
+            7.12,
+            7.32
+          ]
+        }
+      }
+    },
+    {
+      "id": "ears-3",
+      "image": {
+        "key": "davids-ears/page-03.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "I planted a little seed, and every day I gave it water. Uncle David nodded, but his ears were busy with the chair.",
+        "es": "Sembré una semilla pequeña y cada día le di agua. El tío David asintió, pero sus oídos estaban ocupados con la silla.",
+        "fr": "J'ai planté une petite graine et chaque jour je lui ai donné de l'eau. L'oncle David hocha la tête, mais ses oreilles étaient occupées par la chaise.",
+        "he": "זרעתי זרע קטן, וכל יום השקיתי אותו במים. דוד דוד הנהן בראשו, אבל אזניו היו עסוקות בכסא."
+      },
+      "textNikud": "זָרַעְתִּי זֶרַע קָטָן, וְכָל יוֹם הִשְׁקֵיתִי אוֹתוֹ בְּמַיִם. דּוֹד דָּוִד הִנְהֵן בְּרֹאשׁוֹ, אֲבָל אָזְנָיו הָיוּ עֲסוּקוֹת בַּכִּסֵּא.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-ears/audio/he/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.69,
+            1.07,
+            1.53,
+            1.92,
+            2.23,
+            3.07,
+            3.54,
+            4.47,
+            4.85,
+            5.31,
+            5.85,
+            6.7,
+            7.08,
+            7.7,
+            8.08,
+            8.78
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-ears/audio/en/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.23,
+            0.67,
+            0.8,
+            1.19,
+            1.51,
+            1.7,
+            2.02,
+            2.21,
+            2.34,
+            2.59,
+            2.72,
+            3.29,
+            3.61,
+            3.93,
+            4.38,
+            4.57,
+            4.76,
+            5.02,
+            5.27,
+            5.53,
+            5.79,
+            5.98
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-ears/audio/es/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.65,
+            0.93,
+            1.57,
+            2.22,
+            2.4,
+            2.77,
+            3.05,
+            3.23,
+            3.41,
+            4.15,
+            4.33,
+            4.61,
+            5.07,
+            5.81,
+            6.18,
+            6.45,
+            6.91,
+            7.56,
+            8.29,
+            8.57,
+            8.75
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-ears/audio/fr/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.41,
+            0.87,
+            1.1,
+            1.56,
+            2.02,
+            2.17,
+            2.63,
+            2.94,
+            3.09,
+            3.32,
+            3.48,
+            3.86,
+            4.01,
+            4.71,
+            5.24,
+            5.63,
+            6.01,
+            6.16,
+            6.55,
+            6.85,
+            7.08,
+            7.7,
+            8.24,
+            8.85,
+            9.08,
+            9.23
+          ]
+        }
+      }
+    },
+    {
+      "id": "ears-4",
+      "image": {
+        "key": "davids-ears/page-04.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Yael's smile disappeared. She hugged the pot and turned to go. Never mind... maybe another time.",
+        "es": "La sonrisa de Yael desapareció. Abrazó la maceta y se dio la vuelta para irse. No importa... quizá en otro momento.",
+        "fr": "Le sourire de Yaël disparut. Elle serra le pot contre elle et se retourna pour partir. Ce n'est pas grave... une autre fois peut-être.",
+        "he": "החיוך של יעל נעלם. היא חבקה את העציץ ופנתה ללכת. לא חשוב... אולי בפעם אחרת."
+      },
+      "textNikud": "הַחִיּוּךְ שֶׁל יָעֵל נֶעֱלַם. הִיא חִבְּקָה אֶת הָעֲצִיץ וּפָנְתָה לָלֶכֶת. לֹא חָשׁוּב... אוּלַי בְּפַעַם אַחֶרֶת.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-ears/audio/he/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.69,
+            1.03,
+            1.46,
+            2.4,
+            2.75,
+            3.43,
+            3.69,
+            4.38,
+            5.15,
+            6.09,
+            6.35,
+            7.47,
+            7.98,
+            8.67
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-ears/audio/en/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.56,
+            0.95,
+            2.11,
+            2.34,
+            2.81,
+            3.04,
+            3.27,
+            3.5,
+            3.97,
+            4.12,
+            4.59,
+            4.97,
+            5.75,
+            6.13,
+            6.67
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-ears/audio/es/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.25,
+            0.8,
+            0.95,
+            1.26,
+            2.42,
+            2.88,
+            3.04,
+            3.5,
+            3.66,
+            3.81,
+            4.04,
+            4.2,
+            4.66,
+            4.97,
+            5.59,
+            5.75,
+            6.75,
+            7.14,
+            7.29,
+            7.6
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-ears/audio/fr/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.24,
+            0.73,
+            0.87,
+            1.15,
+            1.98,
+            2.26,
+            2.61,
+            2.75,
+            2.96,
+            3.38,
+            3.66,
+            3.8,
+            3.94,
+            4.5,
+            4.77,
+            5.47,
+            5.61,
+            5.96,
+            6.17,
+            6.94,
+            7.15,
+            7.5,
+            7.77
+          ]
+        }
+      }
+    },
+    {
+      "id": "ears-5",
+      "image": {
+        "key": "davids-ears/page-05.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Then Uncle David lifted his head and saw her sad eyes. He put his tools down at once. Forgive me, Yael. My ears were closed. Now I am really listening.",
+        "es": "Entonces el tío David levantó la cabeza y vio sus ojos tristes. Dejó las herramientas enseguida. Perdóname, Yael. Mis oídos estaban cerrados. Ahora escucho de verdad.",
+        "fr": "Alors l'oncle David leva la tête et vit ses yeux tristes. Il posa ses outils aussitôt. Pardonne-moi, Yaël. Mes oreilles étaient fermées. Maintenant, j'écoute vraiment.",
+        "he": "אז הרים דוד דוד את ראשו וראה את עיניה העצובות. הוא הניח את הכלים מיד. סליחה, יעל. האזנים שלי היו סגורות. עכשו אני מקשיב באמת."
+      },
+      "textNikud": "אָז הֵרִים דּוֹד דָּוִד אֶת רֹאשׁוֹ וְרָאָה אֶת עֵינֶיהָ הָעֲצוּבוֹת. הוּא הִנִּיחַ אֶת הַכֵּלִים מִיָּד. סְלִיחָה, יָעֵל. הָאׇזְנַיִם שֶׁלִּי הָיוּ סְגוּרוֹת. עַכְשָׁו אֲנִי מַקְשִׁיב בֶּאֱמֶת.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-ears/audio/he/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.08,
+            0.6,
+            1.04,
+            1.56,
+            1.83,
+            2.44,
+            3.04,
+            3.31,
+            4,
+            5.3,
+            5.65,
+            6.35,
+            6.61,
+            7.39,
+            8.26,
+            9.04,
+            9.83,
+            10.79,
+            11.39,
+            11.83,
+            12.96,
+            13.66,
+            14.09,
+            14.88
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-ears/audio/en/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.44,
+            0.86,
+            1.28,
+            1.78,
+            2.04,
+            2.37,
+            2.63,
+            2.88,
+            3.13,
+            3.38,
+            4.06,
+            4.23,
+            4.48,
+            4.73,
+            5.15,
+            5.49,
+            5.66,
+            6.33,
+            6.92,
+            7.17,
+            7.85,
+            8.02,
+            8.35,
+            8.69,
+            9.53,
+            9.78,
+            9.95,
+            10.12,
+            10.63
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-ears/audio/es/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.77,
+            0.94,
+            1.19,
+            1.61,
+            2.19,
+            2.36,
+            2.86,
+            3.03,
+            3.28,
+            3.53,
+            3.87,
+            4.79,
+            5.13,
+            5.38,
+            6.38,
+            7.47,
+            8.31,
+            8.98,
+            9.23,
+            9.65,
+            10.24,
+            11.24,
+            11.66,
+            12.25,
+            12.41
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-ears/audio/fr/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.48,
+            1.01,
+            1.38,
+            1.69,
+            1.84,
+            2.14,
+            2.29,
+            2.52,
+            2.75,
+            3.05,
+            3.88,
+            4.03,
+            4.33,
+            4.56,
+            5.01,
+            5.92,
+            6.9,
+            7.51,
+            7.73,
+            8.34,
+            8.87,
+            9.7,
+            10.53,
+            11.13
+          ]
+        }
+      }
+    },
+    {
+      "id": "ears-6",
+      "image": {
+        "key": "davids-ears/page-06.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Uncle David sat facing her, looked into her eyes, and never interrupted her. And this morning... this morning the first green leaf came out!",
+        "es": "El tío David se sentó frente a ella, la miró a los ojos y no la interrumpió ni una vez. Y esta mañana... ¡esta mañana salió la primera hoja verde!",
+        "fr": "L'oncle David s'assit face à elle, la regarda dans les yeux et ne l'interrompit jamais. Et ce matin... ce matin, la première feuille verte est sortie !",
+        "he": "דוד דוד ישב מולה, הביט בעיניה, ולא הפסיק אותה אף פעם. והבקר... הבקר יצא עלה ירק ראשון!"
+      },
+      "textNikud": "דּוֹד דָּוִד יָשַׁב מוּלָהּ, הִבִּיט בְּעֵינֶיהָ, וְלֹא הִפְסִיק אוֹתָהּ אַף פַּעַם. וְהַבֹּקֶר... הַבֹּקֶר יָצָא עָלֶה יָרֹק רִאשׁוֹן!",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-ears/audio/he/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.32,
+            0.86,
+            1.4,
+            2.12,
+            2.76,
+            3.84,
+            4.29,
+            5.01,
+            5.64,
+            5.91,
+            6.81,
+            8.25,
+            8.98,
+            9.43,
+            9.88,
+            10.33
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-ears/audio/en/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.46,
+            0.82,
+            1.04,
+            1.47,
+            1.76,
+            2.19,
+            2.48,
+            2.69,
+            3.05,
+            3.27,
+            3.63,
+            4.42,
+            4.92,
+            5.14,
+            5.43,
+            6.36,
+            6.65,
+            7.16,
+            7.37,
+            7.73,
+            8.09,
+            8.38,
+            8.67
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-ears/audio/es/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.25,
+            0.48,
+            0.86,
+            1.02,
+            1.4,
+            1.86,
+            2.01,
+            2.39,
+            2.54,
+            2.85,
+            3,
+            3.23,
+            3.54,
+            3.69,
+            3.84,
+            4,
+            4.84,
+            4.99,
+            5.22,
+            5.75,
+            5.91,
+            6.21,
+            7.13,
+            7.51,
+            7.97,
+            8.35,
+            8.5,
+            9.04,
+            9.34
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-ears/audio/fr/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.66,
+            1.06,
+            1.62,
+            1.94,
+            2.1,
+            2.5,
+            2.66,
+            3.22,
+            3.54,
+            3.78,
+            4.1,
+            4.26,
+            4.42,
+            5.46,
+            6.26,
+            6.42,
+            6.58,
+            7.45,
+            7.61,
+            8.09,
+            8.25,
+            8.89,
+            9.45,
+            9.85,
+            10.09,
+            10.57
+          ]
+        }
+      }
+    },
+    {
+      "id": "ears-7",
+      "image": {
+        "key": "davids-ears/page-07.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "A first leaf! Tell me more. What does it look like? Yael laughed and told and told, and Uncle David asked and listened, asked and listened.",
+        "es": "¡Una primera hoja! Cuéntame más. ¿Cómo es? Yael rió y contó y contó, y el tío David preguntó y escuchó, preguntó y escuchó.",
+        "fr": "Une première feuille ! Raconte-moi encore. Comment est-elle ? Yaël rit et raconta, raconta, et l'oncle David demanda et écouta, demanda et écouta.",
+        "he": "עלה ראשון! ספרי לי עוד. איך הוא נראה? יעל צחקה וספרה וספרה, ודוד דוד שאל והקשיב, שאל והקשיב."
+      },
+      "textNikud": "עָלֶה רִאשׁוֹן! סַפְּרִי לִי עוֹד. אֵיךְ הוּא נִרְאָה? יָעֵל צָחֲקָה וְסִפְּרָה וְסִפְּרָה, וְדוֹד דָּוִד שָׁאַל וְהִקְשִׁיב, שָׁאַל וְהִקְשִׁיב.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-ears/audio/he/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.26,
+            1.39,
+            2.14,
+            2.43,
+            3.18,
+            3.65,
+            4.03,
+            5.06,
+            5.53,
+            6.19,
+            7.13,
+            8.17,
+            8.73,
+            9.3,
+            9.86,
+            10.99,
+            11.56
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-ears/audio/en/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.25,
+            0.64,
+            1.26,
+            1.57,
+            1.72,
+            2.34,
+            2.65,
+            2.96,
+            3.11,
+            3.42,
+            4.04,
+            4.35,
+            4.89,
+            5.12,
+            5.43,
+            5.66,
+            6.05,
+            6.28,
+            6.67,
+            7.05,
+            7.44,
+            7.67,
+            8.37,
+            8.75,
+            8.98
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-ears/audio/es/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.51,
+            1.22,
+            2.03,
+            2.84,
+            3.55,
+            4.06,
+            4.67,
+            5.08,
+            5.38,
+            5.58,
+            6.09,
+            6.29,
+            6.9,
+            7.11,
+            7.31,
+            7.61,
+            8.12,
+            8.93,
+            9.14,
+            9.95,
+            10.76,
+            10.96
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-ears/audio/fr/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.4,
+            1.21,
+            1.92,
+            2.43,
+            3.54,
+            4.55,
+            5.26,
+            6.07,
+            6.58,
+            6.98,
+            7.29,
+            7.49,
+            8.3,
+            9.11,
+            9.31,
+            10.02,
+            10.53,
+            11.24,
+            11.44,
+            12.15,
+            12.86,
+            13.06
+          ]
+        }
+      }
+    },
+    {
+      "id": "ears-8",
+      "image": {
+        "key": "davids-ears/page-08.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "In the evening they watered the sprout together. The little leaf shone in the sunlight. When we truly listen, the heart grows too, like a green leaf.",
+        "es": "Al atardecer regaron el brote juntos. La hojita brillaba con la luz del sol. Cuando escuchamos de verdad, el corazón también crece, como una hoja verde.",
+        "fr": "Le soir, ils arrosèrent la pousse ensemble. La petite feuille brillait au soleil. Quand on écoute vraiment, le cœur grandit aussi, comme une feuille verte.",
+        "he": "בערב השקו שניהם את הנבט יחד. העלה הקטן זהר באור השמש. כשמקשיבים באמת, גם הלב גדל, כמו עלה ירק."
+      },
+      "textNikud": "בָּעֶרֶב הִשְׁקוּ שְׁנֵיהֶם אֶת הַנֶּבֶט יַחַד. הָעָלֶה הַקָּטָן זָהַר בְּאוֹר הַשֶּׁמֶשׁ. כְּשֶׁמַּקְשִׁיבִים בֶּאֱמֶת, גַּם הַלֵּב גָּדֵל, כְּמוֹ עָלֶה יָרֹק.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-ears/audio/he/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.66,
+            1.22,
+            1.86,
+            2.07,
+            2.63,
+            3.26,
+            3.75,
+            4.31,
+            4.66,
+            5.16,
+            6.14,
+            7.47,
+            8.1,
+            8.38,
+            8.81,
+            9.3,
+            9.72,
+            10.07
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-ears/audio/en/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.27,
+            0.52,
+            1.12,
+            1.46,
+            2.05,
+            2.31,
+            2.82,
+            3.84,
+            4.09,
+            4.6,
+            4.94,
+            5.37,
+            5.54,
+            5.79,
+            6.81,
+            7.15,
+            7.32,
+            7.75,
+            8.34,
+            8.6,
+            9.02,
+            9.45,
+            9.79,
+            10.13,
+            10.3,
+            10.72
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-ears/audio/es/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.1,
+            0.26,
+            1,
+            1.58,
+            1.74,
+            2.15,
+            2.97,
+            3.13,
+            3.63,
+            4.28,
+            4.53,
+            4.69,
+            4.94,
+            5.18,
+            5.76,
+            6.25,
+            7.07,
+            7.23,
+            7.81,
+            7.97,
+            8.55,
+            9.12,
+            9.61,
+            9.94,
+            10.19,
+            10.51
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-ears/audio/fr/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.05,
+            0.15,
+            0.53,
+            0.76,
+            1.52,
+            1.68,
+            2.12,
+            3.04,
+            3.19,
+            3.65,
+            4.18,
+            4.79,
+            4.94,
+            5.71,
+            6.09,
+            6.24,
+            6.7,
+            7.38,
+            7.54,
+            7.84,
+            8.38,
+            8.83,
+            9.21,
+            9.45,
+            9.98
+          ]
+        }
+      }
+    }
+  ],
+  "sentences": [],
+  "questions": [
+    {
+      "id": "ears-q1",
+      "prompt": {
+        "en": "Why was Yael sad?",
+        "es": "¿Por qué estaba triste Yael?",
+        "fr": "Pourquoi Yaël était-elle triste ?",
+        "he": "למה יעל הייתה עצובה?"
+      },
+      "options": {
+        "en": [
+          "Uncle David did not listen to her",
+          "The pot broke",
+          "It rained"
+        ],
+        "es": [
+          "El tío David no la escuchó",
+          "La maceta se rompió",
+          "Llovió"
+        ],
+        "fr": [
+          "L'oncle David ne l'écoutait pas",
+          "Le pot s'est cassé",
+          "Il a plu"
+        ],
+        "he": [
+          "דוד דוד לא הקשיב לה",
+          "העציץ נשבר",
+          "ירד גשם"
+        ]
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "ears-q2",
+      "prompt": {
+        "en": "What did Uncle David do when he understood?",
+        "es": "¿Qué hizo el tío David cuando lo entendió?",
+        "fr": "Qu'a fait l'oncle David quand il a compris ?",
+        "he": "מה דוד דוד עשה כשהבין?"
+      },
+      "options": {
+        "en": [
+          "Kept fixing the chair",
+          "Put down his tools and truly listened",
+          "Went to sleep"
+        ],
+        "es": [
+          "Siguió arreglando la silla",
+          "Dejó las herramientas y escuchó de verdad",
+          "Se fue a dormir"
+        ],
+        "fr": [
+          "Il a continué la chaise",
+          "Il a posé ses outils et écouté vraiment",
+          "Il est allé dormir"
+        ],
+        "he": [
+          "המשיך לתקן את הכיסא",
+          "הניח את הכלים והקשיב באמת",
+          "הלך לישון"
+        ]
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "ears-q3",
+      "prompt": {
+        "en": "What came out in Yael's pot?",
+        "es": "¿Qué salió en la maceta de Yael?",
+        "fr": "Qu'est-ce qui est sorti dans le pot de Yaël ?",
+        "he": "מה יצא בעציץ של יעל?"
+      },
+      "options": {
+        "en": [
+          "A red flower",
+          "A first green leaf",
+          "An apple"
+        ],
+        "es": [
+          "Una flor roja",
+          "Una primera hoja verde",
+          "Una manzana"
+        ],
+        "fr": [
+          "Une fleur rouge",
+          "Une première feuille verte",
+          "Une pomme"
+        ],
+        "he": [
+          "פרח אדום",
+          "עלה ירוק ראשון",
+          "תפוח"
+        ]
+      },
+      "correctIndex": 1
+    }
+  ]
+}
