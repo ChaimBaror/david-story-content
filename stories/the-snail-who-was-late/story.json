@@ -1,0 +1,1384 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "id": "the-snail-who-was-late",
+  "slug": "the-snail-who-was-late",
+  "status": "approved",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-31T11:53:08.583Z",
+  "featured": true,
+  "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+  ],
+  "level": "A2",
+  "audience": "both",
+  "ageGroup": "3-5",
+  "minutes": 5,
+  "topics": [
+    "חיות",
+    "יום הולדת",
+    "מסיבה"
+  ],
+  "values": [
+    "טוב לב",
+    "חברות",
+    "עזרה לזולת"
+  ],
+  "tags": [],
+  "titles": {
+    "en": "The Snail Who Was Late to the Party",
+    "es": "El caracol que llegó tarde a la fiesta",
+    "fr": "L'escargot en retard à la fête",
+    "he": "השבלול שאיחר למסיבה"
+  },
+  "credits": {
+    "author": "דב בר",
+    "illustrator": "דב בר",
+    "license": "כל הזכויות שמורות. מותר לשימוש אישי",
+    "source": "mystory / my1story.top — סיפור מקורי שנוצר במיוחד לאתר על ידי דב בר; בשימוש באישור הבעלים"
+  },
+  "cover": {
+    "key": "the-snail-who-was-late/cover.svg",
+    "mime": "image/svg+xml"
+  },
+  "pages": [
+    {
+      "id": "snail-1",
+      "image": {
+        "key": "the-snail-who-was-late/page-01.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "In the morning, Shuki the snail found an invitation on a leaf: \"A birthday party for the beetle! Today, by the big mushroom.\"",
+        "es": "Por la mañana, Shuki el caracol encontró una invitación en una hoja: «¡Una fiesta de cumpleaños para la mariquita! Hoy, junto al hongo grande».",
+        "fr": "Le matin, Shuki l'escargot a trouvé une invitation sur une feuille : « Une fête d'anniversaire pour la coccinelle ! Aujourd'hui, près du grand champignon. »",
+        "he": "בבוקר מצא שוקי השבלול הזמנה על עלה: ״מסיבת יום הולדת לחיפושית! היום, ליד הפטרייה הגדולה.״"
+      },
+      "textNikud": "בַּבּוֹקֶר מָצָא שׁוּקִי הַשַּׁבְּלוּל הַזְמָנָה עַל עָלֶה: ״מְסִיבַּת יוֹם הוּלֶּדֶת לְחִיפּוּשִׁית! הַיּוֹם, לְיַד הַפִּטְרִיָּיה הַגְּדוֹלָה.״",
+      "glosses": [
+        {
+          "forms": {
+            "en": "snail",
+            "es": "caracol",
+            "fr": "escargot",
+            "he": "השבלול"
+          },
+          "meaning": {
+            "en": "snail",
+            "es": "caracol",
+            "fr": "escargot",
+            "he": "שבלול"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/he/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.59,
+            0.88,
+            1.25,
+            1.82,
+            2.29,
+            2.48,
+            2.85,
+            3.32,
+            3.6,
+            4.07,
+            5,
+            5.46,
+            5.74,
+            6.41
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/en/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.29,
+            0.55,
+            1.23,
+            1.67,
+            1.92,
+            2.36,
+            2.79,
+            2.96,
+            3.83,
+            4,
+            4.09,
+            4.51,
+            4.59,
+            5.29,
+            5.72,
+            5.98,
+            6.24,
+            6.91,
+            7.42,
+            7.59,
+            7.85,
+            8.11
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/es/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.37,
+            0.54,
+            1.13,
+            1.55,
+            1.72,
+            2.32,
+            3,
+            3.25,
+            4.1,
+            4.27,
+            4.52,
+            4.94,
+            5.19,
+            5.7,
+            5.87,
+            6.72,
+            7.06,
+            7.23,
+            8.15,
+            8.48,
+            8.9,
+            9.07,
+            9.49
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/fr/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.27,
+            0.72,
+            1.11,
+            1.79,
+            1.87,
+            2.33,
+            2.56,
+            3.32,
+            3.55,
+            3.78,
+            4.32,
+            4.46,
+            4.54,
+            4.77,
+            5.07,
+            6.07,
+            6.37,
+            6.53,
+            7.29,
+            7.5,
+            8.34,
+            8.64,
+            8.8,
+            9.18,
+            10.08
+          ]
+        }
+      }
+    },
+    {
+      "id": "snail-2",
+      "image": {
+        "key": "the-snail-who-was-late/page-02.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "\"I am slow,\" said Shuki, \"so I will leave right now.\" He put a small present on his back and began to crawl.",
+        "es": "«Soy lento», dijo Shuki, «así que saldré ahora mismo». Puso un regalo pequeño en su espalda y empezó a arrastrarse.",
+        "fr": "« Je suis lent, dit Shuki, alors je pars tout de suite. » Il a mis un petit cadeau sur son dos et a commencé à ramper.",
+        "he": "״אני איטי,״ אמר שוקי, ״אז אצא כבר עכשיו.״ הוא שם מתנה קטנה על הגב והתחיל לזחול."
+      },
+      "textNikud": "״אֲנִי אִיטִּי,״ אָמַר שׁוּקִי, ״אָז אֵצֵא כְּבָר עַכְשָׁיו.״ הוּא שָׂם מַתָּנָה קְטַנָּה עַל הַגַּב וְהִתְחִיל לִזְחוֹל.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/he/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.65,
+            1.36,
+            1.89,
+            2.76,
+            3.11,
+            3.64,
+            4.17,
+            5.06,
+            5.59,
+            5.94,
+            6.65,
+            7.36,
+            7.71,
+            8.25,
+            9.31
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/en/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.21,
+            0.4,
+            0.87,
+            1.25,
+            1.8,
+            1.99,
+            2.09,
+            2.47,
+            2.94,
+            3.42,
+            3.87,
+            4.06,
+            4.34,
+            4.44,
+            4.91,
+            5.58,
+            5.77,
+            6.05,
+            6.43,
+            6.72,
+            7.19,
+            7.38
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/es/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.38,
+            0.88,
+            1.22,
+            1.73,
+            1.98,
+            2.24,
+            2.75,
+            3.18,
+            3.76,
+            4.11,
+            4.28,
+            4.79,
+            5.39,
+            5.56,
+            5.73,
+            6.33,
+            6.42,
+            6.93,
+            7.02
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/fr/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.2,
+            0.36,
+            0.67,
+            1.05,
+            1.29,
+            1.75,
+            2.14,
+            2.3,
+            2.61,
+            2.93,
+            3.08,
+            3.62,
+            3.69,
+            3.85,
+            3.93,
+            4.17,
+            4.32,
+            4.72,
+            5.19,
+            5.42,
+            5.66,
+            5.89,
+            6.05,
+            6.13,
+            6.76,
+            6.83
+          ]
+        }
+      }
+    },
+    {
+      "id": "snail-3",
+      "image": {
+        "key": "the-snail-who-was-late/page-03.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "On the way he met an ant. She was pulling a huge crumb and could not move it. \"Wait, I will help,\" said Shuki, and he pushed with her all the way to the nest.",
+        "es": "En el camino se encontró con una hormiga. Arrastraba una miga enorme y no podía moverla. «Espera, yo te ayudo», dijo Shuki, y empujó con ella hasta el nido.",
+        "fr": "En chemin, il a rencontré une fourmi. Elle tirait une énorme miette et n'arrivait pas à la déplacer. « Attends, je vais t'aider », dit Shuki, et il a poussé avec elle jusqu'au nid.",
+        "he": "בדרך פגש נמלה. היא משכה פירור ענק ולא הצליחה להזיז אותו. ״חכי, אני אעזור,״ אמר שוקי, ודחף יחד איתה עד הקן."
+      },
+      "textNikud": "בַּדֶּרֶךְ פָּגַשׁ נְמָלָה. הִיא מָשְׁכָה פֵּירוּר עֲנָק וְלֹא הִצְלִיחָה לְהָזִיז אוֹתוֹ. ״חַכִּי, אֲנִי אֶעֱזוֹר,״ אָמַר שׁוּקִי, וְדָחַף יַחַד אִיתָּהּ עַד הַקֵּן.",
+      "glosses": [
+        {
+          "forms": {
+            "en": "ant",
+            "es": "hormiga",
+            "fr": "fourmi",
+            "he": "נמלה"
+          },
+          "meaning": {
+            "en": "ant",
+            "es": "hormiga",
+            "fr": "fourmi",
+            "he": "נמלה"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/he/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.78,
+            1.27,
+            2.23,
+            2.72,
+            3.38,
+            4.21,
+            4.7,
+            5.19,
+            6.18,
+            7.01,
+            7.96,
+            8.6,
+            9.1,
+            9.92,
+            10.41,
+            11.22,
+            11.88,
+            12.37,
+            13.03,
+            13.36
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/en/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.3,
+            0.58,
+            0.85,
+            1.04,
+            1.31,
+            1.49,
+            1.93,
+            2.21,
+            2.48,
+            3.13,
+            3.22,
+            3.58,
+            4.04,
+            4.32,
+            4.78,
+            5.05,
+            5.42,
+            5.77,
+            6.21,
+            6.31,
+            6.67,
+            7.12,
+            7.49,
+            8.03,
+            8.3,
+            8.48,
+            9.03,
+            9.4,
+            9.68,
+            9.95,
+            10.23,
+            10.5,
+            10.68,
+            10.96
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/es/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.31,
+            0.49,
+            1.05,
+            1.24,
+            1.99,
+            2.27,
+            2.55,
+            3.37,
+            4.3,
+            4.58,
+            4.95,
+            5.51,
+            5.61,
+            5.79,
+            6.26,
+            7.08,
+            7.72,
+            7.91,
+            8.1,
+            8.65,
+            9.02,
+            9.57,
+            9.66,
+            10.22,
+            10.5,
+            10.87,
+            11.34,
+            11.53
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/fr/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.27,
+            0.79,
+            0.94,
+            1.02,
+            1.7,
+            1.93,
+            2.52,
+            2.82,
+            3.28,
+            3.51,
+            3.96,
+            4.42,
+            4.57,
+            5.25,
+            5.48,
+            5.55,
+            5.7,
+            6.45,
+            6.52,
+            7.12,
+            7.27,
+            7.57,
+            8.03,
+            8.17,
+            8.4,
+            8.84,
+            9,
+            9.15,
+            9.22,
+            9.68,
+            9.98,
+            10.28,
+            10.82
+          ]
+        }
+      }
+    },
+    {
+      "id": "snail-4",
+      "image": {
+        "key": "the-snail-who-was-late/page-04.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Then rain began to fall. A wet butterfly trembled on a stem. \"Come, hide next to my shell,\" said Shuki. They waited together until the rain ended.",
+        "es": "Después empezó a llover. Una mariposa mojada temblaba en un tallo. «Ven, escóndete junto a mi caparazón», dijo Shuki. Esperaron juntos hasta que terminó la lluvia.",
+        "fr": "Puis la pluie a commencé à tomber. Un papillon mouillé tremblait sur une tige. « Viens, cache-toi près de ma coquille », dit Shuki. Ils ont attendu ensemble jusqu'à la fin de la pluie.",
+        "he": "אחר כך התחיל לרדת גשם. פרפר רטוב רעד על גבעול. ״בוא, תתחבא ליד הקונכייה שלי,״ אמר שוקי. הם חיכו יחד עד שהגשם נגמר."
+      },
+      "textNikud": "אַחַר כָּךְ הִתְחִיל לָרֶדֶת גֶּשֶׁם. פַּרְפַּר רָטוֹב רָעַד עַל גִּבְעוֹל. ״בּוֹא, תִּתְחַבֵּא לְיַד הַקּוֹנְכִיָּיה שֶׁלִּי,״ אָמַר שׁוּקִי. הֵם חִיכּוּ יַחַד עַד שֶׁהַגֶּשֶׁם נִגְמַר.",
+      "glosses": [
+        {
+          "forms": {
+            "en": "butterfly",
+            "es": "mariposa",
+            "fr": "papillon",
+            "he": "פרפר"
+          },
+          "meaning": {
+            "en": "butterfly",
+            "es": "mariposa",
+            "fr": "papillon",
+            "he": "פרפר"
+          }
+        },
+        {
+          "forms": {
+            "en": "shell",
+            "es": "caparazón",
+            "fr": "coquille",
+            "he": "הקונכייה"
+          },
+          "meaning": {
+            "en": "shell",
+            "es": "caparazón",
+            "fr": "coquille",
+            "he": "קונכייה"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/he/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.45,
+            0.67,
+            1.23,
+            1.67,
+            2.2,
+            2.65,
+            3.09,
+            3.42,
+            3.65,
+            4.4,
+            4.83,
+            5.39,
+            5.72,
+            6.61,
+            6.94,
+            7.27,
+            7.91,
+            8.14,
+            8.58,
+            8.91,
+            9.13,
+            9.69
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/en/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.51,
+            0.9,
+            1.38,
+            1.57,
+            2.14,
+            2.23,
+            2.52,
+            3.4,
+            4.17,
+            4.37,
+            4.46,
+            5.03,
+            5.5,
+            5.89,
+            6.27,
+            6.47,
+            6.66,
+            7.23,
+            7.62,
+            8.28,
+            8.67,
+            9.25,
+            10.02,
+            10.51,
+            10.8,
+            11.19
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/es/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.72,
+            1.23,
+            1.32,
+            1.99,
+            2.24,
+            2.93,
+            3.44,
+            4.13,
+            4.3,
+            4.47,
+            5.05,
+            5.39,
+            6.16,
+            6.59,
+            6.67,
+            6.84,
+            7.69,
+            8.03,
+            8.61,
+            9.39,
+            9.9,
+            10.33,
+            10.58,
+            11.18,
+            11.36
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/fr/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.42,
+            0.57,
+            0.95,
+            1.02,
+            1.62,
+            1.7,
+            2.28,
+            2.43,
+            3.03,
+            3.56,
+            4.24,
+            4.46,
+            4.69,
+            5.12,
+            5.2,
+            5.64,
+            6.24,
+            6.54,
+            6.69,
+            6.84,
+            7.44,
+            7.58,
+            7.81,
+            8.32,
+            8.54,
+            8.77,
+            9.3,
+            9.9,
+            10.35,
+            10.5,
+            10.72,
+            10.87,
+            11.02
+          ]
+        }
+      }
+    },
+    {
+      "id": "snail-5",
+      "image": {
+        "key": "the-snail-who-was-late/page-05.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "The sun had already gone down. Shuki crawled and crawled. \"Quick, quick,\" he said to himself, but his legs... wait, a snail has no legs at all!",
+        "es": "El sol ya se había puesto. Shuki se arrastró y se arrastró. «Rápido, rápido», se dijo, pero sus piernas... ¡espera, un caracol no tiene piernas!",
+        "fr": "Le soleil s'était déjà couché. Shuki a rampé et rampé. « Vite, vite », se dit-il, mais ses jambes... attends, un escargot n'a pas de jambes du tout !",
+        "he": "השמש כבר ירדה. שוקי זחל וזחל. ״מהר, מהר,״ אמר לעצמו, אבל הרגליים... רגע, לשבלול אין רגליים בכלל!"
+      },
+      "textNikud": "הַשֶּׁמֶשׁ כְּבָר יָרְדָה. שׁוּקִי זָחַל וְזָחַל. ״מַהֵר, מַהֵר,״ אָמַר לְעַצְמוֹ, אֲבָל הָרַגְלַיִים... רֶגַע, לַשַּׁבְּלוּל אֵין רַגְלַיִים בִּכְלָל!",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/he/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.59,
+            0.94,
+            1.62,
+            2.09,
+            2.45,
+            3.13,
+            3.58,
+            3.93,
+            4.29,
+            4.98,
+            5.33,
+            6.36,
+            6.82,
+            7.52,
+            7.88,
+            8.58
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/en/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.39,
+            0.66,
+            0.94,
+            1.57,
+            1.93,
+            2.46,
+            2.91,
+            3.54,
+            3.82,
+            4.61,
+            5.15,
+            5.68,
+            5.86,
+            6.22,
+            6.4,
+            7.12,
+            7.39,
+            7.66,
+            8.18,
+            8.63,
+            8.72,
+            9.17,
+            9.44,
+            9.62,
+            9.99,
+            10.17
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/es/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.3,
+            0.57,
+            0.76,
+            0.94,
+            1.39,
+            2.1,
+            2.56,
+            2.74,
+            3.47,
+            3.56,
+            3.74,
+            4.63,
+            5.26,
+            5.88,
+            6.06,
+            6.51,
+            6.87,
+            7.14,
+            7.94,
+            8.57,
+            8.75,
+            9.39,
+            9.57,
+            10.02
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/fr/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.28,
+            0.76,
+            1.24,
+            1.56,
+            2.18,
+            2.58,
+            2.66,
+            3.05,
+            3.21,
+            3.76,
+            3.84,
+            4.23,
+            4.54,
+            4.69,
+            4.85,
+            5.32,
+            5.64,
+            5.88,
+            6.5,
+            7.13,
+            7.29,
+            7.93,
+            8.09,
+            8.33,
+            8.49,
+            8.97,
+            9.13,
+            9.44
+          ]
+        }
+      }
+    },
+    {
+      "id": "snail-6",
+      "image": {
+        "key": "the-snail-who-was-late/page-06.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "When he reached the big mushroom, it was already dark. The balloons rested on the grass. The party was over. Shuki lowered his head.",
+        "es": "Cuando llegó al hongo grande, ya era de noche. Los globos descansaban en la hierba. La fiesta había terminado. Shuki bajó la cabeza.",
+        "fr": "Quand il est arrivé au grand champignon, il faisait déjà nuit. Les ballons reposaient sur l'herbe. La fête était finie. Shuki a baissé la tête.",
+        "he": "כשהגיע לפטרייה הגדולה, כבר היה חושך. הבלונים נחו על הדשא. המסיבה נגמרה. שוקי הוריד את הראש."
+      },
+      "textNikud": "כְּשֶׁהִגִּיעַ לַפִּטְרִיָּיה הַגְּדוֹלָה, כְּבָר הָיָה חוֹשֶׁךְ. הַבָּלוֹנִים נָחוּ עַל הַדֶּשֶׁא. הַמְּסִיבָּה נִגְמְרָה. שׁוּקִי הוֹרִיד אֶת הָרֹאשׁ.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/he/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.8,
+            1.59,
+            2.36,
+            2.7,
+            3.04,
+            3.69,
+            4.48,
+            4.82,
+            5.04,
+            5.7,
+            6.37,
+            7.14,
+            7.59,
+            8.15,
+            8.38
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/en/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.44,
+            0.59,
+            1.14,
+            1.38,
+            1.62,
+            2.32,
+            2.48,
+            2.71,
+            3.26,
+            3.72,
+            3.96,
+            4.59,
+            5.06,
+            5.22,
+            5.46,
+            5.99,
+            6.23,
+            6.62,
+            6.86,
+            7.32,
+            7.71,
+            8.26,
+            8.5
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/es/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.6,
+            1,
+            1.16,
+            1.56,
+            2.11,
+            2.27,
+            2.51,
+            2.67,
+            3.22,
+            3.46,
+            3.94,
+            4.82,
+            4.98,
+            5.14,
+            5.77,
+            5.93,
+            6.41,
+            6.81,
+            7.67,
+            8.07,
+            8.39,
+            8.55
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/fr/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.47,
+            0.62,
+            0.83,
+            1.25,
+            1.39,
+            1.75,
+            2.52,
+            2.66,
+            3.16,
+            3.44,
+            3.85,
+            4.06,
+            4.56,
+            5.26,
+            5.48,
+            6.03,
+            6.17,
+            6.45,
+            6.81,
+            7.29,
+            7.64,
+            7.71,
+            8.14,
+            8.28
+          ]
+        }
+      }
+    },
+    {
+      "id": "snail-7",
+      "image": {
+        "key": "the-snail-who-was-late/page-07.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "\"Shuki!\" called the beetle. \"The ant and the butterfly told us why you were late. We saved you the biggest slice!\"",
+        "es": "«¡Shuki!», gritó la mariquita. «La hormiga y la mariposa nos contaron por qué llegaste tarde. ¡Te guardamos la porción más grande!»",
+        "fr": "« Shuki ! » a crié la coccinelle. « La fourmi et le papillon nous ont dit pourquoi tu étais en retard. Nous t'avons gardé la plus grande part ! »",
+        "he": "״שוקי!״ קראה החיפושית. ״הנמלה והפרפר סיפרו לנו למה איחרת. שמרנו לך את הפרוסה הכי גדולה!״"
+      },
+      "textNikud": "״שׁוּקִי!״ קָרְאָה הַחִיפּוּשִׁית. ״הַנְּמָלָה וְהַפַּרְפַּר סִיפְּרוּ לָנוּ לָמָּה אִיחַרְתָּ. שָׁמַרְנוּ לְךָ אֶת הַפְּרוּסָה הֲכִי גְּדוֹלָה!״",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/he/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.51,
+            0.91,
+            1.87,
+            2.36,
+            2.96,
+            3.45,
+            3.74,
+            4.04,
+            4.71,
+            5.2,
+            5.4,
+            5.59,
+            6.18,
+            6.48
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/en/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.64,
+            1.11,
+            1.34,
+            1.94,
+            2.17,
+            2.4,
+            2.64,
+            2.87,
+            3.56,
+            3.87,
+            4.02,
+            4.26,
+            4.49,
+            4.8,
+            5.24,
+            5.4,
+            5.78,
+            6.02,
+            6.25,
+            6.79
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/es/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.62,
+            1.04,
+            1.21,
+            2.13,
+            2.3,
+            2.89,
+            2.98,
+            3.15,
+            3.82,
+            4.08,
+            4.76,
+            5.01,
+            5.27,
+            5.95,
+            6.52,
+            6.69,
+            7.46,
+            7.62,
+            8.22,
+            8.47
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/fr/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.19,
+            0.54,
+            0.73,
+            0.8,
+            0.87,
+            1.15,
+            1.29,
+            2.11,
+            2.18,
+            2.32,
+            2.74,
+            2.88,
+            3.02,
+            3.58,
+            3.85,
+            4.06,
+            4.27,
+            4.83,
+            4.97,
+            5.32,
+            5.46,
+            6,
+            6.28,
+            6.7,
+            7.04,
+            7.18,
+            7.46,
+            7.88,
+            8.16,
+            8.35
+          ]
+        }
+      }
+    },
+    {
+      "id": "snail-8",
+      "image": {
+        "key": "the-snail-who-was-late/page-08.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "The fireflies lit small lights, and everyone danced again. It was the second party of that day, and Shuki arrived exactly on time.",
+        "es": "Las luciérnagas encendieron lucecitas y todos bailaron otra vez. Era la segunda fiesta de ese día, y Shuki llegó justo a tiempo.",
+        "fr": "Les lucières ont allumé de petites lumières, et tout le monde a dansé de nouveau. C'était la deuxième fête de la journée, et Shuki est arrivé juste à temps.",
+        "he": "הגחליליות הדליקו אורות קטנים, וכולם רקדו שוב. זאת הייתה המסיבה השנייה של אותו יום, ושוקי הגיע אליה בדיוק בזמן."
+      },
+      "textNikud": "הַגַּחְלִילִיּוֹת הִדְלִיקוּ אוֹרוֹת קְטַנִּים, וְכוּלָּם רָקְדוּ שׁוּב. זֹאת הָיְיתָה הַמְּסִיבָּה הַשְּׁנִיָּיה שֶׁל אוֹתוֹ יוֹם, וְשׁוּקִי הִגִּיעַ אֵלֶיהָ בְּדִיּוּק בַּזְּמַן.",
+      "glosses": [
+        {
+          "forms": {
+            "en": "fireflies",
+            "es": "luciérnagas",
+            "fr": "lucières",
+            "he": "הגחליליות"
+          },
+          "meaning": {
+            "en": "fireflies",
+            "es": "luciérnagas",
+            "fr": "lucières",
+            "he": "גחליליות"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/he/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.97,
+            1.54,
+            2.02,
+            2.57,
+            3.05,
+            3.43,
+            3.88,
+            4.17,
+            4.64,
+            5.21,
+            5.78,
+            5.97,
+            6.35,
+            6.72,
+            7.19,
+            7.57,
+            7.95,
+            8.42
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/en/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.36,
+            1.08,
+            1.32,
+            1.72,
+            2.27,
+            2.51,
+            3.15,
+            3.63,
+            4.17,
+            4.33,
+            4.57,
+            4.81,
+            5.29,
+            5.69,
+            5.85,
+            6.17,
+            6.48,
+            6.72,
+            7.12,
+            7.68,
+            8.24,
+            8.4
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/es/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.39,
+            1.38,
+            2.37,
+            3.18,
+            3.27,
+            3.72,
+            4.44,
+            4.8,
+            5.24,
+            5.51,
+            5.69,
+            6.32,
+            6.86,
+            7.04,
+            7.31,
+            7.66,
+            7.75,
+            8.2,
+            8.65,
+            9.1,
+            9.19
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "the-snail-who-was-late/audio/fr/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.33,
+            0.91,
+            1.12,
+            1.55,
+            1.7,
+            2.2,
+            2.83,
+            2.98,
+            3.26,
+            3.41,
+            3.76,
+            3.84,
+            4.19,
+            4.34,
+            4.97,
+            5.4,
+            5.54,
+            6.11,
+            6.4,
+            6.54,
+            6.69,
+            7.25,
+            7.39,
+            7.75,
+            7.97,
+            8.4,
+            8.75,
+            8.83
+          ]
+        }
+      }
+    }
+  ],
+  "sentences": [],
+  "questions": [
+    {
+      "id": "snail-q1",
+      "prompt": {
+        "en": "Why was Shuki late to the party?",
+        "es": "¿Por qué Shuki llegó tarde a la fiesta?",
+        "fr": "Pourquoi Shuki était-il en retard à la fête ?",
+        "he": "למה שוקי איחר למסיבה?"
+      },
+      "options": {
+        "en": [
+          "He stopped to help the ant and the butterfly",
+          "He slept all day",
+          "He lost the invitation"
+        ],
+        "es": [
+          "Se detuvo a ayudar a la hormiga y a la mariposa",
+          "Durmió todo el día",
+          "Perdió la invitación"
+        ],
+        "fr": [
+          "Il s'est arrêté pour aider la fourmi et le papillon",
+          "Il a dormi toute la journée",
+          "Il a perdu l'invitation"
+        ],
+        "he": [
+          "הוא עצר לעזור לנמלה ולפרפר",
+          "הוא ישן כל היום",
+          "הוא איבד את ההזמנה"
+        ]
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "snail-q2",
+      "prompt": {
+        "en": "Who told the beetle why Shuki was late?",
+        "es": "¿Quién le contó a la mariquita por qué Shuki llegó tarde?",
+        "fr": "Qui a dit à la coccinelle pourquoi Shuki était en retard ?",
+        "he": "מי סיפר לחיפושית למה שוקי איחר?"
+      },
+      "options": {
+        "en": [
+          "The fireflies",
+          "The ant and the butterfly",
+          "Nobody"
+        ],
+        "es": [
+          "Las luciérnagas",
+          "La hormiga y la mariposa",
+          "Nadie"
+        ],
+        "fr": [
+          "Les lucières",
+          "La fourmi et le papillon",
+          "Personne"
+        ],
+        "he": [
+          "הגחליליות",
+          "הנמלה והפרפר",
+          "אף אחד"
+        ]
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "snail-q3",
+      "prompt": {
+        "en": "What did the friends save for Shuki?",
+        "es": "¿Qué guardaron los amigos para Shuki?",
+        "fr": "Qu'est-ce que les amis ont gardé pour Shuki ?",
+        "he": "מה החברים שמרו לשוקי?"
+      },
+      "options": {
+        "en": [
+          "A balloon",
+          "A present",
+          "The biggest slice"
+        ],
+        "es": [
+          "Un globo",
+          "Un regalo",
+          "La porción más grande"
+        ],
+        "fr": [
+          "Un ballon",
+          "Un cadeau",
+          "La plus grande part"
+        ],
+        "he": [
+          "בלון",
+          "מתנה",
+          "את הפרוסה הכי גדולה"
+        ]
+      },
+      "correctIndex": 2
+    }
+  ]
+}
