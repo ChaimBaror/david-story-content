@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "exportedAt": "2026-12-31T18:29:30.352419Z",
+ "exportedAt": "2026-12-31T19:01:27.000Z",
  "stories": [
   {
    "slug": "little-star-goes-to-sleep",
@@ -527,6 +527,48 @@
     "fr"
    ],
    "hasMixed": false
+  },
+  {
+   "slug": "davids-guest-4-family",
+   "status": "approved",
+   "publishedAt": "2026-12-31",
+   "updatedAt": "2026-12-31T19:01:27.000Z",
+   "contentVersion": 1,
+   "featured": false,
+   "level": "A1",
+   "audience": "kids",
+   "ageGroup": "3-5",
+   "minutes": 3,
+   "topics": [
+    "חברות",
+    "חינוך ביתי"
+   ],
+   "values": [
+    "משפחה"
+   ],
+   "tags": [
+    "משפחה",
+    "תמונות",
+    "ביקור",
+    "אורחים"
+   ],
+   "titles": {
+    "he": "המשפחה באה לבקר",
+    "en": "The Family Comes to Visit",
+    "es": "La familia viene de visita",
+    "fr": "La famille vient en visite"
+   },
+   "cover": {
+    "key": "davids-guest-4-family/cover.svg",
+    "mime": "image/svg+xml"
+   },
+   "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+   ],
+   "hasMixed": true
   }
  ]
 }

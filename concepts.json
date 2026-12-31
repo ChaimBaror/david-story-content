@@ -944,5 +944,245 @@
         "הקשת"
       ]
     }
+  },
+  {
+    "id": "mother",
+    "topic": "family",
+    "forms": {
+      "he": "אמא",
+      "en": "mom",
+      "es": "mamá",
+      "fr": "maman",
+      "ar": "أم"
+    },
+    "variants": {
+      "he": [
+        "אמא"
+      ],
+      "en": [
+        "mom"
+      ],
+      "es": [
+        "mamá"
+      ],
+      "fr": [
+        "maman"
+      ],
+      "ar": [
+        "أم",
+        "الأم"
+      ]
+    }
+  },
+  {
+    "id": "father",
+    "topic": "family",
+    "forms": {
+      "he": "אבא",
+      "en": "dad",
+      "es": "papá",
+      "fr": "papa",
+      "ar": "أب"
+    },
+    "variants": {
+      "he": [
+        "אבא"
+      ],
+      "en": [
+        "dad"
+      ],
+      "es": [
+        "papá"
+      ],
+      "fr": [
+        "papa"
+      ],
+      "ar": [
+        "أب",
+        "الأب"
+      ]
+    }
+  },
+  {
+    "id": "brother",
+    "topic": "family",
+    "forms": {
+      "he": "אח",
+      "en": "brother",
+      "es": "hermano",
+      "fr": "frère",
+      "ar": "أخ"
+    },
+    "variants": {
+      "he": [
+        "אח",
+        "האח"
+      ],
+      "en": [
+        "brother"
+      ],
+      "es": [
+        "hermano"
+      ],
+      "fr": [
+        "frère"
+      ],
+      "ar": [
+        "أخ",
+        "الأخ"
+      ]
+    }
+  },
+  {
+    "id": "sister",
+    "topic": "family",
+    "forms": {
+      "he": "אחות",
+      "en": "sister",
+      "es": "hermana",
+      "fr": "sœur",
+      "ar": "أخت"
+    },
+    "variants": {
+      "he": [
+        "אחות",
+        "האחות"
+      ],
+      "en": [
+        "sister"
+      ],
+      "es": [
+        "hermana"
+      ],
+      "fr": [
+        "sœur"
+      ],
+      "ar": [
+        "أخت",
+        "الأخت"
+      ]
+    }
+  },
+  {
+    "id": "grandfather",
+    "topic": "family",
+    "forms": {
+      "he": "סבא",
+      "en": "grandpa",
+      "es": "abuelo",
+      "fr": "grand-père",
+      "ar": "جد"
+    },
+    "variants": {
+      "he": [
+        "סבא"
+      ],
+      "en": [
+        "grandpa"
+      ],
+      "es": [
+        "abuelo"
+      ],
+      "fr": [
+        "grand-père"
+      ],
+      "ar": [
+        "جد",
+        "الجد",
+        "للجد"
+      ]
+    }
+  },
+  {
+    "id": "grandmother",
+    "topic": "family",
+    "forms": {
+      "he": "סבתא",
+      "en": "grandma",
+      "es": "abuela",
+      "fr": "grand-mère",
+      "ar": "جدة"
+    },
+    "variants": {
+      "he": [
+        "סבתא"
+      ],
+      "en": [
+        "grandma"
+      ],
+      "es": [
+        "abuela"
+      ],
+      "fr": [
+        "grand-mère"
+      ],
+      "ar": [
+        "جدة",
+        "الجدة"
+      ]
+    }
+  },
+  {
+    "id": "baby",
+    "topic": "family",
+    "forms": {
+      "he": "תינוק",
+      "en": "baby",
+      "es": "bebé",
+      "fr": "bébé",
+      "ar": "رضيع"
+    },
+    "variants": {
+      "he": [
+        "תינוק",
+        "התינוק",
+        "לתינוק"
+      ],
+      "en": [
+        "baby"
+      ],
+      "es": [
+        "bebé"
+      ],
+      "fr": [
+        "bébé"
+      ],
+      "ar": [
+        "رضيع",
+        "الرضيع",
+        "رضيعا",
+        "للرضيع"
+      ]
+    }
+  },
+  {
+    "id": "family",
+    "topic": "family",
+    "forms": {
+      "he": "משפחה",
+      "en": "family",
+      "es": "familia",
+      "fr": "famille",
+      "ar": "عائلة"
+    },
+    "variants": {
+      "he": [
+        "משפחה",
+        "המשפחה"
+      ],
+      "en": [
+        "family"
+      ],
+      "es": [
+        "familia"
+      ],
+      "fr": [
+        "famille"
+      ],
+      "ar": [
+        "عائلة",
+        "العائلة"
+      ]
+    }
   }
 ]
