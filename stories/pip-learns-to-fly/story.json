@@ -1,0 +1,1024 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "id": "pip-learns-to-fly",
+  "slug": "pip-learns-to-fly",
+  "status": "approved",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-31T11:53:08.583Z",
+  "featured": false,
+  "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+  ],
+  "level": "A2",
+  "audience": "kids",
+  "ageGroup": "3-5",
+  "minutes": 4,
+  "topics": [
+    "חיות",
+    "טבע"
+  ],
+  "values": [
+    "אומץ",
+    "התגברות על פחד"
+  ],
+  "tags": [],
+  "titles": {
+    "en": "Pip the Chick Learns to Fly",
+    "es": "Pip, el pajarito, aprende a volar",
+    "fr": "Pip l'oisillon apprend à voler",
+    "he": "פיפ הגוזל לומד לעוף"
+  },
+  "credits": {
+    "author": "סיפור מקורי של סיפורי דוד",
+    "illustrator": "סיפורי דוד",
+    "source": "סיפור מקורי של סיפורי דוד"
+  },
+  "cover": {
+    "key": "pip-learns-to-fly/cover.svg",
+    "mime": "image/svg+xml"
+  },
+  "pages": [
+    {
+      "id": "pip-1",
+      "image": {
+        "key": "pip-learns-to-fly/page-01.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "On a high branch lived a little chick named Pip. Pip loved to sing, but he was afraid to fly.",
+        "es": "En una rama alta vivía un pajarito llamado Pip. A Pip le encantaba cantar, pero tenía miedo de volar.",
+        "fr": "Sur une branche haute vivait un petit oisillon nommé Pip. Pip adorait chanter, mais il avait peur de voler.",
+        "he": "על ענף גבוה גר גוזל קטן בשם פיפ. פיפ אהב לשיר, אבל פחד לעוף."
+      },
+      "textNikud": "עַל עָנָף גָּבֹהַּ גָּר גּוֹזָל קָטָן בְּשֵׁם פִּיפּ. פִּיפּ אָהַב לָשִׁיר, אֲבָל פָּחַד לָעוּף.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/he/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.49,
+            0.96,
+            1.43,
+            1.8,
+            2.36,
+            2.83,
+            3.29,
+            3.94,
+            4.41,
+            4.88,
+            5.62,
+            6.09,
+            6.56
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/en/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.37,
+            0.56,
+            0.93,
+            1.43,
+            1.86,
+            2.05,
+            2.54,
+            2.98,
+            3.41,
+            3.85,
+            4.16,
+            4.6,
+            4.84,
+            5.34,
+            5.65,
+            5.9,
+            6.21,
+            6.71,
+            6.96
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/es/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.42,
+            0.8,
+            1.25,
+            1.7,
+            2.22,
+            2.52,
+            3.28,
+            3.95,
+            4.48,
+            4.7,
+            5.08,
+            5.38,
+            6.21,
+            6.96,
+            7.41,
+            7.93,
+            8.46,
+            8.76
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/fr/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.46,
+            0.8,
+            1.42,
+            1.89,
+            2.44,
+            2.71,
+            3.19,
+            3.87,
+            4.35,
+            4.83,
+            5.17,
+            5.78,
+            6.54,
+            6.94,
+            7.22,
+            7.7,
+            8.11,
+            8.38
+          ]
+        }
+      }
+    },
+    {
+      "id": "pip-2",
+      "image": {
+        "key": "pip-learns-to-fly/page-02.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Every morning, Mother Bird said: \"Today you will try, Pip.\" Pip looked down and trembled.",
+        "es": "Cada mañana, mamá pájaro decía: —Hoy lo intentarás, Pip. Pip miraba hacia abajo y temblaba.",
+        "fr": "Chaque matin, maman oiseau disait : « Aujourd'hui, tu essaieras, Pip. » Pip regardait en bas et tremblait.",
+        "he": "בכל בוקר אמא ציפור אמרה: \"היום תנסה, פיפ.\" פיפ הסתכל למטה ורעד."
+      },
+      "textNikud": "בְּכָל בֹּקֶר אִמָּא צִפּוֹר אָמְרָה: \"הַיּוֹם תְּנַסֶּה, פִּיפּ.\" פִּיפּ הִסְתַּכֵּל לְמַטָּה וְרָעַד.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/he/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.59,
+            1.07,
+            1.54,
+            2.11,
+            2.87,
+            3.43,
+            4.19,
+            4.66,
+            5.14,
+            5.8,
+            6.37
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/en/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.56,
+            1.26,
+            1.76,
+            2.14,
+            2.65,
+            3.09,
+            3.4,
+            3.78,
+            4.23,
+            4.54,
+            4.86,
+            5.36,
+            5.74,
+            6.06
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/es/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.56,
+            1.3,
+            1.74,
+            2.33,
+            2.99,
+            3.36,
+            3.65,
+            4.68,
+            5.19,
+            5.56,
+            6.15,
+            6.66,
+            7.18,
+            7.4
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/fr/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.59,
+            1.13,
+            1.54,
+            2.02,
+            2.49,
+            2.73,
+            2.85,
+            3.67,
+            3.91,
+            4.68,
+            5.1,
+            5.22,
+            5.51,
+            6.16,
+            6.4,
+            6.7,
+            6.93
+          ]
+        }
+      }
+    },
+    {
+      "id": "pip-3",
+      "image": {
+        "key": "pip-learns-to-fly/page-03.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "His friends already flew over the roofs. \"Come with us!\" they called. Pip stayed on the branch.",
+        "es": "Sus amigos ya volaban sobre los tejados. —¡Ven con nosotros! —llamaban. Pip se quedaba en la rama.",
+        "fr": "Ses amis volaient déjà au-dessus des toits. « Viens avec nous ! » appelaient-ils. Pip restait sur la branche.",
+        "he": "החברים שלו כבר עפו מעל הגגות. \"בוא איתנו!\" הם קראו. פיפ נשאר על הענף."
+      },
+      "textNikud": "הַחֲבֵרִים שֶׁלּוֹ כְּבָר עָפוּ מֵעַל הַגַּגּוֹת. \"בּוֹא אִתָּנוּ!\" הֵם קָרְאוּ. פִּיפּ נִשְׁאַר עַל הֶעָנָף.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/he/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.9,
+            1.39,
+            1.88,
+            2.37,
+            2.86,
+            3.74,
+            4.23,
+            4.81,
+            5.21,
+            5.99,
+            6.48,
+            7.06,
+            7.45
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/en/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.4,
+            0.9,
+            1.4,
+            1.74,
+            2.07,
+            2.35,
+            2.85,
+            3.18,
+            3.52,
+            3.74,
+            4.07,
+            4.63,
+            4.91,
+            5.36,
+            5.58,
+            5.86
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/es/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.44,
+            0.96,
+            1.22,
+            1.8,
+            2.25,
+            2.57,
+            3.28,
+            3.6,
+            3.92,
+            4.69,
+            5.47,
+            5.79,
+            6.05,
+            6.63,
+            6.89,
+            7.14
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/fr/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.37,
+            0.68,
+            1.18,
+            1.48,
+            1.99,
+            2.24,
+            2.7,
+            2.8,
+            3.15,
+            3.45,
+            3.76,
+            3.96,
+            4.06,
+            4.92,
+            5.17,
+            5.63,
+            5.88,
+            6.08
+          ]
+        }
+      }
+    },
+    {
+      "id": "pip-4",
+      "image": {
+        "key": "pip-learns-to-fly/page-04.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "One day a strong wind blew, and the branch swayed from side to side.",
+        "es": "Un día sopló un viento fuerte y la rama se balanceó de un lado a otro.",
+        "fr": "Un jour, un vent fort souffla et la branche se balança d'un côté à l'autre.",
+        "he": "יום אחד רוח חזקה נשבה, והענף התנדנד מצד לצד."
+      },
+      "textNikud": "יוֹם אֶחָד רוּחַ חֲזָקָה נָשְׁבָה, וְהֶעָנָף הִתְנַדְנֵד מִצַּד לְצַד.",
+      "glosses": [
+        {
+          "forms": {
+            "en": "wind",
+            "es": "viento",
+            "fr": "vent",
+            "he": "רוח"
+          },
+          "meaning": {
+            "en": "wind",
+            "es": "viento",
+            "fr": "vent",
+            "he": "רוח"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/he/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.66,
+            1.2,
+            1.73,
+            2.38,
+            3.24,
+            4,
+            4.86,
+            5.39
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/en/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.41,
+            0.7,
+            0.88,
+            1.35,
+            1.7,
+            2.16,
+            2.45,
+            2.75,
+            3.21,
+            3.68,
+            4.03,
+            4.38,
+            4.61
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/es/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.39,
+            0.73,
+            1.21,
+            1.48,
+            2.02,
+            2.57,
+            2.77,
+            3.04,
+            3.45,
+            3.72,
+            4.4,
+            4.68,
+            4.95,
+            5.36,
+            5.56
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/fr/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.38,
+            0.9,
+            1.16,
+            1.56,
+            1.95,
+            2.53,
+            2.8,
+            3.06,
+            3.64,
+            3.91,
+            4.49,
+            4.82,
+            5.21,
+            5.41
+          ]
+        }
+      }
+    },
+    {
+      "id": "pip-5",
+      "image": {
+        "key": "pip-learns-to-fly/page-05.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Pip spread his little wings... and jumped!",
+        "es": "Pip abrió sus pequeñas alas... ¡y saltó!",
+        "fr": "Pip ouvrit ses petites ailes... et sauta !",
+        "he": "פיפ פרש את הכנפיים הקטנות... וקפץ!"
+      },
+      "textNikud": "פִּיפּ פָּרַשׂ אֶת הַכְּנָפַיִם הַקְּטַנּוֹת... וְקָפַץ!",
+      "glosses": [
+        {
+          "forms": {
+            "en": "wings",
+            "es": "alas",
+            "fr": "ailes",
+            "he": "הכנפיים"
+          },
+          "meaning": {
+            "en": "wings",
+            "es": "alas",
+            "fr": "ailes",
+            "he": "כנפיים"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/he/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.62,
+            1.12,
+            1.51,
+            2.31,
+            3.31
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/en/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.45,
+            0.97,
+            1.3,
+            1.82,
+            2.41,
+            2.74
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/es/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.48,
+            0.99,
+            1.35,
+            2.08,
+            2.66,
+            2.87
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/fr/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.41,
+            0.89,
+            1.18,
+            1.71,
+            2.24,
+            2.48,
+            2.89
+          ]
+        }
+      }
+    },
+    {
+      "id": "pip-6",
+      "image": {
+        "key": "pip-learns-to-fly/page-06.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "At first he went down fast, but then his wings caught the wind. Pip was flying!",
+        "es": "Al principio bajó rápido, pero luego sus alas atraparon el viento. ¡Pip volaba!",
+        "fr": "D'abord, il descendit vite, mais ensuite ses ailes attrapèrent le vent. Pip volait !",
+        "he": "בהתחלה הוא ירד מהר, אבל אז הכנפיים תפסו את הרוח. פיפ עף!"
+      },
+      "textNikud": "בַּהַתְחָלָה הוּא יָרַד מַהֵר, אֲבָל אָז הַכְּנָפַיִם תָּפְסוּ אֶת הָרוּחַ. פִּיפּ עָף!",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/he/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.88,
+            1.36,
+            1.84,
+            2.51,
+            2.99,
+            3.37,
+            4.13,
+            4.71,
+            5.09,
+            5.85,
+            6.33
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/en/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.36,
+            0.78,
+            1.02,
+            1.38,
+            1.74,
+            2.22,
+            2.52,
+            2.88,
+            3.18,
+            3.6,
+            4.08,
+            4.38,
+            4.86,
+            5.16,
+            5.46
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/es/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.39,
+            1.15,
+            1.56,
+            2.25,
+            2.66,
+            3.14,
+            3.48,
+            3.89,
+            4.65,
+            4.92,
+            5.61,
+            5.95
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/fr/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.75,
+            1,
+            1.68,
+            2.19,
+            2.56,
+            3.12,
+            3.44,
+            3.87,
+            4.69,
+            4.94,
+            5.44,
+            5.75,
+            6.25
+          ]
+        }
+      }
+    },
+    {
+      "id": "pip-7",
+      "image": {
+        "key": "pip-learns-to-fly/page-07.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "He flew over the flowers, over the house, and laughed with joy.",
+        "es": "Voló sobre las flores, sobre la casa, y se rió de alegría.",
+        "fr": "Il vola au-dessus des fleurs, au-dessus de la maison, et rit de joie.",
+        "he": "הוא עף מעל הפרחים, מעל הבית, וצחק מרוב שמחה."
+      },
+      "textNikud": "הוּא עָף מֵעַל הַפְּרָחִים, מֵעַל הַבַּיִת, וְצָחַק מֵרֹב שִׂמְחָה.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/he/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.57,
+            0.93,
+            1.38,
+            2.28,
+            2.74,
+            3.46,
+            4,
+            4.45
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/en/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.36,
+            0.72,
+            1.08,
+            1.38,
+            2.04,
+            2.4,
+            2.7,
+            3.24,
+            3.54,
+            4.08,
+            4.44
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/es/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.53,
+            1,
+            1.34,
+            2.01,
+            2.49,
+            2.76,
+            3.3,
+            3.5,
+            3.77,
+            4.11,
+            4.38
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/fr/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.35,
+            0.69,
+            1.26,
+            1.54,
+            2.11,
+            2.68,
+            2.91,
+            3.14,
+            3.71,
+            3.94,
+            4.22,
+            4.45
+          ]
+        }
+      }
+    },
+    {
+      "id": "pip-8",
+      "image": {
+        "key": "pip-learns-to-fly/page-08.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "In the evening, Pip returned to the nest. \"Tomorrow I will fly farther,\" he said, and fell asleep.",
+        "es": "Al atardecer, Pip volvió al nido. —Mañana volaré más lejos —dijo, y se durmió.",
+        "fr": "Le soir, Pip revint au nid. « Demain, je volerai plus loin », dit-il, et il s'endormit.",
+        "he": "בערב חזר פיפ אל הקן. \"מחר אעוף רחוק יותר,\" אמר ונרדם."
+      },
+      "textNikud": "בָּעֶרֶב חָזַר פִּיפּ אֶל הַקֵּן. \"מָחָר אָעוּף רָחוֹק יוֹתֵר,\" אָמַר וְנִרְדַּם.",
+      "glosses": [
+        {
+          "forms": {
+            "en": "nest",
+            "es": "nido",
+            "fr": "nid",
+            "he": "הקן"
+          },
+          "meaning": {
+            "en": "nest",
+            "es": "nido",
+            "fr": "nid",
+            "he": "קן"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/he/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.75,
+            1.28,
+            1.8,
+            2.23,
+            2.96,
+            3.49,
+            4.12,
+            4.75,
+            5.38,
+            5.91
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/en/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.36,
+            0.66,
+            1.31,
+            1.61,
+            2.21,
+            2.45,
+            2.75,
+            3.23,
+            3.82,
+            4,
+            4.36,
+            4.66,
+            5.2,
+            5.44,
+            5.92,
+            6.21,
+            6.57
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/es/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.4,
+            1.3,
+            1.65,
+            2.21,
+            2.48,
+            3.04,
+            3.6,
+            4.15,
+            4.5,
+            4.99,
+            5.54,
+            5.75,
+            6.03
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "pip-learns-to-fly/audio/fr/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.39,
+            0.94,
+            1.28,
+            1.82,
+            2.09,
+            2.57,
+            2.7,
+            3.38,
+            3.65,
+            4.27,
+            4.67,
+            5.08,
+            5.35,
+            5.97,
+            6.24,
+            6.51
+          ]
+        }
+      }
+    }
+  ],
+  "sentences": [],
+  "questions": [
+    {
+      "id": "pip-q1",
+      "prompt": {
+        "en": "What was Pip afraid of?",
+        "es": "¿De qué tenía miedo Pip?",
+        "fr": "De quoi Pip avait-il peur ?",
+        "he": "ממה פיפ פחד?"
+      },
+      "options": {
+        "en": [
+          "Singing",
+          "Flying",
+          "The wind"
+        ],
+        "es": [
+          "Cantar",
+          "Volar",
+          "El viento"
+        ],
+        "fr": [
+          "Chanter",
+          "Voler",
+          "Le vent"
+        ],
+        "he": [
+          "לשיר",
+          "לעוף",
+          "הרוח"
+        ]
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "pip-q2",
+      "prompt": {
+        "en": "What happened when the strong wind blew?",
+        "es": "¿Qué pasó cuando sopló el viento fuerte?",
+        "fr": "Que s'est-il passé quand le vent fort a soufflé ?",
+        "he": "מה קרה כשהרוח החזקה נשבה?"
+      },
+      "options": {
+        "en": [
+          "The branch swayed",
+          "The nest fell",
+          "Mother sang"
+        ],
+        "es": [
+          "La rama se balanceó",
+          "El nido se cayó",
+          "Mamá cantó"
+        ],
+        "fr": [
+          "La branche s'est balancée",
+          "Le nid est tombé",
+          "Maman a chanté"
+        ],
+        "he": [
+          "הענף התנדנד",
+          "הקן נפל",
+          "אמא שרה"
+        ]
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "pip-q3",
+      "prompt": {
+        "en": "What did Pip say in the evening?",
+        "es": "¿Qué dijo Pip al atardecer?",
+        "fr": "Qu'a dit Pip le soir ?",
+        "he": "מה פיפ אמר בערב?"
+      },
+      "options": {
+        "en": [
+          "\"I am hungry\"",
+          "\"I will never fly again\"",
+          "\"Tomorrow I will fly farther\""
+        ],
+        "es": [
+          "«Tengo hambre»",
+          "«Nunca volveré a volar»",
+          "«Mañana volaré más lejos»"
+        ],
+        "fr": [
+          "« J'ai faim »",
+          "« Je ne volerai plus jamais »",
+          "« Demain, je volerai plus loin »"
+        ],
+        "he": [
+          "\"אני רעב\"",
+          "\"אני לא עף יותר\"",
+          "\"מחר אעוף רחוק יותר\""
+        ]
+      },
+      "correctIndex": 2
+    }
+  ]
+}

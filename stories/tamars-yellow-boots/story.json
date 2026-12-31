@@ -1,0 +1,1231 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "id": "tamars-yellow-boots",
+  "slug": "tamars-yellow-boots",
+  "status": "approved",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-31T11:53:08.583Z",
+  "featured": false,
+  "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+  ],
+  "level": "A2",
+  "audience": "kids",
+  "ageGroup": "3-5",
+  "minutes": 5,
+  "topics": [
+    "גשם",
+    "חורף",
+    "משפחה"
+  ],
+  "values": [
+    "אומץ",
+    "רגשות",
+    "התגברות על פחד"
+  ],
+  "tags": [],
+  "titles": {
+    "en": "Tamar's Yellow Boots",
+    "es": "Las botas amarillas de Tamar",
+    "fr": "Les bottes jaunes de Tamar",
+    "he": "המגפיים הצהובים של תמר"
+  },
+  "credits": {
+    "author": "דב בר",
+    "illustrator": "דב בר",
+    "license": "כל הזכויות שמורות. מותר לשימוש אישי",
+    "source": "mystory / my1story.top — סיפור מקורי שנוצר במיוחד לאתר על ידי דב בר; בשימוש באישור הבעלים"
+  },
+  "cover": {
+    "key": "tamars-yellow-boots/cover.svg",
+    "mime": "image/svg+xml"
+  },
+  "pages": [
+    {
+      "id": "boots-1",
+      "image": {
+        "key": "tamars-yellow-boots/page-01.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Tamar got new yellow boots. They shone like two lemons.",
+        "es": "Tamar recibió unas botas amarillas nuevas. Brillaban como dos limones.",
+        "fr": "Tamar a reçu de nouvelles bottes jaunes. Elles brillaient comme deux citrons.",
+        "he": "תמר קיבלה מגפיים צהובים חדשים. הם הבריקו כמו שני לימונים."
+      },
+      "textNikud": "תָּמָר קִיבְּלָה מַגָּפַיִים צְהוּבִּים חֲדָשִׁים. הֵם הִבְרִיקוּ כְּמוֹ שְׁנֵי לִימוֹנִים.",
+      "glosses": [
+        {
+          "forms": {
+            "en": "boots",
+            "es": "botas",
+            "fr": "bottes",
+            "he": "מגפיים"
+          },
+          "meaning": {
+            "en": "boots",
+            "es": "botas",
+            "fr": "bottes",
+            "he": "מגפיים"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/he/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.41,
+            0.91,
+            1.5,
+            2.08,
+            2.75,
+            2.95,
+            3.54,
+            3.83,
+            4.13
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/en/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.57,
+            0.84,
+            1.1,
+            1.64,
+            2.25,
+            2.61,
+            3.05,
+            3.41,
+            3.68
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/es/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.53,
+            1.1,
+            1.42,
+            1.83,
+            2.57,
+            3.2,
+            3.94,
+            4.26,
+            4.51
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/fr/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.48,
+            0.55,
+            0.84,
+            0.99,
+            1.64,
+            2.07,
+            2.63,
+            2.99,
+            3.72,
+            4.08,
+            4.37
+          ]
+        }
+      }
+    },
+    {
+      "id": "boots-2",
+      "image": {
+        "key": "tamars-yellow-boots/page-02.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "\"When will it rain?\" Tamar asked every morning. But the sky was blue, and the boots waited by the door.",
+        "es": "«¿Cuándo lloverá?», preguntaba Tamar cada mañana. Pero el cielo estaba azul y las botas esperaban junto a la puerta.",
+        "fr": "« Quand pleuvra-t-il ? » demandait Tamar chaque matin. Mais le ciel était bleu, et les bottes attendaient près de la porte.",
+        "he": "״מתי ירד גשם?״ שאלה תמר כל בוקר. אבל השמיים היו כחולים, והמגפיים חיכו ליד הדלת."
+      },
+      "textNikud": "״מָתַי יֵרֵד גֶּשֶׁם?״ שָׁאֲלָה תָּמָר כָּל בּוֹקֶר. אֲבָל הַשָּׁמַיִים הָיוּ כְּחוּלִּים, וְהַמַּגָּפַיִים חִיכּוּ לְיַד הַדֶּלֶת.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/he/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.46,
+            0.8,
+            1.15,
+            1.6,
+            1.94,
+            2.17,
+            2.83,
+            3.17,
+            3.86,
+            4.2,
+            4.98,
+            5.89,
+            6.35,
+            6.69
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/en/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.45,
+            0.79,
+            0.95,
+            1.44,
+            1.85,
+            2.27,
+            2.68,
+            3.42,
+            3.67,
+            3.92,
+            4.16,
+            4.41,
+            4.82,
+            5.07,
+            5.32,
+            5.74,
+            6.24,
+            6.4,
+            6.65
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/es/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.63,
+            1.3,
+            2.15,
+            2.58,
+            2.92,
+            3.58,
+            3.92,
+            4.09,
+            4.52,
+            5.03,
+            5.37,
+            5.45,
+            5.71,
+            6.14,
+            6.9,
+            7.33,
+            7.41,
+            7.58
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/fr/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.19,
+            0.55,
+            1.25,
+            1.45,
+            1.52,
+            2.16,
+            2.52,
+            2.94,
+            3.43,
+            3.71,
+            3.85,
+            4.13,
+            4.49,
+            4.84,
+            4.98,
+            5.19,
+            5.62,
+            6.4,
+            6.68,
+            6.82,
+            6.96
+          ]
+        }
+      }
+    },
+    {
+      "id": "boots-3",
+      "image": {
+        "key": "tamars-yellow-boots/page-03.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "One day the sky turned gray. A drop landed on the window. And another drop. \"Rain!\" shouted Tamar, and she ran to the boots.",
+        "es": "Un día el cielo se volvió gris. Una gota cayó en la ventana. Y otra gota. «¡Lluvia!», gritó Tamar, y corrió hacia las botas.",
+        "fr": "Un jour, le ciel est devenu gris. Une goutte est tombée sur la fenêtre. Et une autre goutte. « De la pluie ! » a crié Tamar, et elle a couru vers les bottes.",
+        "he": "יום אחד השמיים האפירו. טיפה נחתה על החלון. ועוד טיפה. ״גשם!״ צעקה תמר ורצה אל המגפיים."
+      },
+      "textNikud": "יוֹם אֶחָד הַשָּׁמַיִים הֶאֱפִירוּ. טִיפָּה נָחֲתָה עַל הַחַלּוֹן. וְעוֹד טִיפָּה. ״גֶּשֶׁם!״ צָעֲקָה תָּמָר וְרָצָה אֶל הַמַּגָּפַיִים.",
+      "glosses": [
+        {
+          "forms": {
+            "en": "Rain",
+            "es": "Lluvia",
+            "fr": "pluie",
+            "he": "גשם"
+          },
+          "meaning": {
+            "en": "rain",
+            "es": "lluvia",
+            "fr": "pluie",
+            "he": "גשם"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/he/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.55,
+            0.99,
+            1.86,
+            2.98,
+            3.56,
+            4.14,
+            4.43,
+            5.42,
+            5.99,
+            6.83,
+            7.27,
+            7.85,
+            8.28,
+            8.86,
+            9.15
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/en/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.41,
+            0.7,
+            0.99,
+            1.28,
+            1.86,
+            2.42,
+            2.52,
+            2.9,
+            3.48,
+            3.68,
+            3.97,
+            4.72,
+            5.01,
+            5.69,
+            6.25,
+            6.81,
+            7.49,
+            8.06,
+            8.35,
+            8.64,
+            8.93,
+            9.12,
+            9.41
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/es/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.31,
+            0.58,
+            0.77,
+            1.23,
+            1.42,
+            1.98,
+            2.52,
+            2.79,
+            3.17,
+            3.54,
+            3.72,
+            3.91,
+            4.73,
+            4.82,
+            5.19,
+            5.73,
+            6.37,
+            6.83,
+            7.38,
+            7.47,
+            8.03,
+            8.49,
+            8.77
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/fr/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.27,
+            0.64,
+            0.79,
+            1.1,
+            1.32,
+            1.78,
+            2.22,
+            2.45,
+            2.9,
+            3.13,
+            3.59,
+            3.81,
+            3.97,
+            4.63,
+            4.79,
+            5.01,
+            5.39,
+            5.98,
+            6.06,
+            6.21,
+            6.36,
+            6.74,
+            6.96,
+            7.03,
+            7.11,
+            7.41,
+            7.86,
+            8.01,
+            8.31,
+            8.39,
+            8.77,
+            9.07,
+            9.3
+          ]
+        }
+      }
+    },
+    {
+      "id": "boots-4",
+      "image": {
+        "key": "tamars-yellow-boots/page-04.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Then a big thunderclap sounded. Boom! Tamar jumped under the blanket. \"I am not going out,\" she whispered.",
+        "es": "Entonces sonó un trueno grande. ¡Bum! Tamar saltó debajo de la manta. «No voy a salir», susurró.",
+        "fr": "Puis un grand coup de tonnerre a retenti. Boum ! Tamar a sauté sous la couverture. « Je ne sors pas », a-t-elle murmuré.",
+        "he": "ואז נשמע רעם גדול. בום! תמר קפצה אל מתחת לשמיכה. ״אני לא יוצאת,״ לחשה."
+      },
+      "textNikud": "וְאָז נִשְׁמַע רַעַם גָּדוֹל. בּוּם! תָּמָר קָפְצָה אֶל מִתַּחַת לַשְּׂמִיכָה. ״אֲנִי לֹא יוֹצֵאת,״ לָחֲשָׁה.",
+      "glosses": [
+        {
+          "forms": {
+            "en": "thunderclap",
+            "es": "trueno",
+            "fr": "tonnerre",
+            "he": "רעם"
+          },
+          "meaning": {
+            "en": "thunder",
+            "es": "trueno",
+            "fr": "tonnerre",
+            "he": "רעם"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/he/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.59,
+            1.22,
+            1.7,
+            2.61,
+            3.37,
+            3.84,
+            4.47,
+            4.78,
+            5.41,
+            6.64,
+            7.12,
+            7.43,
+            8.22
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/en/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.46,
+            0.55,
+            0.8,
+            1.74,
+            2.49,
+            2.99,
+            3.41,
+            3.92,
+            4.35,
+            4.61,
+            5.36,
+            5.44,
+            5.61,
+            5.87,
+            6.29,
+            6.62,
+            6.88
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/es/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.86,
+            1.23,
+            1.42,
+            1.97,
+            2.69,
+            3.14,
+            3.6,
+            4.06,
+            4.62,
+            4.81,
+            4.99,
+            5.62,
+            5.8,
+            6.08,
+            6.18,
+            6.72
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/fr/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.46,
+            0.62,
+            1.04,
+            1.38,
+            1.54,
+            2.22,
+            2.3,
+            3.04,
+            3.37,
+            3.61,
+            4.03,
+            4.11,
+            4.53,
+            4.86,
+            5.03,
+            6.02,
+            6.1,
+            6.27,
+            6.44,
+            6.77,
+            7.03,
+            7.18,
+            7.69
+          ]
+        }
+      }
+    },
+    {
+      "id": "boots-5",
+      "image": {
+        "key": "tamars-yellow-boots/page-05.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Dad sat beside her. \"Thunder is only a sound,\" he said. \"When I hear it, I count to three and breathe deeply. Do you want to try?\"",
+        "es": "Papá se sentó a su lado. «El trueno es solo un sonido», dijo. «Cuando lo escucho, cuento hasta tres y respiro profundo. ¿Quieres intentarlo?»",
+        "fr": "Papa s'est assis près d'elle. « Le tonnerre n'est qu'un bruit, dit-il. Quand je l'entends, je compte jusqu'à trois et je respire profondément. Tu veux essayer ? »",
+        "he": "אבא התיישב לידה. ״הרעם הוא רק קול,״ אמר. ״כשאני שומע אותו, אני סופר עד שלוש ונושם עמוק. רוצה לנסות?״"
+      },
+      "textNikud": "אַבָּא הִתְיַישֵּׁב לְיָדָהּ. ״הָרַעַם הוּא רַק קוֹל,״ אָמַר. ״כְּשֶׁאֲנִי שׁוֹמֵעַ אוֹתוֹ, אֲנִי סוֹפֵר עַד שָׁלוֹשׁ וְנוֹשֵׁם עָמוֹק. רוֹצָה לְנַסּוֹת?״",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/he/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.56,
+            1.43,
+            2.28,
+            2.87,
+            3.3,
+            3.6,
+            4.03,
+            4.73,
+            5.47,
+            6.05,
+            6.76,
+            7.2,
+            7.78,
+            8.08,
+            8.66,
+            9.39,
+            10.24,
+            10.82
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/en/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.4,
+            0.67,
+            1.22,
+            1.66,
+            2.31,
+            2.49,
+            2.86,
+            2.95,
+            3.49,
+            3.67,
+            4.21,
+            4.57,
+            4.67,
+            5.03,
+            5.3,
+            5.39,
+            5.85,
+            6.03,
+            6.49,
+            6.77,
+            7.41,
+            8.13,
+            8.31,
+            8.59,
+            8.95,
+            9.14
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/es/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.45,
+            0.61,
+            1.02,
+            1.1,
+            1.26,
+            1.74,
+            1.9,
+            2.39,
+            2.55,
+            2.88,
+            3.04,
+            3.6,
+            4.07,
+            4.56,
+            4.73,
+            5.37,
+            5.86,
+            6.27,
+            6.59,
+            6.68,
+            7.25,
+            8.05,
+            8.62
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/fr/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.42,
+            0.73,
+            1.11,
+            1.41,
+            1.93,
+            2.01,
+            2.16,
+            2.77,
+            3.07,
+            3.38,
+            3.82,
+            4.34,
+            4.72,
+            4.87,
+            5.55,
+            5.7,
+            6.16,
+            6.61,
+            6.99,
+            7.14,
+            7.3,
+            7.83,
+            8.88,
+            9.03,
+            9.34,
+            9.87,
+            10.08
+          ]
+        }
+      }
+    },
+    {
+      "id": "boots-6",
+      "image": {
+        "key": "tamars-yellow-boots/page-06.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Boom! \"One, two, three,\" Tamar counted and breathed deeply. Her heart still beat fast, but a little less.",
+        "es": "¡Bum! «Uno, dos, tres», contó Tamar y respiró profundo. Su corazón todavía latía rápido, pero un poco menos.",
+        "fr": "Boum ! « Un, deux, trois », a compté Tamar en respirant profondément. Son cœur battait encore vite, mais un peu moins.",
+        "he": "בום! ״אחת, שתיים, שלוש,״ ספרה תמר ונשמה עמוק. הלב שלה עוד דפק, אבל קצת פחות."
+      },
+      "textNikud": "בּוּם! ״אַחַת, שְׁתַּיִים, שָׁלוֹשׁ,״ סָפְרָה תָּמָר וְנָשְׁמָה עָמוֹק. הַלֵּב שֶׁלָּהּ עוֹד דָּפַק, אֲבָל קְצָת פָּחוֹת.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/he/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.8,
+            1.35,
+            2.18,
+            2.75,
+            3.32,
+            3.74,
+            4.45,
+            5.27,
+            5.7,
+            6.12,
+            6.55,
+            7.1,
+            7.52,
+            7.95
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/en/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.69,
+            1.08,
+            1.46,
+            2.04,
+            2.54,
+            3.23,
+            3.53,
+            4.32,
+            5.09,
+            5.39,
+            5.89,
+            6.38,
+            6.78,
+            7.26,
+            7.56,
+            7.66,
+            8.25
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/es/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.58,
+            0.96,
+            1.33,
+            1.8,
+            2.28,
+            2.76,
+            2.86,
+            3.53,
+            4.48,
+            4.67,
+            5.34,
+            6.02,
+            6.5,
+            7.16,
+            7.55,
+            7.74,
+            8.12
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/fr/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.46,
+            0.7,
+            0.79,
+            1.04,
+            1.45,
+            1.88,
+            2.04,
+            2.13,
+            2.65,
+            3.07,
+            3.25,
+            4.02,
+            5.2,
+            5.46,
+            5.8,
+            6.4,
+            6.92,
+            7.33,
+            7.68,
+            7.85,
+            8.11
+          ]
+        }
+      }
+    },
+    {
+      "id": "boots-7",
+      "image": {
+        "key": "tamars-yellow-boots/page-07.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "She put on the yellow boots and went out to the yard. First puddle: splash! Second puddle: an even bigger splash!",
+        "es": "Se puso las botas amarillas y salió al patio. Primer charco: ¡splash! Segundo charco: ¡un splash aún más grande!",
+        "fr": "Elle a mis les bottes jaunes et est sortie dans la cour. Première flaque : plouf ! Deuxième flaque : un plouf encore plus grand !",
+        "he": "היא נעלה את המגפיים הצהובים ויצאה לחצר. שלולית ראשונה: שפריץ! שלולית שנייה: שפריץ גדול עוד יותר!"
+      },
+      "textNikud": "הִיא נָעֲלָה אֶת הַמַּגָּפַיִים הַצְּהוּבִּים וְיָצְאָה לֶחָצֵר. שְׁלוּלִית רִאשׁוֹנָה: שְׁפְּרִיץ! שְׁלוּלִית שְׁנִיָּיה: שְׁפְּרִיץ גָּדוֹל עוֹד יוֹתֵר!",
+      "glosses": [
+        {
+          "forms": {
+            "en": "puddle",
+            "es": "charco",
+            "fr": "flaque",
+            "he": "שלולית"
+          },
+          "meaning": {
+            "en": "puddle",
+            "es": "charco",
+            "fr": "flaque",
+            "he": "שלולית"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/he/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.46,
+            0.91,
+            1.13,
+            1.92,
+            2.71,
+            3.27,
+            3.93,
+            4.6,
+            5.38,
+            6.14,
+            6.82,
+            7.48,
+            8.04,
+            8.49,
+            8.83
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/en/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.39,
+            0.67,
+            0.85,
+            1.13,
+            1.67,
+            2.13,
+            2.41,
+            2.77,
+            3.05,
+            3.23,
+            3.5,
+            4.03,
+            4.49,
+            5.12,
+            5.83,
+            6.38,
+            7.01,
+            7.2,
+            7.56,
+            8.11
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/es/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.31,
+            0.69,
+            0.98,
+            1.46,
+            2.32,
+            2.42,
+            2.9,
+            3.09,
+            3.74,
+            4.31,
+            4.97,
+            5.72,
+            6.39,
+            7.05,
+            7.24,
+            7.81,
+            8.1,
+            8.39
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/fr/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.41,
+            0.48,
+            0.7,
+            0.91,
+            1.35,
+            1.78,
+            1.92,
+            2.14,
+            2.57,
+            2.86,
+            3.01,
+            3.42,
+            4,
+            4.43,
+            4.57,
+            4.93,
+            5.13,
+            5.71,
+            6.14,
+            6.28,
+            6.42,
+            6.78,
+            7.22,
+            7.51,
+            7.87
+          ]
+        }
+      }
+    },
+    {
+      "id": "boots-8",
+      "image": {
+        "key": "tamars-yellow-boots/page-08.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "The thunder sounded again, far, far away. Tamar counted to three and smiled. \"Did you hear, thunder? I am here, with my boots.\"",
+        "es": "El trueno sonó otra vez, muy lejos. Tamar contó hasta tres y sonrió. «¿Escuchaste, trueno? Estoy aquí, con mis botas».",
+        "fr": "Le tonnerre a retenti de nouveau, très loin. Tamar a compté jusqu'à trois et a souri. « Tu as entendu, tonnerre ? Je suis là, avec mes bottes. »",
+        "he": "הרעם נשמע שוב, רחוק רחוק. תמר ספרה עד שלוש וחייכה. ״שמעת, רעם? אני כאן, עם המגפיים שלי.״"
+      },
+      "textNikud": "הָרַעַם נִשְׁמַע שׁוּב, רָחוֹק רָחוֹק. תָּמָר סָפְרָה עַד שָׁלוֹשׁ וְחִיְּיכָה. ״שָׁמַעְתָּ, רַעַם? אֲנִי כָּאן, עִם הַמַּגָּפַיִים שֶׁלִּי.״",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/he/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.65,
+            1.18,
+            1.69,
+            2.22,
+            2.98,
+            3.38,
+            3.91,
+            4.17,
+            4.7,
+            5.73,
+            6.37,
+            7.01,
+            7.4,
+            7.92,
+            8.18,
+            9.11
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/en/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.4,
+            1.06,
+            1.71,
+            2.26,
+            2.63,
+            2.91,
+            3.45,
+            3.92,
+            4.58,
+            4.76,
+            5.23,
+            5.51,
+            6.24,
+            6.52,
+            6.8,
+            7.26,
+            8.09,
+            8.18,
+            8.37,
+            8.82,
+            9.2,
+            9.39
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/es/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.31,
+            0.89,
+            1.27,
+            1.65,
+            2.02,
+            2.31,
+            2.96,
+            3.44,
+            3.92,
+            4.4,
+            4.78,
+            4.87,
+            5.62,
+            6.66,
+            7.41,
+            7.89,
+            8.35,
+            8.64,
+            8.93
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "tamars-yellow-boots/audio/fr/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.27,
+            0.85,
+            0.93,
+            1.44,
+            1.58,
+            2.16,
+            2.45,
+            2.88,
+            3.25,
+            3.32,
+            3.76,
+            4.2,
+            4.56,
+            4.71,
+            4.78,
+            5.28,
+            5.35,
+            5.5,
+            5.65,
+            6.23,
+            6.81,
+            7.02,
+            7.16,
+            7.46,
+            7.67,
+            7.96,
+            8.18,
+            8.75
+          ]
+        }
+      }
+    }
+  ],
+  "sentences": [],
+  "questions": [
+    {
+      "id": "boots-q1",
+      "prompt": {
+        "en": "What color are Tamar's boots?",
+        "es": "¿De qué color son las botas de Tamar?",
+        "fr": "De quelle couleur sont les bottes de Tamar ?",
+        "he": "באיזה צבע המגפיים של תמר?"
+      },
+      "options": {
+        "en": [
+          "Yellow",
+          "Red",
+          "Blue"
+        ],
+        "es": [
+          "Amarillas",
+          "Rojas",
+          "Azules"
+        ],
+        "fr": [
+          "Jaunes",
+          "Rouges",
+          "Bleues"
+        ],
+        "he": [
+          "צהובים",
+          "אדומים",
+          "כחולים"
+        ]
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "boots-q2",
+      "prompt": {
+        "en": "What scared Tamar?",
+        "es": "¿Qué asustó a Tamar?",
+        "fr": "Qu'est-ce qui a fait peur à Tamar ?",
+        "he": "ממה תמר נבהלה?"
+      },
+      "options": {
+        "en": [
+          "The rain",
+          "The thunder",
+          "A puddle"
+        ],
+        "es": [
+          "La lluvia",
+          "El trueno",
+          "Un charco"
+        ],
+        "fr": [
+          "La pluie",
+          "Le tonnerre",
+          "Une flaque"
+        ],
+        "he": [
+          "מהגשם",
+          "מהרעם",
+          "משלולית"
+        ]
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "boots-q3",
+      "prompt": {
+        "en": "What did Dad suggest when she hears thunder?",
+        "es": "¿Qué sugirió papá cuando escucha un trueno?",
+        "fr": "Qu'est-ce que papa a proposé quand elle entend le tonnerre ?",
+        "he": "מה אבא הציע לה לעשות כשהיא שומעת רעם?"
+      },
+      "options": {
+        "en": [
+          "Hide under the blanket",
+          "Run inside",
+          "Count to three and breathe deeply"
+        ],
+        "es": [
+          "Esconderse debajo de la manta",
+          "Correr adentro",
+          "Contar hasta tres y respirar profundo"
+        ],
+        "fr": [
+          "Se cacher sous la couverture",
+          "Rentrer en courant",
+          "Compter jusqu'à trois et respirer profondément"
+        ],
+        "he": [
+          "להתחבא מתחת לשמיכה",
+          "לרוץ הביתה",
+          "לספור עד שלוש ולנשום עמוק"
+        ]
+      },
+      "correctIndex": 2
+    }
+  ]
+}
