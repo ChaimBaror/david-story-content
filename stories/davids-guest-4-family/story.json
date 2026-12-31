@@ -1,0 +1,3225 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "id": "davids-guest-4-family",
+  "slug": "davids-guest-4-family",
+  "status": "approved",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31T19:01:27.000Z",
+  "featured": false,
+  "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+  ],
+  "level": "A1",
+  "audience": "kids",
+  "ageGroup": "3-5",
+  "minutes": 3,
+  "topics": [
+    "חברות",
+    "חינוך ביתי"
+  ],
+  "values": [
+    "משפחה"
+  ],
+  "tags": [
+    "משפחה",
+    "תמונות",
+    "ביקור",
+    "אורחים"
+  ],
+  "titles": {
+    "he": "המשפחה באה לבקר",
+    "en": "The Family Comes to Visit",
+    "es": "La familia viene de visita",
+    "fr": "La famille vient en visite"
+  },
+  "summaries": {
+    "he": "בן דוד עומר בא לבקר עם אלבום תמונות, ודוד פוגש בתמונות את אמא ואבא, אח ואחות, סבא וסבתא והתינוק — כל המשפחה.",
+    "en": "Cousin Omar comes to visit with a photo album, and in the photos David meets mom and dad, brother and sister, grandpa and grandma and the baby — the whole family.",
+    "es": "El primo Omar viene de visita con un álbum de fotos, y en las fotos David ve a mamá y papá, al hermano y la hermana, al abuelo y la abuela y al bebé: toda la familia.",
+    "fr": "Le cousin Omar vient en visite avec un album de photos, et sur les photos David voit maman et papa, le frère et la sœur, grand-père et grand-mère et le bébé — toute la famille."
+  },
+  "credits": {
+    "author": "סיפור מקורי של סיפורי דוד",
+    "illustrator": "סיפורי דוד",
+    "source": "סיפור מקורי של סיפורי דוד"
+  },
+  "cover": {
+    "key": "davids-guest-4-family/cover.svg",
+    "mime": "image/svg+xml"
+  },
+  "pages": [
+    {
+      "id": "davids-guest-4-family-1",
+      "image": {
+        "key": "davids-guest-4-family/page-01.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "he": "טוק טוק! בבוקר בן דוד עומר בא לבקר, עם אלבום תמונות גדול. שלום, דוד! שלום! זה האלבום של המשפחה! בן דוד עומר מביא אלבום תמונות של המשפחה.",
+        "en": "Knock knock! In the morning Cousin Omar comes to visit, with a big photo album. Hello, David! Hello! This is the family album! Cousin Omar brings a photo album of the family.",
+        "es": "¡Toc, toc! Por la mañana primo Omar viene de visita, con un álbum de fotos grande. ¡Hola, David! ¡Hola! ¡Este es el álbum de la familia! primo Omar trae un álbum de fotos de la familia.",
+        "fr": "Toc toc ! Le matin, cousin Omar vient en visite, avec un grand album de photos. Bonjour, David ! Bonjour ! C'est l'album de la famille ! cousin Omar apporte un album de photos de la famille."
+      },
+      "textNikud": "טוּק טוּק! בַּבֹּקֶר בֶּן דּוֹד עוֹמֶר בָּא לְבַקֵּר, עִם אַלְבּוֹם תְּמוּנוֹת גָּדוֹל. שָׁלוֹם, דָּוִד! שָׁלוֹם! זֶה הָאַלְבּוֹם שֶׁל הַמִּשְׁפָּחָה! בֶּן דּוֹד עוֹמֶר מֵבִיא אַלְבּוֹם תְּמוּנוֹת שֶׁל הַמִּשְׁפָּחָה.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/he/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.49,
+            1.01,
+            1.53,
+            1.82,
+            2.19,
+            2.64,
+            2.94,
+            3.53,
+            3.82,
+            4.34,
+            4.94,
+            5.53,
+            6.12,
+            6.64,
+            7.23,
+            7.53,
+            8.12,
+            8.42,
+            9.16,
+            9.45,
+            9.82,
+            10.27,
+            10.71,
+            11.23,
+            11.83,
+            12.12
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/en/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.5,
+            0.99,
+            1.21,
+            1.49,
+            1.98,
+            2.42,
+            2.74,
+            3.13,
+            3.35,
+            3.84,
+            4.17,
+            4.33,
+            4.6,
+            4.99,
+            5.48,
+            5.97,
+            6.46,
+            6.95,
+            7.28,
+            7.5,
+            7.78,
+            8.21,
+            8.7,
+            9.14,
+            9.47,
+            9.91,
+            10.07,
+            10.45,
+            10.84,
+            11.06,
+            11.33
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/es/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.54,
+            0.96,
+            1.26,
+            1.49,
+            1.97,
+            2.39,
+            2.75,
+            3.17,
+            3.41,
+            4.01,
+            4.3,
+            4.54,
+            4.96,
+            5.2,
+            5.62,
+            6.22,
+            6.7,
+            7.23,
+            7.71,
+            8.07,
+            8.31,
+            8.55,
+            8.97,
+            9.21,
+            9.45,
+            10.1,
+            10.52,
+            10.88,
+            11.24,
+            11.48,
+            11.9,
+            12.14,
+            12.55,
+            12.79,
+            13.03
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/fr/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.4,
+            0.69,
+            0.91,
+            1.14,
+            1.65,
+            2.1,
+            2.44,
+            2.84,
+            3.07,
+            3.63,
+            3.97,
+            4.2,
+            4.6,
+            4.99,
+            5.22,
+            5.79,
+            6.41,
+            6.81,
+            7.03,
+            7.54,
+            7.77,
+            8.11,
+            8.56,
+            8.79,
+            9.02,
+            9.53,
+            9.75,
+            10.21,
+            10.55,
+            11.06,
+            11.28,
+            11.68,
+            11.91,
+            12.36,
+            12.59,
+            12.81
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-4-family-2",
+      "image": {
+        "key": "davids-guest-4-family/page-02.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "he": "פותחים את האלבום. בתמונה הראשונה אמא ואבא מחייכים. אמא! אבא! אמא ואבא בבית! אמא ואבא מחייכים בתמונה. אמא ליד אבא.",
+        "en": "We open the album. In the first photo, mom and dad are smiling. Mom! Dad! Mom and dad at home! Mom and dad smile in the photo. Mom is next to dad.",
+        "es": "Abrimos el álbum. En la primera foto, mamá y papá sonríen. ¡Mamá! ¡Papá! ¡Mamá y papá en casa! Mamá y papá sonríen en la foto. Mamá está junto a papá.",
+        "fr": "On ouvre l'album. Sur la première photo, maman et papa sourient. Maman ! Papa ! Maman et papa à la maison ! Maman et papa sourient sur la photo. Maman est à côté de papa."
+      },
+      "textNikud": "פּוֹתְחִים אֶת הָאַלְבּוֹם. בַּתְּמוּנָה הָרִאשׁוֹנָה אִמָּא וְאַבָּא מְחַיְּכִים. אִמָּא! אַבָּא! אִמָּא וְאַבָּא בַּבַּיִת! אִמָּא וְאַבָּא מְחַיְּכִים בַּתְּמוּנָה. אִמָּא לְיַד אַבָּא.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/he/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.79,
+            1.12,
+            1.95,
+            2.62,
+            3.37,
+            3.78,
+            4.28,
+            5.2,
+            5.78,
+            6.37,
+            6.78,
+            7.28,
+            7.95,
+            8.36,
+            8.86,
+            9.61,
+            10.45,
+            10.86,
+            11.28
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/en/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.37,
+            0.74,
+            1.05,
+            1.61,
+            1.86,
+            2.17,
+            2.61,
+            3.17,
+            3.48,
+            3.79,
+            4.1,
+            4.41,
+            5.1,
+            5.53,
+            5.97,
+            6.28,
+            6.59,
+            6.9,
+            7.15,
+            7.65,
+            7.96,
+            8.27,
+            8.58,
+            9.02,
+            9.27,
+            9.58,
+            10.14,
+            10.45,
+            10.7,
+            11.07,
+            11.32
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/es/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.77,
+            1.06,
+            1.71,
+            2.0,
+            2.29,
+            2.94,
+            3.52,
+            3.96,
+            4.18,
+            4.61,
+            5.41,
+            5.99,
+            6.57,
+            7.0,
+            7.22,
+            7.65,
+            7.94,
+            8.52,
+            8.96,
+            9.17,
+            9.61,
+            10.26,
+            10.55,
+            10.84,
+            11.42,
+            11.85,
+            12.29,
+            12.79,
+            13.01
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/fr/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.36,
+            0.79,
+            1.4,
+            1.71,
+            1.95,
+            2.57,
+            3.12,
+            3.54,
+            3.79,
+            4.16,
+            4.89,
+            5.32,
+            5.56,
+            5.93,
+            6.17,
+            6.6,
+            6.85,
+            7.21,
+            7.4,
+            7.64,
+            8.13,
+            8.37,
+            8.8,
+            9.05,
+            9.41,
+            10.02,
+            10.33,
+            10.57,
+            11.12,
+            11.55,
+            11.86,
+            12.04,
+            12.41,
+            12.65
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-4-family-3",
+      "image": {
+        "key": "davids-guest-4-family/page-03.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "he": "בתמונה הבאה אח ואחות משחקים בגינה. אח! אחות! האח והאחות צוחקים! אח ואחות משחקים וצוחקים ביחד.",
+        "en": "In the next photo, a brother and a sister play in the garden. Brother! Sister! The brother and the sister are laughing! A brother and a sister play and laugh together.",
+        "es": "En la foto siguiente, un hermano y una hermana juegan en el jardín. ¡Hermano! ¡Hermana! ¡El hermano y la hermana se ríen! Un hermano y una hermana juegan y se ríen juntos.",
+        "fr": "Sur la photo suivante, un frère et une sœur jouent dans le jardin. Frère ! Sœur ! Le frère et la sœur rient ! Un frère et une sœur jouent et rient ensemble."
+      },
+      "textNikud": "בַּתְּמוּנָה הַבָּאָה אָח וְאָחוֹת מְשַׂחֲקִים בַּגִּנָּה. אָח! אָחוֹת! הָאָח וְהָאָחוֹת צוֹחֲקִים! אָח וְאָחוֹת מְשַׂחֲקִים וְצוֹחֲקִים בְּיַחַד.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/he/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.86,
+            1.41,
+            1.77,
+            2.42,
+            3.15,
+            3.98,
+            4.53,
+            5.27,
+            5.73,
+            6.46,
+            7.38,
+            7.75,
+            8.39,
+            9.13,
+            9.95
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/en/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.34,
+            0.62,
+            0.96,
+            1.47,
+            1.63,
+            2.14,
+            2.42,
+            2.59,
+            3.04,
+            3.37,
+            3.6,
+            3.88,
+            4.44,
+            5.06,
+            5.62,
+            5.9,
+            6.4,
+            6.68,
+            6.96,
+            7.41,
+            7.69,
+            8.37,
+            8.54,
+            9.04,
+            9.32,
+            9.49,
+            9.94,
+            10.27,
+            10.56,
+            10.95
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/es/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.4,
+            0.68,
+            1.11,
+            2.02,
+            2.3,
+            2.94,
+            3.15,
+            3.5,
+            4.13,
+            4.7,
+            4.98,
+            5.26,
+            5.96,
+            6.74,
+            7.51,
+            7.79,
+            8.43,
+            8.64,
+            8.92,
+            9.55,
+            9.84,
+            10.4,
+            10.68,
+            11.31,
+            11.53,
+            11.88,
+            12.51,
+            13.07,
+            13.29,
+            13.57,
+            13.99
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/fr/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.42,
+            0.67,
+            1.09,
+            1.82,
+            2.06,
+            2.49,
+            2.73,
+            3.03,
+            3.4,
+            3.88,
+            4.25,
+            4.49,
+            5.1,
+            5.52,
+            5.76,
+            6.13,
+            6.37,
+            6.61,
+            7.04,
+            7.28,
+            7.52,
+            7.89,
+            8.31,
+            8.56,
+            8.8,
+            9.22,
+            9.47,
+            9.77,
+            10.13,
+            10.62,
+            10.86,
+            11.29
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-4-family-4",
+      "image": {
+        "key": "davids-guest-4-family/page-04.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "he": "עכשיו תמונה של סבא וסבתא ליד השולחן. סבא! סבתא! סבא וסבתא שותים תה! סבא וסבתא מחייכים ושותים תה חם.",
+        "en": "Now a photo of grandpa and grandma by the table. Grandpa! Grandma! Grandpa and grandma drink tea! Grandpa and grandma smile and drink hot tea.",
+        "es": "Ahora una foto del abuelo y la abuela junto a la mesa. ¡Abuelo! ¡Abuela! ¡El abuelo y la abuela toman té! El abuelo y la abuela sonríen y toman té caliente.",
+        "fr": "Maintenant une photo de grand-père et grand-mère près de la table. Grand-père ! Grand-mère ! Grand-père et grand-mère boivent du thé ! Grand-père et grand-mère sourient et boivent du thé chaud."
+      },
+      "textNikud": "עַכְשָׁו תְּמוּנָה שֶׁל סַבָּא וְסָבְתָא לְיַד הַשֻּׁלְחָן. סַבָּא! סָבְתָא! סַבָּא וְסָבְתָא שׁוֹתִים תֵּה! סַבָּא וְסָבְתָא מְחַיְּכִים וְשׁוֹתִים תֵּה חַם.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/he/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.73,
+            1.33,
+            1.68,
+            2.11,
+            2.71,
+            3.15,
+            4.01,
+            4.62,
+            5.31,
+            5.74,
+            6.35,
+            6.95,
+            7.47,
+            7.9,
+            8.51,
+            9.29,
+            9.98,
+            10.32
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/en/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.42,
+            0.6,
+            1.03,
+            1.27,
+            1.81,
+            2.11,
+            2.66,
+            2.9,
+            3.2,
+            3.74,
+            4.41,
+            5.07,
+            5.61,
+            5.91,
+            6.46,
+            6.88,
+            7.3,
+            7.85,
+            8.15,
+            8.69,
+            9.11,
+            9.42,
+            9.84,
+            10.14
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/es/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.57,
+            0.89,
+            1.28,
+            1.6,
+            2.12,
+            2.31,
+            2.57,
+            3.09,
+            3.54,
+            3.73,
+            3.99,
+            4.51,
+            5.15,
+            5.8,
+            6.06,
+            6.58,
+            6.77,
+            7.03,
+            7.54,
+            8.0,
+            8.38,
+            8.64,
+            9.16,
+            9.35,
+            9.61,
+            10.13,
+            10.71,
+            10.9,
+            11.35,
+            11.61
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/fr/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.72,
+            0.97,
+            1.32,
+            1.52,
+            2.07,
+            2.27,
+            2.82,
+            3.13,
+            3.33,
+            3.53,
+            3.98,
+            4.53,
+            4.73,
+            5.28,
+            5.48,
+            6.03,
+            6.23,
+            6.78,
+            7.23,
+            7.43,
+            7.68,
+            7.88,
+            8.43,
+            8.64,
+            9.19,
+            9.69,
+            9.89,
+            10.34,
+            10.54,
+            10.79
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-4-family-5",
+      "image": {
+        "key": "davids-guest-4-family/page-05.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "he": "ומי זה בתמונה הקטנה? תינוק קטן ישן. תינוק! התינוק ישן. ששש, תינוק קטן! התינוק הקטן ישן בשקט. כולם מחייכים לתינוק.",
+        "en": "And who is this in the small photo? A little baby is sleeping. Baby! The baby is sleeping. Shh, little baby! The little baby sleeps quietly. Everyone smiles at the baby.",
+        "es": "¿Y quién es este en la foto pequeña? Un bebé pequeño duerme. ¡Bebé! El bebé duerme. ¡Chis, bebé pequeño! El bebé pequeño duerme tranquilo. Todos sonríen al bebé.",
+        "fr": "Et qui est-ce sur la petite photo ? Un petit bébé dort. Bébé ! Le bébé dort. Chut, petit bébé ! Le petit bébé dort tranquillement. Tout le monde sourit au bébé."
+      },
+      "textNikud": "וּמִי זֶה בַּתְּמוּנָה הַקְּטַנָּה? תִּינוֹק קָטָן יָשֵׁן. תִּינוֹק! הַתִּינוֹק יָשֵׁן. שְׁשְׁשׁ, תִּינוֹק קָטָן! הַתִּינוֹק הַקָּטָן יָשֵׁן בְּשֶׁקֶט. כֻּלָּם מְחַיְּכִים לַתִּינוֹק.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/he/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.59,
+            0.96,
+            1.71,
+            2.55,
+            3.21,
+            3.67,
+            4.33,
+            5.17,
+            5.92,
+            6.57,
+            7.23,
+            7.88,
+            8.54,
+            9.29,
+            9.85,
+            10.31,
+            11.06,
+            11.62,
+            12.47
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/en/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.46,
+            0.81,
+            1.08,
+            1.49,
+            1.77,
+            2.11,
+            2.59,
+            3.2,
+            3.41,
+            3.96,
+            4.37,
+            4.64,
+            5.47,
+            6.01,
+            6.36,
+            6.77,
+            7.04,
+            7.87,
+            8.35,
+            8.89,
+            9.44,
+            9.78,
+            10.33,
+            10.74,
+            11.29,
+            12.05,
+            12.73,
+            13.28,
+            13.55,
+            13.9
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/es/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.31,
+            0.77,
+            1.03,
+            1.42,
+            1.68,
+            1.94,
+            2.33,
+            3.04,
+            3.3,
+            3.69,
+            4.27,
+            4.92,
+            5.44,
+            5.7,
+            6.09,
+            6.74,
+            7.26,
+            7.64,
+            8.36,
+            8.62,
+            9.01,
+            9.59,
+            10.11,
+            10.95,
+            11.41,
+            11.99,
+            12.25
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/fr/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.37,
+            0.68,
+            1.12,
+            1.43,
+            1.68,
+            2.18,
+            2.62,
+            2.87,
+            3.12,
+            3.56,
+            3.93,
+            4.43,
+            4.81,
+            5.06,
+            5.31,
+            5.68,
+            6.18,
+            6.68,
+            7.12,
+            7.49,
+            7.74,
+            7.99,
+            8.43,
+            8.8,
+            9.18,
+            10.3,
+            10.68,
+            10.93,
+            11.37,
+            11.87,
+            12.12
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-4-family-6",
+      "image": {
+        "key": "davids-guest-4-family/page-06.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "he": "דוד מצביע על סבא ואומר: תינוק? כולם צוחקים! חה חה! לא תינוק — סבא! התינוק קטן, וסבא גדול! סבא הוא לא תינוק. התינוק קטן, וסבא מחייך.",
+        "en": "David points at grandpa and says: Baby? Everyone laughs! Ha ha! Not a baby — grandpa! The baby is small, and grandpa is big! Grandpa is not a baby. The baby is small, and grandpa smiles.",
+        "es": "David señala al abuelo y dice: ¿Bebé? ¡Todos se ríen! ¡Ja, ja! ¡No es un bebé, es el abuelo! ¡El bebé es pequeño y el abuelo es grande! El abuelo no es un bebé. El bebé es pequeño y el abuelo sonríe.",
+        "fr": "David montre grand-père et dit : Bébé ? Tout le monde rit ! Ha ha ! Pas un bébé — grand-père ! Le bébé est petit, et grand-père est grand ! Grand-père n'est pas un bébé. Le bébé est petit, et grand-père sourit."
+      },
+      "textNikud": "דָּוִד מַצְבִּיעַ עַל סַבָּא וְאוֹמֵר: תִּינוֹק? כֻּלָּם צוֹחֲקִים! חָה חָה! לֹא תִּינוֹק — סַבָּא! הַתִּינוֹק קָטָן, וְסַבָּא גָּדוֹל! סַבָּא הוּא לֹא תִּינוֹק. הַתִּינוֹק קָטָן, וְסַבָּא מְחַיֵּךְ.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/he/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.57,
+            1.21,
+            1.58,
+            2.03,
+            2.85,
+            3.67,
+            4.21,
+            5.12,
+            5.49,
+            6.03,
+            6.4,
+            7.03,
+            7.22,
+            7.85,
+            8.58,
+            9.22,
+            9.76,
+            10.49,
+            10.95,
+            11.4,
+            11.76,
+            12.58,
+            13.31,
+            13.95,
+            14.49
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/en/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.58,
+            1.1,
+            1.36,
+            1.94,
+            2.27,
+            2.79,
+            3.31,
+            3.96,
+            4.62,
+            4.88,
+            5.27,
+            5.59,
+            5.79,
+            6.18,
+            6.31,
+            7.03,
+            7.35,
+            7.74,
+            8.0,
+            8.59,
+            8.92,
+            9.5,
+            9.76,
+            10.22,
+            10.81,
+            11.07,
+            11.39,
+            11.59,
+            12.11,
+            12.44,
+            12.83,
+            13.09,
+            13.67,
+            14.0,
+            14.59
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/es/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.61,
+            1.17,
+            1.45,
+            2.0,
+            2.21,
+            2.77,
+            3.33,
+            3.82,
+            4.1,
+            4.65,
+            5.07,
+            5.49,
+            5.77,
+            6.05,
+            6.33,
+            6.89,
+            7.16,
+            7.44,
+            8.14,
+            8.42,
+            8.84,
+            9.12,
+            9.74,
+            9.95,
+            10.23,
+            10.79,
+            11.07,
+            11.77,
+            12.05,
+            12.6,
+            12.88,
+            13.16,
+            13.44,
+            14.0,
+            14.28,
+            14.7,
+            14.98,
+            15.6,
+            15.81,
+            16.09,
+            16.65
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/fr/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.54,
+            1.01,
+            1.67,
+            1.91,
+            2.21,
+            2.45,
+            2.8,
+            3.04,
+            3.4,
+            3.64,
+            4.06,
+            4.36,
+            4.59,
+            4.83,
+            5.07,
+            5.31,
+            5.61,
+            5.85,
+            6.21,
+            6.33,
+            6.98,
+            7.22,
+            7.46,
+            7.82,
+            8.12,
+            8.65,
+            8.89,
+            9.55,
+            9.85,
+            10.26,
+            10.5,
+            11.16,
+            11.52,
+            11.81,
+            12.05,
+            12.53,
+            12.77,
+            13.13,
+            13.43,
+            13.96,
+            14.2,
+            14.86
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-4-family-7",
+      "image": {
+        "key": "davids-guest-4-family/page-07.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "he": "בתמונה האחרונה כל המשפחה ביחד בחצר. המשפחה! אמא, אבא, אח, אחות — כל המשפחה! כל המשפחה ביחד: סבא, סבתא והתינוק, אמא ואבא, אח ואחות.",
+        "en": "In the last photo, the whole family is together in the yard. The family! Mom, dad, brother, sister — the whole family! The whole family together: grandpa, grandma and the baby, mom and dad, brother and sister.",
+        "es": "En la última foto, toda la familia está junta en el patio. ¡La familia! Mamá, papá, hermano, hermana: ¡toda la familia! Toda la familia junta: el abuelo, la abuela y el bebé, mamá y papá, hermano y hermana.",
+        "fr": "Sur la dernière photo, toute la famille est ensemble dans la cour. La famille ! Maman, papa, frère, sœur — toute la famille ! Toute la famille ensemble : grand-père, grand-mère et le bébé, maman et papa, frère et sœur."
+      },
+      "textNikud": "בַּתְּמוּנָה הָאַחֲרוֹנָה כָּל הַמִּשְׁפָּחָה בְּיַחַד בֶּחָצֵר. הַמִּשְׁפָּחָה! אִמָּא, אַבָּא, אָח, אָחוֹת — כָּל הַמִּשְׁפָּחָה! כָּל הַמִּשְׁפָּחָה בְּיַחַד: סַבָּא, סָבְתָא וְהַתִּינוֹק, אִמָּא וְאַבָּא, אָח וְאָחוֹת.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/he/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.86,
+            1.69,
+            2.06,
+            2.8,
+            3.36,
+            4.1,
+            5.02,
+            5.67,
+            6.32,
+            6.87,
+            7.43,
+            7.61,
+            7.98,
+            8.9,
+            9.27,
+            10.01,
+            10.75,
+            11.4,
+            11.96,
+            12.97,
+            13.44,
+            14.18,
+            14.55
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/en/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.35,
+            0.65,
+            1.0,
+            1.53,
+            1.82,
+            2.23,
+            2.7,
+            2.93,
+            3.52,
+            3.75,
+            4.05,
+            4.52,
+            4.81,
+            5.39,
+            5.81,
+            6.22,
+            6.86,
+            7.33,
+            7.45,
+            7.74,
+            8.15,
+            8.74,
+            9.03,
+            9.44,
+            9.91,
+            10.61,
+            11.26,
+            11.78,
+            12.08,
+            12.37,
+            12.84,
+            13.13,
+            13.42,
+            13.83,
+            14.36,
+            14.66
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/es/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.38,
+            0.63,
+            1.14,
+            1.66,
+            2.04,
+            2.3,
+            2.87,
+            3.26,
+            3.7,
+            3.96,
+            4.22,
+            4.79,
+            5.05,
+            5.75,
+            6.27,
+            6.78,
+            7.48,
+            8.19,
+            8.57,
+            8.83,
+            9.53,
+            9.91,
+            10.17,
+            10.75,
+            11.32,
+            11.58,
+            12.22,
+            12.47,
+            12.99,
+            13.18,
+            13.43,
+            13.95,
+            14.33,
+            14.52,
+            15.03,
+            15.61,
+            15.8
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/fr/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.39,
+            0.61,
+            1.15,
+            1.64,
+            2.02,
+            2.24,
+            2.73,
+            3.0,
+            3.54,
+            3.87,
+            4.09,
+            4.52,
+            4.74,
+            5.23,
+            5.45,
+            5.94,
+            6.37,
+            6.86,
+            7.19,
+            7.3,
+            7.68,
+            7.89,
+            8.38,
+            8.6,
+            8.98,
+            9.2,
+            9.69,
+            10.23,
+            10.45,
+            11.15,
+            11.75,
+            11.97,
+            12.19,
+            12.62,
+            13.0,
+            13.22,
+            13.66,
+            14.04,
+            14.25
+          ]
+        }
+      }
+    },
+    {
+      "id": "davids-guest-4-family-8",
+      "image": {
+        "key": "davids-guest-4-family/page-08.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "he": "סוגרים את האלבום. איזו משפחה יפה יש לדוד! תודה, דוד! תודה! להתראות, משפחה! להתראות, בן דוד עומר! המשפחה מחייכת מהתמונות.",
+        "en": "We close the album. What a lovely family David has! Thank you, David! Thank you! Goodbye, family! Goodbye, Cousin Omar! The family smiles from the photos.",
+        "es": "Cerramos el álbum. ¡Qué familia tan bonita tiene David! ¡Gracias, David! ¡Gracias! ¡Adiós, familia! ¡Adiós, primo Omar! La familia sonríe desde las fotos.",
+        "fr": "On ferme l'album. Quelle belle famille a David ! Merci, David ! Merci ! Au revoir, la famille ! Au revoir, cousin Omar ! La famille sourit sur les photos."
+      },
+      "textNikud": "סוֹגְרִים אֶת הָאַלְבּוֹם. אֵיזוֹ מִשְׁפָּחָה יָפָה יֵשׁ לְדָוִד! תּוֹדָה, דָּוִד! תּוֹדָה! לְהִתְרָאוֹת, מִשְׁפָּחָה! לְהִתְרָאוֹת, בֶּן דּוֹד עוֹמֶר! הַמִּשְׁפָּחָה מְחַיֶּכֶת מֵהַתְּמוּנוֹת.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/he/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.79,
+            1.13,
+            1.97,
+            2.47,
+            3.06,
+            3.48,
+            3.82,
+            4.49,
+            5.16,
+            5.75,
+            6.43,
+            7.35,
+            8.11,
+            9.03,
+            9.37,
+            9.79,
+            10.46,
+            11.13,
+            11.81
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/en/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.35,
+            0.75,
+            1.04,
+            1.56,
+            1.91,
+            2.08,
+            2.54,
+            3.0,
+            3.41,
+            3.81,
+            4.21,
+            4.62,
+            5.14,
+            5.54,
+            5.94,
+            6.58,
+            7.15,
+            7.79,
+            8.25,
+            8.71,
+            9.0,
+            9.46,
+            9.92,
+            10.27,
+            10.56
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/es/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.79,
+            1.06,
+            1.67,
+            2.01,
+            2.61,
+            2.95,
+            3.49,
+            3.96,
+            4.57,
+            5.31,
+            5.92,
+            6.66,
+            7.26,
+            8.01,
+            8.61,
+            9.08,
+            9.62,
+            9.89,
+            10.5,
+            11.04,
+            11.51,
+            11.85
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "davids-guest-4-family/audio/fr/page-08.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.35,
+            0.75,
+            1.33,
+            1.78,
+            2.19,
+            2.7,
+            2.88,
+            3.28,
+            3.51,
+            4.02,
+            4.43,
+            4.66,
+            5.06,
+            5.29,
+            5.52,
+            6.09,
+            6.32,
+            6.84,
+            7.07,
+            7.3,
+            7.87,
+            8.33,
+            8.67,
+            8.9,
+            9.13,
+            9.65,
+            10.11,
+            10.4,
+            10.68
+          ]
+        }
+      }
+    }
+  ],
+  "sentences": [],
+  "questions": [
+    {
+      "id": "guest4-q1",
+      "prompt": {
+        "he": "מי בא לבקר את דוד עם אלבום תמונות?",
+        "en": "Who comes to visit David with a photo album?",
+        "es": "¿Quién viene a visitar a David con un álbum de fotos?",
+        "fr": "Qui vient rendre visite à David avec un album de photos ?"
+      },
+      "options": {
+        "he": [
+          "בן דוד עומר",
+          "בן דוד סאם",
+          "דודה סלמה"
+        ],
+        "en": [
+          "Cousin Omar",
+          "Cousin Sam",
+          "Aunt Salma"
+        ],
+        "es": [
+          "primo Omar",
+          "primo Sam",
+          "tía Salma"
+        ],
+        "fr": [
+          "cousin Omar",
+          "cousin Sam",
+          "tante Salma"
+        ]
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "guest4-q2",
+      "prompt": {
+        "he": "מי ישן בתמונה הקטנה?",
+        "en": "Who is sleeping in the small photo?",
+        "es": "¿Quién duerme en la foto pequeña?",
+        "fr": "Qui dort sur la petite photo ?"
+      },
+      "options": {
+        "he": [
+          "התינוק",
+          "סבא",
+          "אח"
+        ],
+        "en": [
+          "The baby",
+          "Grandpa",
+          "The brother"
+        ],
+        "es": [
+          "El bebé",
+          "El abuelo",
+          "El hermano"
+        ],
+        "fr": [
+          "Le bébé",
+          "Grand-père",
+          "Le frère"
+        ]
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "guest4-q3",
+      "prompt": {
+        "he": "עם מי הייתם רוצים להסתכל באלבום תמונות?",
+        "en": "Who would you like to look at a photo album with?",
+        "es": "¿Con quién te gustaría mirar un álbum de fotos?",
+        "fr": "Avec qui aimerais-tu regarder un album de photos ?"
+      },
+      "options": {
+        "he": [
+          "אמא",
+          "סבתא",
+          "אחות"
+        ],
+        "en": [
+          "Mom",
+          "Grandma",
+          "Sister"
+        ],
+        "es": [
+          "Mamá",
+          "La abuela",
+          "Hermana"
+        ],
+        "fr": [
+          "Maman",
+          "Grand-mère",
+          "Sœur"
+        ]
+      },
+      "correctIndex": 1
+    }
+  ],
+  "mixed": {
+    "topic": "family",
+    "titles": {
+      "he": "המשפחה באה לבקר",
+      "en": "The Family Comes to Visit",
+      "es": "La familia viene de visita",
+      "fr": "La famille vient en visite",
+      "ar": "العائلة تأتي للزيارة"
+    },
+    "concepts": [
+      "mother",
+      "father",
+      "brother",
+      "sister",
+      "grandfather",
+      "grandmother",
+      "baby",
+      "family"
+    ],
+    "lines": [
+      {
+        "id": "p1-narrator",
+        "pageIndex": 0,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "family"
+        ],
+        "text": {
+          "he": "טוק טוק! בבוקר {omar} בא לבקר, עם אלבום תמונות גדול.",
+          "en": "Knock knock! In the morning {omar} comes to visit, with a big photo album.",
+          "es": "¡Toc, toc! Por la mañana {omar} viene de visita, con un álbum de fotos grande.",
+          "fr": "Toc toc ! Le matin, {omar} vient en visite, avec un grand album de photos.",
+          "ar": "طق طق! في الصباح جاء {omar} للزيارة، مع ألبوم صور كبير."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p1-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.49,
+              1.01,
+              1.53,
+              1.83,
+              2.2,
+              2.65,
+              2.95,
+              3.54,
+              3.84,
+              4.36,
+              4.96
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p1-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.49,
+              0.97,
+              1.18,
+              1.44,
+              1.92,
+              2.34,
+              2.66,
+              3.03,
+              3.24,
+              3.72,
+              4.04,
+              4.2,
+              4.46,
+              4.83
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p1-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.44,
+              0.92,
+              1.24,
+              1.88,
+              2.28,
+              2.68,
+              3.16,
+              3.56,
+              4.44,
+              4.76,
+              5.32,
+              5.72
+            ]
+          }
+        }
+      },
+      {
+        "id": "p1-guest",
+        "pageIndex": 0,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "hello",
+          "family"
+        ],
+        "text": {
+          "he": "שלום, {david}! שלום! זה האלבום של המשפחה!",
+          "en": "Hello, {david}! Hello! This is the family album!",
+          "es": "¡Hola, {david}! ¡Hola! ¡Este es el álbum de la familia!",
+          "fr": "Bonjour, {david} ! Bonjour ! C'est l'album de la famille !",
+          "ar": "مرحبا، {david}! مرحبا! هذا ألبوم العائلة!"
+        },
+        "short": {
+          "he": "שלום!",
+          "en": "Hello!",
+          "es": "¡Hola!",
+          "fr": "Bonjour !",
+          "ar": "مرحبا!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p1-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.75,
+              1.3,
+              1.93,
+              2.25,
+              2.88,
+              3.2
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p1-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.65,
+              1.18,
+              1.71,
+              2.07,
+              2.3,
+              2.6,
+              3.07
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p1-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.93,
+              1.65,
+              2.45,
+              2.9,
+              3.53
+            ]
+          }
+        }
+      },
+      {
+        "id": "p1-echo",
+        "pageIndex": 0,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "family"
+        ],
+        "text": {
+          "he": "{omar} מביא אלבום תמונות של המשפחה.",
+          "en": "{omar} brings a photo album of the family.",
+          "es": "{omar} trae un álbum de fotos de la familia.",
+          "fr": "{omar} apporte un album de photos de la famille.",
+          "ar": "يحضر {omar} ألبوم صور العائلة."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p1-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.39,
+              0.73,
+              1.14,
+              1.55,
+              2.03,
+              2.57,
+              2.85
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p1-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.57,
+              0.91,
+              1.36,
+              1.53,
+              1.92,
+              2.32,
+              2.54,
+              2.83
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p1-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.55,
+              0.91,
+              1.34,
+              1.7,
+              2.2,
+              2.56
+            ]
+          }
+        }
+      },
+      {
+        "id": "p2-narrator",
+        "pageIndex": 1,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "mother",
+          "father"
+        ],
+        "text": {
+          "he": "פותחים את האלבום. בתמונה הראשונה אמא ואבא מחייכים.",
+          "en": "We open the album. In the first photo, mom and dad are smiling.",
+          "es": "Abrimos el álbum. En la primera foto, mamá y papá sonríen.",
+          "fr": "On ouvre l'album. Sur la première photo, maman et papa sourient.",
+          "ar": "نفتح الألبوم. في الصورة الأولى تبتسم الأم والأب."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p2-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.73,
+              1.04,
+              1.8,
+              2.41,
+              3.1,
+              3.48,
+              3.94
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p2-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.37,
+              0.75,
+              1.07,
+              1.64,
+              1.89,
+              2.2,
+              2.65,
+              3.21,
+              3.53,
+              3.85,
+              4.16,
+              4.48
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p2-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.59,
+              1.44,
+              1.75,
+              2.37,
+              2.99,
+              3.54,
+              4.0
+            ]
+          }
+        }
+      },
+      {
+        "id": "p2-guest",
+        "pageIndex": 1,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "mother",
+          "father"
+        ],
+        "text": {
+          "he": "אמא! אבא! אמא ואבא בבית!",
+          "en": "Mom! Dad! Mom and dad at home!",
+          "es": "¡Mamá! ¡Papá! ¡Mamá y papá en casa!",
+          "fr": "Maman ! Papa ! Maman et papa à la maison !",
+          "ar": "أم! أب! الأم والأب في البيت!"
+        },
+        "short": {
+          "he": "אמא!",
+          "en": "Mom!",
+          "es": "¡Mamá!",
+          "fr": "Maman !",
+          "ar": "أم!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p2-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.75,
+              1.39,
+              1.84,
+              2.39
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p2-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.6,
+              1.07,
+              1.41,
+              1.75,
+              2.09,
+              2.36
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p2-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.66,
+              1.2,
+              1.74,
+              2.37,
+              2.73
+            ]
+          }
+        }
+      },
+      {
+        "id": "p2-echo",
+        "pageIndex": 1,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "mother",
+          "father"
+        ],
+        "text": {
+          "he": "אמא ואבא מחייכים בתמונה. אמא ליד אבא.",
+          "en": "Mom and dad smile in the photo. Mom is next to dad.",
+          "es": "Mamá y papá sonríen en la foto. Mamá está junto a papá.",
+          "fr": "Maman et papa sourient sur la photo. Maman est à côté de papa.",
+          "ar": "تبتسم الأم والأب في الصورة. الأم بجانب الأب."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p2-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.55,
+              1.07,
+              1.85,
+              2.71,
+              3.14,
+              3.57
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p2-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.44,
+              0.76,
+              1.08,
+              1.53,
+              1.79,
+              2.11,
+              2.68,
+              3.0,
+              3.26,
+              3.64,
+              3.9
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p2-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.67,
+              1.14,
+              1.69,
+              2.01,
+              2.8,
+              3.27,
+              3.82
+            ]
+          }
+        }
+      },
+      {
+        "id": "p3-narrator",
+        "pageIndex": 2,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "brother",
+          "sister"
+        ],
+        "text": {
+          "he": "בתמונה הבאה אח ואחות משחקים בגינה.",
+          "en": "In the next photo, a brother and a sister play in the garden.",
+          "es": "En la foto siguiente, un hermano y una hermana juegan en el jardín.",
+          "fr": "Sur la photo suivante, un frère et une sœur jouent dans le jardin.",
+          "ar": "في الصورة التالية يلعب أخ وأخت في الحديقة."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p3-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.93,
+              1.54,
+              1.95,
+              2.66,
+              3.48
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p3-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.33,
+              0.59,
+              0.9,
+              1.37,
+              1.52,
+              1.99,
+              2.25,
+              2.4,
+              2.82,
+              3.13,
+              3.34,
+              3.6
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p3-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.45,
+              1.12,
+              1.86,
+              2.36,
+              2.69,
+              3.19,
+              3.52
+            ]
+          }
+        }
+      },
+      {
+        "id": "p3-guest",
+        "pageIndex": 2,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "brother",
+          "sister"
+        ],
+        "text": {
+          "he": "אח! אחות! האח והאחות צוחקים!",
+          "en": "Brother! Sister! The brother and the sister are laughing!",
+          "es": "¡Hermano! ¡Hermana! ¡El hermano y la hermana se ríen!",
+          "fr": "Frère ! Sœur ! Le frère et la sœur rient !",
+          "ar": "أخ! أخت! الأخ والأخت يضحكان!"
+        },
+        "short": {
+          "he": "אח!",
+          "en": "Brother!",
+          "es": "¡Hermano!",
+          "fr": "Frère !",
+          "ar": "أخ!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p3-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.7,
+              1.48,
+              1.96,
+              2.74
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p3-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.75,
+              1.33,
+              1.62,
+              2.14,
+              2.43,
+              2.71,
+              3.18,
+              3.46
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p3-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.7,
+              1.37,
+              1.95,
+              2.71
+            ]
+          }
+        }
+      },
+      {
+        "id": "p3-echo",
+        "pageIndex": 2,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "brother",
+          "sister"
+        ],
+        "text": {
+          "he": "אח ואחות משחקים וצוחקים ביחד.",
+          "en": "A brother and a sister play and laugh together.",
+          "es": "Un hermano y una hermana juegan y se ríen juntos.",
+          "fr": "Un frère et une sœur jouent et rient ensemble.",
+          "ar": "أخ وأخت يلعبان ويضحكان معا."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p3-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.49,
+              1.13,
+              1.87,
+              2.7
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p3-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.29,
+              0.81,
+              1.09,
+              1.26,
+              1.72,
+              2.06,
+              2.35,
+              2.75
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p3-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.57,
+              1.24,
+              2.14,
+              3.14
+            ]
+          }
+        }
+      },
+      {
+        "id": "p4-narrator",
+        "pageIndex": 3,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "grandfather",
+          "grandmother"
+        ],
+        "text": {
+          "he": "עכשיו תמונה של סבא וסבתא ליד השולחן.",
+          "en": "Now a photo of grandpa and grandma by the table.",
+          "es": "Ahora una foto del abuelo y la abuela junto a la mesa.",
+          "fr": "Maintenant une photo de grand-père et grand-mère près de la table.",
+          "ar": "الآن صورة للجد والجدة بجانب الطاولة."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p4-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.63,
+              1.14,
+              1.43,
+              1.8,
+              2.31,
+              2.67
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p4-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.39,
+              0.55,
+              0.92,
+              1.13,
+              1.61,
+              1.87,
+              2.35,
+              2.56,
+              2.83
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p4-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.67,
+              1.22,
+              1.77,
+              2.51,
+              3.15
+            ]
+          }
+        }
+      },
+      {
+        "id": "p4-guest",
+        "pageIndex": 3,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "grandfather",
+          "grandmother"
+        ],
+        "text": {
+          "he": "סבא! סבתא! סבא וסבתא שותים תה!",
+          "en": "Grandpa! Grandma! Grandpa and grandma drink tea!",
+          "es": "¡Abuelo! ¡Abuela! ¡El abuelo y la abuela toman té!",
+          "fr": "Grand-père ! Grand-mère ! Grand-père et grand-mère boivent du thé !",
+          "ar": "جد! جدة! الجد والجدة يشربان الشاي!"
+        },
+        "short": {
+          "he": "סבא!",
+          "en": "Grandpa!",
+          "es": "¡Abuelo!",
+          "fr": "Grand-père !",
+          "ar": "جد!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p4-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.74,
+              1.44,
+              1.88,
+              2.49,
+              3.11
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p4-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.71,
+              1.29,
+              1.77,
+              2.04,
+              2.51,
+              2.89
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p4-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.79,
+              1.58,
+              2.25,
+              3.15,
+              4.05
+            ]
+          }
+        }
+      },
+      {
+        "id": "p4-echo",
+        "pageIndex": 3,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "grandfather",
+          "grandmother"
+        ],
+        "text": {
+          "he": "סבא וסבתא מחייכים ושותים תה חם.",
+          "en": "Grandpa and grandma smile and drink hot tea.",
+          "es": "El abuelo y la abuela sonríen y toman té caliente.",
+          "fr": "Grand-père et grand-mère sourient et boivent du thé chaud.",
+          "ar": "يبتسم الجد والجدة ويشربان شايا ساخنا."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p4-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.53,
+              1.1,
+              1.83,
+              2.48,
+              2.81
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p4-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.61,
+              0.89,
+              1.38,
+              1.77,
+              2.04,
+              2.43,
+              2.7
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p4-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.77,
+              1.32,
+              2.06,
+              2.89,
+              3.44
+            ]
+          }
+        }
+      },
+      {
+        "id": "p5-narrator",
+        "pageIndex": 4,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "baby"
+        ],
+        "text": {
+          "he": "ומי זה בתמונה הקטנה? תינוק קטן ישן.",
+          "en": "And who is this in the small photo? A little baby is sleeping.",
+          "es": "¿Y quién es este en la foto pequeña? Un bebé pequeño duerme.",
+          "fr": "Et qui est-ce sur la petite photo ? Un petit bébé dort.",
+          "ar": "ومن هذا في الصورة الصغيرة؟ رضيع صغير ينام."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p5-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.51,
+              0.82,
+              1.44,
+              2.13,
+              2.67,
+              3.06
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p5-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.38,
+              0.64,
+              0.84,
+              1.15,
+              1.36,
+              1.62,
+              1.98,
+              2.45,
+              2.6,
+              3.01,
+              3.32,
+              3.53
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p5-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.51,
+              0.9,
+              1.21,
+              1.83,
+              2.69,
+              3.16,
+              3.63
+            ]
+          }
+        }
+      },
+      {
+        "id": "p5-guest",
+        "pageIndex": 4,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "baby"
+        ],
+        "text": {
+          "he": "תינוק! התינוק ישן. ששש, תינוק קטן!",
+          "en": "Baby! The baby is sleeping. Shh, little baby!",
+          "es": "¡Bebé! El bebé duerme. ¡Chis, bebé pequeño!",
+          "fr": "Bébé ! Le bébé dort. Chut, petit bébé !",
+          "ar": "رضيع! الرضيع ينام. ششش، رضيع صغير!"
+        },
+        "short": {
+          "he": "תינוק!",
+          "en": "Baby!",
+          "es": "¡Bebé!",
+          "fr": "Bébé !",
+          "ar": "رضيع!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p5-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              1.07,
+              1.92,
+              2.66,
+              3.4,
+              4.14
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p5-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.73,
+              1.11,
+              1.56,
+              1.87,
+              2.78,
+              3.31,
+              3.92
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p5-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.92,
+              1.72,
+              2.52,
+              3.22,
+              3.83
+            ]
+          }
+        }
+      },
+      {
+        "id": "p5-echo",
+        "pageIndex": 4,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "baby"
+        ],
+        "text": {
+          "he": "התינוק הקטן ישן בשקט. כולם מחייכים לתינוק.",
+          "en": "The little baby sleeps quietly. Everyone smiles at the baby.",
+          "es": "El bebé pequeño duerme tranquilo. Todos sonríen al bebé.",
+          "fr": "Le petit bébé dort tranquillement. Tout le monde sourit au bébé.",
+          "ar": "ينام الرضيع الصغير بهدوء. الجميع يبتسم للرضيع."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p5-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.87,
+              1.44,
+              1.91,
+              2.67,
+              3.23,
+              4.08
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p5-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.42,
+              0.91,
+              1.28,
+              1.76,
+              2.43,
+              3.04,
+              3.53,
+              3.77,
+              4.08
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p5-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.65,
+              1.36,
+              2.07,
+              2.87,
+              3.58,
+              4.2
+            ]
+          }
+        }
+      },
+      {
+        "id": "p6-narrator",
+        "pageIndex": 5,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "grandfather",
+          "baby"
+        ],
+        "text": {
+          "he": "{david} מצביע על סבא ואומר: תינוק? כולם צוחקים!",
+          "en": "{david} points at grandpa and says: Baby? Everyone laughs!",
+          "es": "{david} señala al abuelo y dice: ¿Bebé? ¡Todos se ríen!",
+          "fr": "{david} montre grand-père et dit : Bébé ? Tout le monde rit !",
+          "ar": "يشير {david} إلى الجد ويقول: رضيع؟ الجميع يضحك!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p6-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.54,
+              1.14,
+              1.48,
+              1.9,
+              2.67,
+              3.43,
+              3.94
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p6-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.56,
+              1.06,
+              1.31,
+              1.87,
+              2.18,
+              2.68,
+              3.18,
+              3.81
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p6-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.64,
+              1.16,
+              1.6,
+              2.12,
+              2.9,
+              3.6,
+              4.29
+            ]
+          }
+        }
+      },
+      {
+        "id": "p6-guest",
+        "pageIndex": 5,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "baby",
+          "grandfather"
+        ],
+        "text": {
+          "he": "חה חה! לא תינוק — סבא! התינוק קטן, וסבא גדול!",
+          "en": "Ha ha! Not a baby — grandpa! The baby is small, and grandpa is big!",
+          "es": "¡Ja, ja! ¡No es un bebé, es el abuelo! ¡El bebé es pequeño y el abuelo es grande!",
+          "fr": "Ha ha ! Pas un bébé — grand-père ! Le bébé est petit, et grand-père est grand !",
+          "ar": "ها ها! ليس رضيعا، إنه الجد! الرضيع صغير، والجد كبير!"
+        },
+        "short": {
+          "he": "סבא!",
+          "en": "Grandpa!",
+          "es": "¡Abuelo!",
+          "fr": "Grand-père !",
+          "ar": "جد!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p6-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.47,
+              0.99,
+              1.33,
+              1.94,
+              2.11,
+              2.72,
+              3.41,
+              4.02,
+              4.53
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p6-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.4,
+              0.83,
+              1.19,
+              1.4,
+              1.83,
+              1.97,
+              2.76,
+              3.11,
+              3.54,
+              3.82,
+              4.46,
+              4.82,
+              5.46,
+              5.75
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p6-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.48,
+              1.03,
+              1.48,
+              2.3,
+              2.75,
+              3.47,
+              4.2,
+              4.92,
+              5.56
+            ]
+          }
+        }
+      },
+      {
+        "id": "p6-echo",
+        "pageIndex": 5,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "grandfather",
+          "baby"
+        ],
+        "text": {
+          "he": "סבא הוא לא תינוק. התינוק קטן, וסבא מחייך.",
+          "en": "Grandpa is not a baby. The baby is small, and grandpa smiles.",
+          "es": "El abuelo no es un bebé. El bebé es pequeño y el abuelo sonríe.",
+          "fr": "Grand-père n'est pas un bébé. Le bébé est petit, et grand-père sourit.",
+          "ar": "الجد ليس رضيعا. الرضيع صغير، والجد يبتسم."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p6-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.55,
+              0.97,
+              1.31,
+              2.08,
+              2.76,
+              3.35,
+              3.87
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p6-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.7,
+              0.96,
+              1.28,
+              1.47,
+              1.99,
+              2.31,
+              2.69,
+              2.95,
+              3.53,
+              3.85,
+              4.43
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p6-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.68,
+              1.14,
+              1.97,
+              2.71,
+              3.45,
+              4.1
+            ]
+          }
+        }
+      },
+      {
+        "id": "p7-narrator",
+        "pageIndex": 6,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "family"
+        ],
+        "text": {
+          "he": "בתמונה האחרונה כל המשפחה ביחד בחצר.",
+          "en": "In the last photo, the whole family is together in the yard.",
+          "es": "En la última foto, toda la familia está junta en el patio.",
+          "fr": "Sur la dernière photo, toute la famille est ensemble dans la cour.",
+          "ar": "في الصورة الأخيرة كل العائلة معا في الساحة."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p7-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.78,
+              1.53,
+              1.86,
+              2.52,
+              3.02
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p7-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.3,
+              0.54,
+              0.81,
+              1.23,
+              1.46,
+              1.78,
+              2.15,
+              2.33,
+              2.8,
+              2.98,
+              3.21
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p7-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.36,
+              0.83,
+              1.35,
+              1.59,
+              2.12,
+              2.41,
+              2.65
+            ]
+          }
+        }
+      },
+      {
+        "id": "p7-guest",
+        "pageIndex": 6,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "family",
+          "mother",
+          "father",
+          "brother",
+          "sister"
+        ],
+        "text": {
+          "he": "המשפחה! אמא, אבא, אח, אחות — כל המשפחה!",
+          "en": "The family! Mom, dad, brother, sister — the whole family!",
+          "es": "¡La familia! Mamá, papá, hermano, hermana: ¡toda la familia!",
+          "fr": "La famille ! Maman, papa, frère, sœur — toute la famille !",
+          "ar": "العائلة! أم، أب، أخ، أخت، كل العائلة!"
+        },
+        "short": {
+          "he": "משפחה!",
+          "en": "Family!",
+          "es": "¡Familia!",
+          "fr": "Famille !",
+          "ar": "عائلة!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p7-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.91,
+              1.46,
+              2.02,
+              2.49,
+              2.96,
+              3.12,
+              3.44
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p7-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.4,
+              0.96,
+              1.35,
+              1.74,
+              2.35,
+              2.8,
+              2.91,
+              3.19,
+              3.58
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p7-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              1.09,
+              1.62,
+              2.15,
+              2.68,
+              3.3,
+              3.66
+            ]
+          }
+        }
+      },
+      {
+        "id": "p7-echo",
+        "pageIndex": 6,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "family",
+          "grandfather",
+          "grandmother",
+          "baby",
+          "mother",
+          "father",
+          "brother",
+          "sister"
+        ],
+        "text": {
+          "he": "כל המשפחה ביחד: סבא, סבתא והתינוק, אמא ואבא, אח ואחות.",
+          "en": "The whole family together: grandpa, grandma and the baby, mom and dad, brother and sister.",
+          "es": "Toda la familia junta: el abuelo, la abuela y el bebé, mamá y papá, hermano y hermana.",
+          "fr": "Toute la famille ensemble : grand-père, grand-mère et le bébé, maman et papa, frère et sœur.",
+          "ar": "كل العائلة معا: الجد والجدة والرضيع، الأم والأب، الأخ والأخت."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p7-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.46,
+              1.14,
+              1.83,
+              2.42,
+              2.94,
+              3.88,
+              4.3,
+              4.98,
+              5.33
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p7-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.39,
+              0.76,
+              1.19,
+              1.83,
+              2.42,
+              2.9,
+              3.17,
+              3.44,
+              3.87,
+              4.13,
+              4.4,
+              4.78,
+              5.26,
+              5.52
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p7-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.44,
+              1.16,
+              1.72,
+              2.21,
+              2.85,
+              3.73,
+              4.21,
+              4.93,
+              5.42
+            ]
+          }
+        }
+      },
+      {
+        "id": "p8-narrator",
+        "pageIndex": 7,
+        "speaker": "narrator",
+        "minDosage": 4,
+        "concepts": [
+          "family"
+        ],
+        "text": {
+          "he": "סוגרים את האלבום. איזו משפחה יפה יש ל{david}!",
+          "en": "We close the album. What a lovely family {david} has!",
+          "es": "Cerramos el álbum. ¡Qué familia tan bonita tiene {david}!",
+          "fr": "On ferme l'album. Quelle belle famille a {david} !",
+          "ar": "نغلق الألبوم. يا لها من عائلة جميلة عند {david}!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p8-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.74,
+              1.05,
+              1.83,
+              2.29,
+              2.83,
+              3.22,
+              3.53
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p8-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.33,
+              0.71,
+              0.98,
+              1.46,
+              1.78,
+              1.94,
+              2.37,
+              2.8,
+              3.18
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p8-narrator.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.61,
+              1.5,
+              1.82,
+              2.23,
+              2.55,
+              3.12,
+              3.69,
+              4.1
+            ]
+          }
+        }
+      },
+      {
+        "id": "p8-guest",
+        "pageIndex": 7,
+        "speaker": "omar",
+        "minDosage": 2,
+        "concepts": [
+          "thank-you",
+          "goodbye",
+          "family"
+        ],
+        "text": {
+          "he": "תודה, {david}! תודה! להתראות, משפחה!",
+          "en": "Thank you, {david}! Thank you! Goodbye, family!",
+          "es": "¡Gracias, {david}! ¡Gracias! ¡Adiós, familia!",
+          "fr": "Merci, {david} ! Merci ! Au revoir, la famille !",
+          "ar": "شكرا، {david}! شكرا! إلى اللقاء، أيتها العائلة!"
+        },
+        "short": {
+          "he": "להתראות!",
+          "en": "Goodbye!",
+          "es": "¡Adiós!",
+          "fr": "Au revoir !",
+          "ar": "إلى اللقاء!"
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p8-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.73,
+              1.26,
+              1.87,
+              2.71
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p8-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.44,
+              0.76,
+              1.18,
+              1.5,
+              1.82,
+              2.33
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p8-guest.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.71,
+              1.29,
+              1.88,
+              2.24,
+              2.97,
+              3.48
+            ]
+          }
+        }
+      },
+      {
+        "id": "p8-echo",
+        "pageIndex": 7,
+        "speaker": "narrator",
+        "minDosage": 3,
+        "concepts": [
+          "goodbye",
+          "family"
+        ],
+        "text": {
+          "he": "להתראות, {omar}! המשפחה מחייכת מהתמונות.",
+          "en": "Goodbye, {omar}! The family smiles from the photos.",
+          "es": "¡Adiós, {omar}! La familia sonríe desde las fotos.",
+          "fr": "Au revoir, {omar} ! La famille sourit sur les photos.",
+          "ar": "إلى اللقاء، {omar}! تبتسم العائلة من الصور."
+        },
+        "audio": {
+          "he": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/he/p8-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.99,
+              1.3,
+              1.69,
+              2.32,
+              2.95,
+              3.58
+            ]
+          },
+          "en": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/en/p8-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.81,
+              1.3,
+              1.8,
+              2.11,
+              2.61,
+              3.11,
+              3.49,
+              3.8
+            ]
+          },
+          "ar": {
+            "audio": {
+              "key": "davids-guest-4-family/audio/mixed/ar/p8-echo.mp3",
+              "mime": "audio/mpeg"
+            },
+            "wordStarts": [
+              0.12,
+              0.51,
+              1.3,
+              1.69,
+              2.16,
+              2.71,
+              3.26,
+              3.97,
+              4.28
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
