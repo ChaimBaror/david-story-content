@@ -31,6 +31,38 @@
       "he": "דוד"
     }
   },
+  "eitan": {
+    "names": {
+      "ar": "ابن العم إيتان",
+      "en": "Cousin Eitan",
+      "es": "primo Eitan",
+      "fr": "cousin Eitan",
+      "he": "בן דוד איתן"
+    },
+    "vocative": {
+      "ar": "يا ابن العم إيتان",
+      "en": "Cousin Eitan",
+      "es": "primo Eitan",
+      "fr": "cousin Eitan",
+      "he": "בן דוד איתן"
+    }
+  },
+  "maya": {
+    "names": {
+      "ar": "ابنة العم مايا",
+      "en": "Cousin Maya",
+      "es": "prima Maya",
+      "fr": "cousine Maya",
+      "he": "בת דודה מאיה"
+    },
+    "vocative": {
+      "ar": "يا ابنة العم مايا",
+      "en": "Cousin Maya",
+      "es": "prima Maya",
+      "fr": "cousine Maya",
+      "he": "בת דודה מאיה"
+    }
+  },
   "moon": {
     "names": {
       "ar": "القمر المستدير",
@@ -45,22 +77,6 @@
       "es": "luna redonda",
       "fr": "lune ronde",
       "he": "ירח עגול"
-    }
-  },
-  "omar": {
-    "names": {
-      "ar": "ابن العم عمر",
-      "en": "Cousin Omar",
-      "es": "primo Omar",
-      "fr": "cousin Omar",
-      "he": "בן דוד עומר"
-    },
-    "vocative": {
-      "ar": "يا ابن العم عمر",
-      "en": "Cousin Omar",
-      "es": "primo Omar",
-      "fr": "cousin Omar",
-      "he": "בן דוד עומר"
     }
   },
   "owl": {
@@ -79,36 +95,20 @@
       "he": "ינשוף ער"
     }
   },
-  "salma": {
+  "rachel": {
     "names": {
-      "ar": "العمة سلمى",
-      "en": "Aunt Salma",
-      "es": "tía Salma",
-      "fr": "tante Salma",
-      "he": "דודה סלמה"
+      "ar": "العمة ريتشل",
+      "en": "Aunt Rachel",
+      "es": "tía Rachel",
+      "fr": "tante Rachel",
+      "he": "דודה רייצ'ל"
     },
     "vocative": {
-      "ar": "يا عمة سلمى",
-      "en": "Aunt Salma",
-      "es": "tía Salma",
-      "fr": "tante Salma",
-      "he": "דודה סלמה"
-    }
-  },
-  "sam": {
-    "names": {
-      "ar": "ابن العم سام",
-      "en": "Cousin Sam",
-      "es": "primo Sam",
-      "fr": "cousin Sam",
-      "he": "בן דוד סאם"
-    },
-    "vocative": {
-      "ar": "يا ابن العم سام",
-      "en": "Cousin Sam",
-      "es": "primo Sam",
-      "fr": "cousin Sam",
-      "he": "בן דוד סאם"
+      "ar": "يا عمة ريتشل",
+      "en": "Aunt Rachel",
+      "es": "tía Rachel",
+      "fr": "tante Rachel",
+      "he": "דודה רייצ'ל"
     }
   },
   "star": {
