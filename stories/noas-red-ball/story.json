@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "id": "noas-red-ball",
+  "slug": "noas-red-ball",
+  "status": "approved",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-31T11:53:08.583Z",
+  "featured": false,
+  "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+  ],
+  "level": "A1",
+  "audience": "kids",
+  "ageGroup": "0-2",
+  "minutes": 2,
+  "topics": [
+    "חיות",
+    "משחק"
+  ],
+  "values": [
+    "שמחה",
+    "חברות"
+  ],
+  "tags": [],
+  "titles": {
+    "en": "Noa's Red Ball",
+    "es": "La pelota roja de Noa",
+    "fr": "Le ballon rouge de Noa",
+    "he": "הכדור האדום של נועה"
+  },
+  "credits": {
+    "author": "סיפור מקורי של סיפורי דוד",
+    "illustrator": "סיפורי דוד",
+    "source": "סיפור מקורי של סיפורי דוד"
+  },
+  "cover": {
+    "key": "noas-red-ball/cover.svg",
+    "mime": "image/svg+xml"
+  },
+  "pages": [
+    {
+      "id": "ball-1",
+      "image": {
+        "key": "noas-red-ball/page-01.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Noa plays with a red ball. The ball rolls and rolls...",
+        "es": "Noa juega con una pelota roja. La pelota rueda y rueda...",
+        "fr": "Noa joue avec un ballon rouge. Le ballon roule et roule...",
+        "he": "נועה משחקת בכדור אדום. הכדור מתגלגל, מתגלגל..."
+      },
+      "textNikud": "נֹעָה מְשַׂחֶקֶת בְּכַדּוּר אָדֹם. הַכַּדּוּר מִתְגַּלְגֵּל, מִתְגַּלְגֵּל...",
+      "glosses": [
+        {
+          "forms": {
+            "en": "ball",
+            "es": "pelota",
+            "fr": "ballon",
+            "he": "בכדור"
+          },
+          "meaning": {
+            "en": "ball",
+            "es": "pelota",
+            "fr": "ballon",
+            "he": "כדור"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "noas-red-ball/audio/he/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.67,
+            1.43,
+            2.2,
+            2.97,
+            3.73,
+            4.83
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "noas-red-ball/audio/en/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.45,
+            0.9,
+            1.29,
+            1.49,
+            1.81,
+            2.33,
+            2.66,
+            3.05,
+            3.5,
+            3.83
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "noas-red-ball/audio/es/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.49,
+            1.01,
+            1.39,
+            1.76,
+            2.35,
+            2.95,
+            3.25,
+            3.84,
+            4.37,
+            4.59
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "noas-red-ball/audio/fr/page-01.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.47,
+            0.89,
+            1.3,
+            1.58,
+            2.14,
+            2.76,
+            3.04,
+            3.6,
+            4.09,
+            4.37
+          ]
+        }
+      }
+    },
+    {
+      "id": "ball-2",
+      "image": {
+        "key": "noas-red-ball/page-02.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "The ball rolls to the cat. The cat says: Meow!",
+        "es": "La pelota rueda hasta el gato. El gato dice: ¡Miau!",
+        "fr": "Le ballon roule jusqu'au chat. Le chat dit : Miaou !",
+        "he": "הכדור מתגלגל אל החתול. החתול אומר: מיאו!"
+      },
+      "textNikud": "הַכַּדּוּר מִתְגַּלְגֵּל אֶל הֶחָתוּל. הֶחָתוּל אוֹמֵר: מְיָאוּ!",
+      "glosses": [
+        {
+          "forms": {
+            "en": "cat",
+            "es": "gato",
+            "fr": "chat",
+            "he": "החתול"
+          },
+          "meaning": {
+            "en": "cat",
+            "es": "gato",
+            "fr": "chat",
+            "he": "חתול"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "noas-red-ball/audio/he/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.83,
+            1.64,
+            2.05,
+            2.97,
+            3.68,
+            4.49
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "noas-red-ball/audio/en/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.4,
+            0.74,
+            1.14,
+            1.37,
+            1.65,
+            2.05,
+            2.33,
+            2.62,
+            3.07
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "noas-red-ball/audio/es/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.38,
+            0.91,
+            1.37,
+            1.83,
+            2.09,
+            2.62,
+            2.88,
+            3.27,
+            3.8
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "noas-red-ball/audio/fr/page-02.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.37,
+            0.88,
+            1.33,
+            1.9,
+            2.41,
+            2.67,
+            3.05,
+            3.37,
+            3.62,
+            4.07
+          ]
+        }
+      }
+    },
+    {
+      "id": "ball-3",
+      "image": {
+        "key": "noas-red-ball/page-03.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "The ball rolls to the dog. The dog says: Woof woof!",
+        "es": "La pelota rueda hasta el perro. El perro dice: ¡Guau guau!",
+        "fr": "Le ballon roule jusqu'au chien. Le chien dit : Ouaf ouaf !",
+        "he": "הכדור מתגלגל אל הכלב. הכלב אומר: הב הב!"
+      },
+      "textNikud": "הַכַּדּוּר מִתְגַּלְגֵּל אֶל הַכֶּלֶב. הַכֶּלֶב אוֹמֵר: הַב הַב!",
+      "glosses": [
+        {
+          "forms": {
+            "en": "dog",
+            "es": "perro",
+            "fr": "chien",
+            "he": "הכלב"
+          },
+          "meaning": {
+            "en": "dog",
+            "es": "perro",
+            "fr": "chien",
+            "he": "כלב"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "noas-red-ball/audio/he/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.73,
+            1.44,
+            1.79,
+            2.49,
+            3.01,
+            3.72,
+            4.07
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "noas-red-ball/audio/en/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.41,
+            0.76,
+            1.17,
+            1.4,
+            1.7,
+            2.1,
+            2.4,
+            2.69,
+            3.15,
+            3.5
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "noas-red-ball/audio/es/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.37,
+            0.87,
+            1.31,
+            1.75,
+            2,
+            2.57,
+            2.82,
+            3.26,
+            3.76,
+            4.13
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "noas-red-ball/audio/fr/page-03.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.35,
+            0.81,
+            1.21,
+            1.73,
+            2.25,
+            2.48,
+            2.89,
+            3.17,
+            3.4,
+            3.75,
+            4.1
+          ]
+        }
+      }
+    },
+    {
+      "id": "ball-4",
+      "image": {
+        "key": "noas-red-ball/page-04.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "The ball rolls to the duck. The duck says: Quack quack!",
+        "es": "La pelota rueda hasta el pato. El pato dice: ¡Cua cua!",
+        "fr": "Le ballon roule jusqu'au canard. Le canard dit : Coin coin !",
+        "he": "הכדור מתגלגל אל הברווז. הברווז אומר: גע גע!"
+      },
+      "textNikud": "הַכַּדּוּר מִתְגַּלְגֵּל אֶל הַבַּרְוָז. הַבַּרְוָז אוֹמֵר: גַּע גַּע!",
+      "glosses": [
+        {
+          "forms": {
+            "en": "duck",
+            "es": "pato",
+            "fr": "canard",
+            "he": "הברווז"
+          },
+          "meaning": {
+            "en": "duck",
+            "es": "pato",
+            "fr": "canard",
+            "he": "ברווז"
+          }
+        }
+      ],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "noas-red-ball/audio/he/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.8,
+            1.59,
+            1.98,
+            2.86,
+            3.54,
+            4.33,
+            4.72
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "noas-red-ball/audio/en/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.41,
+            0.76,
+            1.17,
+            1.4,
+            1.69,
+            2.16,
+            2.45,
+            2.8,
+            3.26,
+            3.67
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "noas-red-ball/audio/es/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.38,
+            0.91,
+            1.37,
+            1.83,
+            2.09,
+            2.62,
+            2.88,
+            3.28,
+            3.8,
+            4.13
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "noas-red-ball/audio/fr/page-04.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.35,
+            0.81,
+            1.21,
+            1.72,
+            2.3,
+            2.52,
+            2.98,
+            3.27,
+            3.5,
+            3.84,
+            4.19
+          ]
+        }
+      }
+    },
+    {
+      "id": "ball-5",
+      "image": {
+        "key": "noas-red-ball/page-05.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "The ball rolls to Grandma. Grandma laughs: Ha ha!",
+        "es": "La pelota rueda hasta la abuela. La abuela se ríe: ¡Ja ja!",
+        "fr": "Le ballon roule jusqu'à mamie. Mamie rit : Ha ha !",
+        "he": "הכדור מתגלגל אל סבתא. סבתא צוחקת: חה חה!"
+      },
+      "textNikud": "הַכַּדּוּר מִתְגַּלְגֵּל אֶל סַבְתָּא. סַבְתָּא צוֹחֶקֶת: חָה חָה!",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "noas-red-ball/audio/he/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.85,
+            1.68,
+            2.1,
+            2.93,
+            3.55,
+            4.49,
+            4.9
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "noas-red-ball/audio/en/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.37,
+            0.68,
+            1.03,
+            1.23,
+            1.79,
+            2.25,
+            2.75,
+            2.96
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "noas-red-ball/audio/es/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.39,
+            0.93,
+            1.4,
+            1.87,
+            2.14,
+            2.81,
+            3.08,
+            3.62,
+            3.89,
+            4.36,
+            4.63
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "noas-red-ball/audio/fr/page-05.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.37,
+            0.86,
+            1.29,
+            1.78,
+            2.34,
+            2.77,
+            3.07,
+            3.32,
+            3.57,
+            3.81
+          ]
+        }
+      }
+    },
+    {
+      "id": "ball-6",
+      "image": {
+        "key": "noas-red-ball/page-06.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "The ball rolls back to Noa.",
+        "es": "La pelota vuelve rodando hasta Noa.",
+        "fr": "Le ballon revient en roulant jusqu'à Noa.",
+        "he": "הכדור מתגלגל בחזרה אל נועה."
+      },
+      "textNikud": "הַכַּדּוּר מִתְגַּלְגֵּל בַּחֲזָרָה אֶל נֹעָה.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "noas-red-ball/audio/he/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.88,
+            1.75,
+            2.51,
+            2.94
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "noas-red-ball/audio/en/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.44,
+            0.83,
+            1.28,
+            1.66,
+            1.92
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "noas-red-ball/audio/es/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.4,
+            0.97,
+            1.54,
+            2.18,
+            2.67
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "noas-red-ball/audio/fr/page-06.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.37,
+            0.88,
+            1.45,
+            1.7,
+            2.27,
+            2.77
+          ]
+        }
+      }
+    },
+    {
+      "id": "ball-7",
+      "image": {
+        "key": "noas-red-ball/page-07.svg",
+        "mime": "image/svg+xml"
+      },
+      "text": {
+        "en": "Noa hugs the ball. \"Again!\" she says.",
+        "es": "Noa abraza la pelota. —¡Otra vez! —dice.",
+        "fr": "Noa serre le ballon dans ses bras. « Encore ! » dit-elle.",
+        "he": "נועה מחבקת את הכדור. \"שוב!\" היא אומרת."
+      },
+      "textNikud": "נֹעָה מְחַבֶּקֶת אֶת הַכַּדּוּר. \"שׁוּב!\" הִיא אוֹמֶרֶת.",
+      "glosses": [],
+      "narration": {
+        "he": {
+          "audio": {
+            "key": "noas-red-ball/audio/he/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.5,
+            1.02,
+            1.33,
+            2,
+            2.38,
+            2.76
+          ]
+        },
+        "en": {
+          "audio": {
+            "key": "noas-red-ball/audio/en/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.46,
+            0.87,
+            1.21,
+            1.76,
+            2.24,
+            2.58
+          ]
+        },
+        "es": {
+          "audio": {
+            "key": "noas-red-ball/audio/es/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.47,
+            1.03,
+            1.31,
+            2.01,
+            2.43,
+            2.92
+          ]
+        },
+        "fr": {
+          "audio": {
+            "key": "noas-red-ball/audio/fr/page-07.mp3",
+            "mime": "audio/mpeg"
+          },
+          "wordStarts": [
+            0.12,
+            0.37,
+            0.72,
+            0.92,
+            1.32,
+            1.62,
+            1.87,
+            2.27,
+            2.37,
+            2.77,
+            2.97,
+            3.07
+          ]
+        }
+      }
+    }
+  ],
+  "sentences": [],
+  "questions": [
+    {
+      "id": "ball-q1",
+      "prompt": {
+        "en": "What color is the ball?",
+        "es": "¿De qué color es la pelota?",
+        "fr": "De quelle couleur est le ballon ?",
+        "he": "מה צבע הכדור?"
+      },
+      "options": {
+        "en": [
+          "Red",
+          "Blue",
+          "Green"
+        ],
+        "es": [
+          "Roja",
+          "Azul",
+          "Verde"
+        ],
+        "fr": [
+          "Rouge",
+          "Bleu",
+          "Vert"
+        ],
+        "he": [
+          "אדום",
+          "כחול",
+          "ירוק"
+        ]
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "ball-q2",
+      "prompt": {
+        "en": "Who says \"Meow\"?",
+        "es": "¿Quién dice «miau»?",
+        "fr": "Qui dit « miaou » ?",
+        "he": "מי אומר \"מיאו\"?"
+      },
+      "options": {
+        "en": [
+          "The dog",
+          "The cat",
+          "The duck"
+        ],
+        "es": [
+          "El perro",
+          "El gato",
+          "El pato"
+        ],
+        "fr": [
+          "Le chien",
+          "Le chat",
+          "Le canard"
+        ],
+        "he": [
+          "הכלב",
+          "החתול",
+          "הברווז"
+        ]
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "ball-q3",
+      "prompt": {
+        "en": "Who does the ball roll back to at the end?",
+        "es": "¿Hasta quién vuelve la pelota al final?",
+        "fr": "Jusqu'à qui le ballon revient-il à la fin ?",
+        "he": "אל מי הכדור מתגלגל בחזרה בסוף?"
+      },
+      "options": {
+        "en": [
+          "Grandma",
+          "The cat",
+          "Noa"
+        ],
+        "es": [
+          "La abuela",
+          "El gato",
+          "Noa"
+        ],
+        "fr": [
+          "Mamie",
+          "Le chat",
+          "Noa"
+        ],
+        "he": [
+          "סבתא",
+          "החתול",
+          "נועה"
+        ]
+      },
+      "correctIndex": 2
+    }
+  ]
+}
