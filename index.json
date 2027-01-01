@@ -618,7 +618,7 @@
    "status": "approved",
    "publishedAt": "2027-01-01",
    "updatedAt": "2027-01-01T14:30:00.000Z",
-   "contentVersion": 1,
+   "contentVersion": 3,
    "featured": true,
    "level": "A2",
    "audience": "both",
