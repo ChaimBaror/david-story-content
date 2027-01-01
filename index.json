@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "exportedAt": "2027-01-01T13:30:00.000Z",
+ "exportedAt": "2027-01-01T14:30:00.000Z",
  "stories": [
   {
    "slug": "little-star-goes-to-sleep",
@@ -603,6 +603,52 @@
    },
    "cover": {
     "key": "the-beams-that-stretched/cover.svg",
+    "mime": "image/svg+xml"
+   },
+   "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+   ],
+   "hasMixed": false
+  },
+  {
+   "slug": "father-and-son-from-aleppo",
+   "status": "approved",
+   "publishedAt": "2027-01-01",
+   "updatedAt": "2027-01-01T14:30:00.000Z",
+   "contentVersion": 1,
+   "featured": true,
+   "level": "A2",
+   "audience": "both",
+   "ageGroup": "6-10",
+   "minutes": 4,
+   "topics": [
+    "יהדות",
+    "ערכים",
+    "היסטוריה"
+   ],
+   "values": [
+    "כבוד אב",
+    "אהבת תורה",
+    "משפחה"
+   ],
+   "tags": [
+    "חכם שלום יצחק מזרחי",
+    "חכם משה עזרא מזרחי",
+    "חלב",
+    "ארם צובא",
+    "כתר ארם צובא"
+   ],
+   "titles": {
+    "he": "האב והבן מחלב",
+    "en": "The Father and Son from Aleppo",
+    "es": "El padre y el hijo de Alepo",
+    "fr": "Le père et le fils d'Alep"
+   },
+   "cover": {
+    "key": "father-and-son-from-aleppo/cover.svg",
     "mime": "image/svg+xml"
    },
    "availableLanguages": [
