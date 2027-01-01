@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "exportedAt": "2026-12-31T22:30:00.000Z",
+ "exportedAt": "2027-01-01T13:30:00.000Z",
  "stories": [
   {
    "slug": "little-star-goes-to-sleep",
@@ -569,6 +569,49 @@
     "fr"
    ],
    "hasMixed": true
+  },
+  {
+   "slug": "the-beams-that-stretched",
+   "status": "approved",
+   "publishedAt": "2027-01-01",
+   "updatedAt": "2027-01-01T13:30:00.000Z",
+   "contentVersion": 1,
+   "featured": true,
+   "level": "A2",
+   "audience": "kids",
+   "ageGroup": "6-10",
+   "minutes": 3,
+   "topics": [
+    "יהדות",
+    "ערכים"
+   ],
+   "values": [
+    "אמונה",
+    "תפילה",
+    "טוב לב"
+   ],
+   "tags": [
+    "רבי חנינא בן דוסא",
+    "נס",
+    "שכנים"
+   ],
+   "titles": {
+    "he": "קורות העץ שנמתחו",
+    "en": "The Beams That Stretched",
+    "es": "Las vigas que se alargaron",
+    "fr": "Les poutres qui se sont allongées"
+   },
+   "cover": {
+    "key": "the-beams-that-stretched/cover.svg",
+    "mime": "image/svg+xml"
+   },
+   "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+   ],
+   "hasMixed": false
   }
  ]
 }
