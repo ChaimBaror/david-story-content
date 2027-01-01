@@ -1,0 +1,1537 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": 1,
+ "id": "the-beams-that-stretched",
+ "slug": "the-beams-that-stretched",
+ "status": "approved",
+ "publishedAt": "2027-01-01",
+ "updatedAt": "2027-01-01T13:30:00.000Z",
+ "featured": true,
+ "availableLanguages": [
+  "he",
+  "en",
+  "es",
+  "fr"
+ ],
+ "level": "A2",
+ "audience": "kids",
+ "ageGroup": "6-10",
+ "minutes": 3,
+ "topics": [
+  "יהדות",
+  "ערכים"
+ ],
+ "values": [
+  "אמונה",
+  "תפילה",
+  "טוב לב"
+ ],
+ "tags": [
+  "רבי חנינא בן דוסא",
+  "נס",
+  "שכנים"
+ ],
+ "titles": {
+  "he": "קורות העץ שנמתחו",
+  "en": "The Beams That Stretched",
+  "es": "Las vigas que se alargaron",
+  "fr": "Les poutres qui se sont allongées"
+ },
+ "summaries": {
+  "he": "לשכנתו העניה של רבי חנינא בן דוסא היו קורות עץ קצרות מדי לגג. בתפלתו קרה נס, והקורות נמתחו מקיר לקיר.",
+  "en": "Rabbi Hanina ben Dosa's poor neighbor had wooden beams that were too short for her roof. Through his prayer a miracle happened, and the beams stretched from wall to wall.",
+  "es": "La vecina pobre del rabino Janina ben Dosa tenía vigas de madera demasiado cortas para su techo. Por su oración ocurrió un milagro, y las vigas se alargaron de una pared a la otra.",
+  "fr": "La voisine pauvre de rabbi Hanina ben Dossa avait des poutres en bois trop courtes pour son toit. Par sa prière, un miracle se produisit, et les poutres s'allongèrent d'un mur à l'autre."
+ },
+ "credits": {
+  "author": "סיפור מקורי של סיפורי דוד",
+  "illustrator": "סיפורי דוד",
+  "source": "סיפור מקורי של סיפורי דוד על פי מעשה חז״ל על רבי חנינא בן דוסא"
+ },
+ "cover": {
+  "key": "the-beams-that-stretched/cover.svg",
+  "mime": "image/svg+xml"
+ },
+ "pages": [
+  {
+   "id": "beams-1",
+   "image": {
+    "key": "the-beams-that-stretched/page-01.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "בכפר קטן בגליל גר רבי חנינא בן דוסא. ליד ביתו גרה שכנה עניה, וביתה היה קטן מאוד. יום אחד היא בנתה ליד הבית חדר קטן נוסף. הקירות כבר עמדו, ונשאר רק להניח את הגג.",
+    "en": "In a small village in the Galilee lived Rabbi Hanina ben Dosa. Next to his house lived a poor neighbor, and her home was very small. One day she built a small extra room beside the house. The walls were already standing, and only the roof remained.",
+    "es": "En una pequeña aldea de Galilea vivía el rabino Janina ben Dosa. Junto a su casa vivía una vecina pobre, y su hogar era muy pequeño. Un día construyó una pequeña habitación más junto a la casa. Las paredes ya estaban en pie, y solo faltaba el techo.",
+    "fr": "Dans un petit village de Galilée vivait rabbi Hanina ben Dossa. À côté de sa maison vivait une voisine pauvre, et son foyer était très petit. Un jour, elle construisit une petite pièce de plus à côté de la maison. Les murs étaient déjà debout, et il ne restait que le toit."
+   },
+   "textNikud": "בִּכְפָר קָטָן בַּגָּלִיל גָּר רַבִּי חֲנִינָא בֶּן דּוֹסָא. לְיַד בֵּיתוֹ גָּרָה שְׁכֵנָה עֲנִיָּה, וּבֵיתָהּ הָיָה קָטָן מְאֹד. יוֹם אֶחָד הִיא בָּנְתָה לְיַד הַבַּיִת חֶדֶר קָטָן נוֹסָף. הַקִּירוֹת כְּבָר עָמְדוּ, וְנִשְׁאַר רַק לְהַנִּיחַ אֶת הַגַּג.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/he/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.57,
+      0.92,
+      1.5,
+      1.73,
+      2.08,
+      2.66,
+      2.9,
+      3.83,
+      4.18,
+      4.64,
+      4.99,
+      5.46,
+      6.04,
+      6.62,
+      6.97,
+      7.32,
+      8.25,
+      8.6,
+      8.95,
+      9.3,
+      9.77,
+      10.12,
+      10.58,
+      10.93,
+      11.28,
+      12.21,
+      12.91,
+      13.26,
+      13.85,
+      14.43,
+      14.66,
+      15.24,
+      15.48
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/en/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.26,
+      0.42,
+      0.82,
+      1.37,
+      1.53,
+      1.77,
+      2.33,
+      2.72,
+      3.12,
+      3.6,
+      3.84,
+      4.47,
+      4.79,
+      4.95,
+      5.19,
+      5.59,
+      5.99,
+      6.14,
+      6.46,
+      7.18,
+      7.42,
+      7.66,
+      7.97,
+      8.21,
+      8.53,
+      9.25,
+      9.49,
+      9.72,
+      9.96,
+      10.36,
+      10.52,
+      10.92,
+      11.32,
+      11.63,
+      12.11,
+      12.35,
+      13.06,
+      13.3,
+      13.7,
+      14.02,
+      14.58,
+      15.29,
+      15.53,
+      15.85,
+      16.09,
+      16.41
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/es/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.27,
+      0.52,
+      1.12,
+      1.54,
+      1.71,
+      2.31,
+      2.73,
+      2.9,
+      3.41,
+      3.92,
+      4.17,
+      4.85,
+      5.28,
+      5.45,
+      5.62,
+      5.96,
+      6.38,
+      6.63,
+      7.14,
+      7.65,
+      7.82,
+      7.99,
+      8.42,
+      8.67,
+      8.93,
+      9.86,
+      10.03,
+      10.28,
+      11.05,
+      11.3,
+      11.9,
+      12.75,
+      13.0,
+      13.42,
+      13.59,
+      13.76,
+      14.44,
+      14.7,
+      15.29,
+      15.46,
+      16.06,
+      16.23,
+      16.56,
+      16.73,
+      17.07,
+      17.67,
+      17.84
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/fr/page-01.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.41,
+      0.57,
+      0.96,
+      1.5,
+      1.66,
+      2.2,
+      2.67,
+      3.06,
+      3.52,
+      3.76,
+      4.46,
+      4.61,
+      4.92,
+      5.08,
+      5.23,
+      5.7,
+      6.17,
+      6.4,
+      6.95,
+      7.49,
+      7.65,
+      7.88,
+      8.27,
+      8.66,
+      8.97,
+      9.67,
+      9.82,
+      10.21,
+      10.52,
+      11.38,
+      11.61,
+      12.08,
+      12.47,
+      12.63,
+      12.94,
+      13.09,
+      13.4,
+      13.56,
+      13.71,
+      14.49,
+      14.73,
+      15.04,
+      15.58,
+      15.89,
+      16.44,
+      16.59,
+      16.75,
+      16.9,
+      17.45,
+      17.68,
+      17.84
+     ]
+    }
+   }
+  },
+  {
+   "id": "beams-2",
+   "image": {
+    "key": "the-beams-that-stretched/page-02.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "השכנה הביאה קורות עץ לגג, אבל אז גלתה בעיה גדולה: הקורות היו קצרות מדי. אוי! הן לא מגיעות מקיר לקיר. אין לי כסף לקנות קורות אחרות.",
+    "en": "The neighbor brought wooden beams for the roof, but then she discovered a big problem: the beams were too short. Oh no! They do not reach from wall to wall. I have no money to buy other beams.",
+    "es": "La vecina trajo vigas de madera para el techo, pero entonces descubrió un gran problema: las vigas eran demasiado cortas. ¡Ay! No llegan de una pared a la otra. No tengo dinero para comprar otras vigas.",
+    "fr": "La voisine apporta des poutres en bois pour le toit, mais elle découvrit alors un grand problème : les poutres étaient trop courtes. Oh non ! Elles n'atteignent pas l'autre mur. Je n'ai pas d'argent pour acheter d'autres poutres."
+   },
+   "textNikud": "הַשְּׁכֵנָה הֵבִיאָה קוֹרוֹת עֵץ לַגַּג, אֲבָל אָז גִּלְּתָה בְּעָיָה גְּדוֹלָה: הַקּוֹרוֹת הָיוּ קְצָרוֹת מִדַּי. אוֹי! הֵן לֹא מַגִּיעוֹת מִקִּיר לְקִיר. אֵין לִי כֶּסֶף לִקְנוֹת קוֹרוֹת אֲחֵרוֹת.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/he/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.6,
+      1.1,
+      1.6,
+      1.79,
+      2.19,
+      2.49,
+      2.69,
+      3.09,
+      3.49,
+      4.39,
+      4.98,
+      5.28,
+      5.78,
+      6.48,
+      7.18,
+      7.38,
+      7.58,
+      8.17,
+      8.57,
+      9.37,
+      9.67,
+      9.87,
+      10.17,
+      10.67,
+      11.16
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/en/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.33,
+      0.96,
+      1.5,
+      1.97,
+      2.36,
+      2.59,
+      2.82,
+      3.21,
+      3.45,
+      3.76,
+      3.99,
+      4.77,
+      4.92,
+      5.16,
+      6.01,
+      6.25,
+      6.64,
+      6.95,
+      7.18,
+      7.88,
+      8.04,
+      8.5,
+      8.81,
+      8.97,
+      9.2,
+      9.59,
+      9.9,
+      10.21,
+      10.37,
+      10.99,
+      11.15,
+      11.46,
+      11.61,
+      12.0,
+      12.16,
+      12.39,
+      12.78
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/es/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.25,
+      0.71,
+      1.08,
+      1.46,
+      1.61,
+      2.07,
+      2.37,
+      2.52,
+      2.97,
+      3.28,
+      3.88,
+      4.56,
+      4.71,
+      5.02,
+      5.92,
+      6.15,
+      6.53,
+      6.83,
+      7.51,
+      8.27,
+      8.8,
+      8.95,
+      9.4,
+      9.55,
+      9.78,
+      10.16,
+      10.31,
+      10.46,
+      11.07,
+      11.22,
+      11.6,
+      12.05,
+      12.35,
+      12.88,
+      13.26
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/fr/page-02.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.23,
+      0.7,
+      1.17,
+      1.37,
+      1.84,
+      1.97,
+      2.24,
+      2.51,
+      2.64,
+      2.97,
+      3.24,
+      3.51,
+      4.11,
+      4.44,
+      4.58,
+      4.91,
+      5.45,
+      5.78,
+      5.98,
+      6.45,
+      6.92,
+      7.18,
+      7.92,
+      8.05,
+      8.25,
+      8.59,
+      8.92,
+      9.72,
+      9.92,
+      10.39,
+      10.86,
+      10.99,
+      11.26,
+      11.46,
+      12.0,
+      12.26,
+      12.73,
+      13.26
+     ]
+    }
+   }
+  },
+  {
+   "id": "beams-3",
+   "image": {
+    "key": "the-beams-that-stretched/page-03.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "השכנה הלכה אל רבי חנינא וספרה לו מה קרה. בניתי חדר קטן, אבל קורות העץ קצרות מדי. איך אוכל לסים את הגג?",
+    "en": "The neighbor went to Rabbi Hanina and told him what had happened. I built a small room, but the wooden beams are too short. How can I finish the roof?",
+    "es": "La vecina fue al rabino Janina y le contó lo que había pasado. Construí una habitación pequeña, pero las vigas de madera son demasiado cortas. ¿Cómo podré terminar el techo?",
+    "fr": "La voisine alla voir rabbi Hanina et lui raconta ce qui s'était passé. J'ai construit une petite pièce, mais les poutres en bois sont trop courtes. Comment pourrai-je terminer le toit ?"
+   },
+   "textNikud": "הַשְּׁכֵנָה הָלְכָה אֶל רַבִּי חֲנִינָא וְסִפְּרָה לוֹ מַה קָּרָה. בָּנִיתִי חֶדֶר קָטָן, אֲבָל קוֹרוֹת הָעֵץ קְצָרוֹת מִדַּי. אֵיךְ אוּכַל לְסַיֵּם אֶת הַגַּג?",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/he/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.64,
+      1.07,
+      1.28,
+      1.61,
+      2.15,
+      2.68,
+      2.9,
+      3.11,
+      3.87,
+      4.41,
+      4.73,
+      5.16,
+      5.48,
+      6.02,
+      6.34,
+      6.88,
+      7.64,
+      7.96,
+      8.39,
+      8.82,
+      9.04
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/en/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.32,
+      0.91,
+      1.21,
+      1.36,
+      1.73,
+      2.17,
+      2.39,
+      2.69,
+      2.91,
+      3.21,
+      3.43,
+      4.32,
+      4.47,
+      4.84,
+      4.98,
+      5.35,
+      5.72,
+      5.94,
+      6.17,
+      6.61,
+      6.98,
+      7.2,
+      7.42,
+      8.09,
+      8.31,
+      8.53,
+      8.68,
+      9.13,
+      9.35
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/es/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.25,
+      0.68,
+      0.9,
+      1.05,
+      1.49,
+      1.92,
+      2.07,
+      2.22,
+      2.58,
+      2.73,
+      2.94,
+      3.31,
+      4.04,
+      4.62,
+      4.84,
+      5.57,
+      6.15,
+      6.45,
+      6.66,
+      7.03,
+      7.17,
+      7.61,
+      7.83,
+      8.49,
+      9.22,
+      9.58,
+      9.95,
+      10.53,
+      10.68
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/fr/page-03.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.24,
+      0.74,
+      1.03,
+      1.31,
+      1.67,
+      2.09,
+      2.24,
+      2.45,
+      2.95,
+      3.09,
+      3.31,
+      3.8,
+      4.45,
+      4.73,
+      5.37,
+      5.58,
+      6.01,
+      6.44,
+      6.72,
+      6.94,
+      7.44,
+      7.58,
+      7.86,
+      8.15,
+      8.43,
+      9.22,
+      9.72,
+      10.43,
+      11.0,
+      11.14,
+      11.43
+     ]
+    }
+   }
+  },
+  {
+   "id": "beams-4",
+   "image": {
+    "key": "the-beams-that-stretched/page-04.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "מה שמך? איכו. איכו, אל תדאגי. הקורות יתארכו ויגיעו מקיר לקיר.",
+    "en": "What is your name? Ikhu. Ikhu, do not worry. The beams will grow longer and reach from wall to wall.",
+    "es": "¿Cómo te llamas? Iju. Iju, no te preocupes. Las vigas se alargarán y llegarán de una pared a la otra.",
+    "fr": "Comment t'appelles-tu ? Ikhou. Ikhou, ne t'inquiète pas. Les poutres s'allongeront et iront d'un mur à l'autre."
+   },
+   "textNikud": "מַה שְׁמֵךְ? אִיכוּ. אִיכוּ, אַל תִּדְאֲגִי. הַקּוֹרוֹת יִתְאַרְכוּ וְיַגִּיעוּ מִקִּיר לְקִיר.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/he/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.32,
+      1.07,
+      1.93,
+      2.47,
+      2.68,
+      3.65,
+      4.3,
+      4.94,
+      5.59,
+      6.02
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/en/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.44,
+      0.62,
+      0.96,
+      1.65,
+      2.34,
+      2.77,
+      2.95,
+      3.2,
+      3.98,
+      4.24,
+      4.67,
+      5.02,
+      5.36,
+      5.88,
+      6.14,
+      6.57,
+      6.91,
+      7.26,
+      7.43
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/es/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.53,
+      0.7,
+      1.55,
+      2.14,
+      2.48,
+      2.65,
+      2.82,
+      3.93,
+      4.19,
+      4.61,
+      4.78,
+      5.55,
+      5.72,
+      6.4,
+      6.57,
+      6.82,
+      7.25,
+      7.42,
+      7.59
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/fr/page-04.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.55,
+      1.39,
+      1.72,
+      2.3,
+      2.69,
+      2.82,
+      3.46,
+      3.92,
+      4.11,
+      4.56,
+      5.4,
+      5.53,
+      5.86,
+      6.12,
+      6.31,
+      6.44
+     ]
+    }
+   }
+  },
+  {
+   "id": "beams-5",
+   "image": {
+    "key": "the-beams-that-stretched/page-05.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "רבי חנינא התפלל לה' בכל לבו. הוא בקש עזרה לשכנתו העניה. רבונו של עולם, עזור לאיכו לסים את ביתה.",
+    "en": "Rabbi Hanina prayed to God with all his heart. He asked for help for his poor neighbor. Master of the Universe, please help Ikhu finish her home.",
+    "es": "El rabino Janina oró a Dios con todo su corazón. Pidió ayuda para su vecina pobre. Señor del universo, por favor ayuda a Iju a terminar su hogar.",
+    "fr": "Rabbi Hanina pria Dieu de tout son cœur. Il demanda de l'aide pour sa voisine pauvre. Maître de l'univers, aide Ikhou à terminer sa maison, je t'en prie."
+   },
+   "textNikud": "רַבִּי חֲנִינָא הִתְפַּלֵּל לַה' בְּכָל לִבּוֹ. הוּא בִּקֵּשׁ עֶזְרָה לִשְׁכֶנְתּוֹ הָעֲנִיָּה. רִבּוֹנוֹ שֶׁל עוֹלָם, עֲזוֹר לְאִיכוּ לְסַיֵּם אֶת בֵּיתָהּ.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/he/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.47,
+      1.08,
+      1.7,
+      2.06,
+      2.43,
+      3.29,
+      3.66,
+      4.03,
+      4.52,
+      5.26,
+      6.36,
+      6.98,
+      7.22,
+      7.84,
+      8.33,
+      8.94,
+      9.43,
+      9.68
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/en/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.48,
+      0.94,
+      1.39,
+      1.55,
+      1.78,
+      2.08,
+      2.31,
+      2.54,
+      3.22,
+      3.38,
+      3.76,
+      3.98,
+      4.29,
+      4.52,
+      4.75,
+      5.05,
+      5.97,
+      6.42,
+      6.57,
+      6.8,
+      7.49,
+      7.95,
+      8.25,
+      8.56,
+      9.01,
+      9.24
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/es/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.25,
+      0.69,
+      1.14,
+      1.36,
+      1.51,
+      1.81,
+      2.03,
+      2.33,
+      2.48,
+      3.3,
+      3.67,
+      4.04,
+      4.34,
+      4.48,
+      4.93,
+      5.6,
+      5.97,
+      6.19,
+      6.86,
+      7.09,
+      7.46,
+      7.83,
+      7.98,
+      8.2,
+      8.35,
+      8.94,
+      9.09
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/fr/page-05.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.59,
+      1.17,
+      1.56,
+      1.95,
+      2.14,
+      2.53,
+      2.82,
+      3.6,
+      3.8,
+      4.48,
+      4.67,
+      5.26,
+      5.64,
+      5.84,
+      6.52,
+      7.49,
+      8.08,
+      8.27,
+      9.24,
+      9.63,
+      10.12,
+      10.31,
+      11.09,
+      11.29,
+      11.97,
+      12.16,
+      12.55
+     ]
+    }
+   }
+  },
+  {
+   "id": "beams-6",
+   "image": {
+    "key": "the-beams-that-stretched/page-06.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "ופתאם קרה נס! הקורות התארכו עוד ועוד, עד שהגיעו מקיר לקיר. הן אפלו בלטו מעט משני הצדדים, כמו ידים שאומרות: הגענו!",
+    "en": "And suddenly a miracle happened! The beams grew longer and longer, until they reached from wall to wall. They even stuck out a little on both sides, like hands saying: We made it!",
+    "es": "¡Y de repente ocurrió un milagro! Las vigas se alargaron más y más, hasta llegar de una pared a la otra. Incluso sobresalían un poco por ambos lados, como manos que dijeran: ¡Lo logramos!",
+    "fr": "Et soudain, un miracle se produisit ! Les poutres s'allongèrent encore et encore, jusqu'à aller d'un mur à l'autre. Elles dépassaient même un peu des deux côtés, comme des mains qui diraient : Nous y sommes arrivées !"
+   },
+   "textNikud": "וּפִתְאֹם קָרָה נֵס! הַקּוֹרוֹת הִתְאַרְכוּ עוֹד וָעוֹד, עַד שֶׁהִגִּיעוּ מִקִּיר לְקִיר. הֵן אֲפִלּוּ בָּלְטוּ מְעַט מִשְּׁנֵי הַצְּדָדִים, כְּמוֹ יָדַיִם שֶׁאוֹמְרוֹת: הִגַּעְנוּ!",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/he/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.6,
+      0.9,
+      1.49,
+      2.09,
+      2.69,
+      2.98,
+      3.48,
+      3.68,
+      4.28,
+      4.67,
+      5.47,
+      5.67,
+      6.07,
+      6.46,
+      6.76,
+      7.16,
+      7.86,
+      8.16,
+      8.55,
+      9.65
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/en/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.33,
+      0.96,
+      1.11,
+      1.66,
+      2.59,
+      2.83,
+      3.22,
+      3.53,
+      4.0,
+      4.23,
+      4.78,
+      5.17,
+      5.48,
+      6.03,
+      6.34,
+      6.65,
+      6.8,
+      7.43,
+      7.74,
+      8.05,
+      8.44,
+      8.68,
+      8.83,
+      9.3,
+      9.46,
+      9.77,
+      10.23,
+      10.55,
+      10.94,
+      11.72,
+      11.87,
+      12.18
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/es/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.27,
+      0.43,
+      1.01,
+      1.59,
+      1.75,
+      2.67,
+      2.91,
+      3.33,
+      3.49,
+      4.24,
+      4.49,
+      4.65,
+      4.98,
+      5.4,
+      5.89,
+      6.06,
+      6.31,
+      6.72,
+      6.89,
+      7.05,
+      7.71,
+      8.29,
+      9.2,
+      9.37,
+      9.7,
+      9.95,
+      10.36,
+      10.86,
+      11.19,
+      11.6,
+      11.85,
+      12.76,
+      13.01
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/fr/page-06.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.26,
+      0.88,
+      1.03,
+      1.57,
+      1.73,
+      2.43,
+      2.81,
+      3.05,
+      3.59,
+      4.6,
+      5.06,
+      5.22,
+      5.76,
+      6.3,
+      6.69,
+      7.0,
+      7.23,
+      7.39,
+      8.24,
+      8.63,
+      9.48,
+      9.79,
+      9.95,
+      10.18,
+      10.41,
+      10.72,
+      11.19,
+      11.58,
+      11.81,
+      12.2,
+      12.43,
+      13.05,
+      13.44,
+      13.75,
+      13.9,
+      14.37,
+      14.99
+     ]
+    }
+   }
+  },
+  {
+   "id": "beams-7",
+   "image": {
+    "key": "the-beams-that-stretched/page-07.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "האנשים שעברו ליד הבית ראו את הקורות הבולטות והתפלאו מאוד. הם אמרו: זה הבית שרבי חנינא עזר לו בתפלתו.",
+    "en": "People who passed by the house saw the beams sticking out and were very amazed. They said: This is the house that Rabbi Hanina helped with his prayer.",
+    "es": "La gente que pasaba junto a la casa veía las vigas sobresalientes y se asombraba mucho. Decían: Esta es la casa que el rabino Janina ayudó con su oración.",
+    "fr": "Les gens qui passaient près de la maison voyaient les poutres qui dépassaient et s'étonnaient beaucoup. Ils disaient : Voici la maison que rabbi Hanina a aidée par sa prière."
+   },
+   "textNikud": "הָאֲנָשִׁים שֶׁעָבְרוּ לְיַד הַבַּיִת רָאוּ אֶת הַקּוֹרוֹת הַבּוֹלְטוֹת וְהִתְפַּלְּאוּ מְאֹד. הֵם אָמְרוּ: זֶה הַבַּיִת שֶׁרַבִּי חֲנִינָא עָזַר לוֹ בִּתְפִלָּתוֹ.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/he/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.67,
+      1.15,
+      1.44,
+      1.82,
+      2.11,
+      2.3,
+      2.88,
+      3.55,
+      4.22,
+      4.98,
+      5.17,
+      5.94,
+      6.13,
+      6.51,
+      6.9,
+      7.38,
+      7.66,
+      7.85
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/en/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.52,
+      0.73,
+      1.15,
+      1.29,
+      1.5,
+      1.86,
+      2.07,
+      2.28,
+      2.63,
+      3.19,
+      3.4,
+      3.61,
+      3.89,
+      4.17,
+      4.88,
+      5.16,
+      5.72,
+      6.0,
+      6.14,
+      6.35,
+      6.7,
+      6.98,
+      7.33,
+      7.75,
+      8.18,
+      8.46,
+      8.67
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/es/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.26,
+      0.65,
+      0.88,
+      1.35,
+      1.74,
+      1.9,
+      2.06,
+      2.37,
+      2.68,
+      2.92,
+      3.31,
+      4.4,
+      4.56,
+      4.72,
+      5.42,
+      6.13,
+      6.91,
+      7.22,
+      7.38,
+      7.53,
+      7.85,
+      8.08,
+      8.24,
+      8.71,
+      9.18,
+      9.57,
+      9.8,
+      9.96
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/fr/page-07.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.3,
+      0.57,
+      0.77,
+      1.38,
+      1.65,
+      1.78,
+      1.92,
+      2.32,
+      2.86,
+      3.06,
+      3.54,
+      3.74,
+      4.48,
+      4.61,
+      5.42,
+      6.23,
+      6.43,
+      6.97,
+      7.31,
+      7.65,
+      7.78,
+      8.19,
+      8.39,
+      8.72,
+      9.13,
+      9.26,
+      9.6,
+      9.8,
+      9.94
+     ]
+    }
+   }
+  },
+  {
+   "id": "beams-8",
+   "image": {
+    "key": "the-beams-that-stretched/page-08.svg",
+    "mime": "image/svg+xml"
+   },
+   "text": {
+    "he": "איכו סימה את הגג, והחדר הקטן היה חם ונעים. היא הודתה לה' על הנס הגדול. הסיפור מלמד אותנו שתפלה מכל הלב יכולה לעזור, ושטוב לב לשכנים הוא דבר יקר מאוד.",
+    "en": "Ikhu finished the roof, and the small room was warm and pleasant. She thanked God for the great miracle. The story teaches us that a heartfelt prayer can help, and that kindness to neighbors is something very precious.",
+    "es": "Iju terminó el techo, y la pequeña habitación era cálida y agradable. Dio gracias a Dios por el gran milagro. La historia nos enseña que una oración de todo corazón puede ayudar, y que la bondad con los vecinos es algo muy valioso.",
+    "fr": "Ikhou termina le toit, et la petite pièce était chaude et agréable. Elle remercia Dieu pour ce grand miracle. L'histoire nous enseigne qu'une prière de tout cœur peut aider, et que la bonté envers les voisins est quelque chose de très précieux."
+   },
+   "textNikud": "אִיכוּ סִיְּמָה אֶת הַגַּג, וְהַחֶדֶר הַקָּטָן הָיָה חַם וְנָעִים. הִיא הוֹדְתָה לַה' עַל הַנֵּס הַגָּדוֹל. הַסִּפּוּר מְלַמֵּד אוֹתָנוּ שֶׁתְּפִלָּה מִכָּל הַלֵּב יְכוֹלָה לַעֲזוֹר, וְשֶׁטּוּב לֵב לִשְׁכֵנִים הוּא דָּבָר יָקָר מְאֹד.",
+   "glosses": [],
+   "narration": {
+    "he": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/he/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.57,
+      1.04,
+      1.27,
+      1.74,
+      2.33,
+      2.79,
+      3.15,
+      3.38,
+      4.43,
+      4.79,
+      5.37,
+      5.72,
+      5.96,
+      6.31,
+      7.36,
+      8.06,
+      8.53,
+      9.12,
+      9.7,
+      10.06,
+      10.41,
+      10.99,
+      11.7,
+      12.28,
+      12.52,
+      13.22,
+      13.57,
+      13.92,
+      14.27
+     ]
+    },
+    "en": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/en/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.4,
+      0.99,
+      1.21,
+      1.58,
+      1.81,
+      2.03,
+      2.4,
+      2.7,
+      2.92,
+      3.22,
+      3.44,
+      4.33,
+      4.55,
+      5.07,
+      5.29,
+      5.52,
+      5.74,
+      6.11,
+      6.93,
+      7.15,
+      7.52,
+      8.04,
+      8.19,
+      8.48,
+      8.63,
+      9.3,
+      9.75,
+      9.97,
+      10.34,
+      10.56,
+      10.86,
+      11.45,
+      11.6,
+      12.27,
+      12.42,
+      13.08,
+      13.38
+     ]
+    },
+    "es": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/es/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.37,
+      0.99,
+      1.17,
+      1.71,
+      1.89,
+      2.06,
+      2.69,
+      3.58,
+      3.85,
+      4.38,
+      4.56,
+      5.72,
+      5.99,
+      6.62,
+      6.79,
+      7.15,
+      7.42,
+      7.6,
+      7.95,
+      8.94,
+      9.12,
+      9.83,
+      10.1,
+      10.63,
+      10.9,
+      11.17,
+      11.79,
+      11.97,
+      12.33,
+      12.95,
+      13.4,
+      14.02,
+      14.2,
+      14.47,
+      14.65,
+      15.18,
+      15.45,
+      15.72,
+      16.34,
+      16.52,
+      16.88,
+      17.15
+     ]
+    },
+    "fr": {
+     "audio": {
+      "key": "the-beams-that-stretched/audio/fr/page-08.mp3",
+      "mime": "audio/mpeg"
+     },
+     "wordStarts": [
+      0.1,
+      0.49,
+      1.04,
+      1.2,
+      1.59,
+      1.74,
+      1.9,
+      2.37,
+      2.76,
+      3.15,
+      3.62,
+      3.78,
+      4.72,
+      5.03,
+      5.66,
+      5.97,
+      6.29,
+      6.44,
+      6.84,
+      7.7,
+      8.48,
+      8.79,
+      9.42,
+      9.89,
+      10.36,
+      10.52,
+      10.83,
+      11.14,
+      11.46,
+      11.93,
+      12.08,
+      12.32,
+      12.48,
+      12.87,
+      13.34,
+      13.57,
+      14.12,
+      14.36,
+      14.9,
+      15.3,
+      15.45,
+      15.77
+     ]
+    }
+   }
+  }
+ ],
+ "sentences": [],
+ "questions": [
+  {
+   "id": "beams-q1",
+   "prompt": {
+    "he": "מה היתה הבעיה של איכו?",
+    "en": "What was Ikhu's problem?",
+    "es": "¿Cuál era el problema de Iju?",
+    "fr": "Quel était le problème d’Ikhou ?"
+   },
+   "options": {
+    "he": [
+     "קורות העץ היו קצרות מדי",
+     "הדלת היתה נעולה",
+     "הגשם ירד"
+    ],
+    "en": [
+     "The wooden beams were too short",
+     "The door was locked",
+     "It was raining"
+    ],
+    "es": [
+     "Las vigas de madera eran demasiado cortas",
+     "La puerta estaba cerrada",
+     "Estaba lloviendo"
+    ],
+    "fr": [
+     "Les poutres en bois étaient trop courtes",
+     "La porte était fermée",
+     "Il pleuvait"
+    ]
+   },
+   "correctIndex": 0
+  },
+  {
+   "id": "beams-q2",
+   "prompt": {
+    "he": "מה רבי חנינא עשה?",
+    "en": "What did Rabbi Hanina do?",
+    "es": "¿Qué hizo el rabino Janina?",
+    "fr": "Qu’a fait rabbi Hanina ?"
+   },
+   "options": {
+    "he": [
+     "התפלל לה׳ בכל לבו",
+     "קנה קורות חדשות",
+     "בנה קיר אחר"
+    ],
+    "en": [
+     "He prayed to God with all his heart",
+     "He bought new beams",
+     "He built another wall"
+    ],
+    "es": [
+     "Oró a Dios con todo su corazón",
+     "Compró vigas nuevas",
+     "Construyó otra pared"
+    ],
+    "fr": [
+     "Il pria Dieu de tout son cœur",
+     "Il acheta de nouvelles poutres",
+     "Il construisit un autre mur"
+    ]
+   },
+   "correctIndex": 0
+  },
+  {
+   "id": "beams-q3",
+   "prompt": {
+    "he": "מה קרה לקורות?",
+    "en": "What happened to the beams?",
+    "es": "¿Qué pasó con las vigas?",
+    "fr": "Qu’est-il arrivé aux poutres ?"
+   },
+   "options": {
+    "he": [
+     "הן התארכו מקיר לקיר",
+     "הן נשברו",
+     "הן נעלמו"
+    ],
+    "en": [
+     "They stretched from wall to wall",
+     "They broke",
+     "They disappeared"
+    ],
+    "es": [
+     "Se alargaron de una pared a la otra",
+     "Se rompieron",
+     "Desaparecieron"
+    ],
+    "fr": [
+     "Elles se sont allongées d’un mur à l’autre",
+     "Elles se sont cassées",
+     "Elles ont disparu"
+    ]
+   },
+   "correctIndex": 0
+  }
+ ]
+}
