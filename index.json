@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "exportedAt": "2027-01-01T14:30:00.000Z",
+ "exportedAt": "2027-01-02T17:10:00.000Z",
  "stories": [
   {
    "slug": "little-star-goes-to-sleep",
@@ -574,14 +574,15 @@
    "slug": "the-beams-that-stretched",
    "status": "approved",
    "publishedAt": "2027-01-01",
-   "updatedAt": "2027-01-01T13:30:00.000Z",
-   "contentVersion": 1,
+   "updatedAt": "2027-01-02T17:10:00.000Z",
+   "contentVersion": 2,
    "featured": true,
    "level": "A2",
    "audience": "kids",
    "ageGroup": "6-10",
    "minutes": 3,
    "topics": [
+    "סיפורי צדיקים",
     "יהדות",
     "ערכים"
    ],
@@ -617,14 +618,15 @@
    "slug": "father-and-son-from-aleppo",
    "status": "approved",
    "publishedAt": "2027-01-01",
-   "updatedAt": "2027-01-01T14:30:00.000Z",
-   "contentVersion": 3,
+   "updatedAt": "2027-01-02T17:10:00.000Z",
+   "contentVersion": 5,
    "featured": true,
    "level": "A2",
    "audience": "both",
    "ageGroup": "6-10",
    "minutes": 4,
    "topics": [
+    "סיפורי צדיקים",
     "יהדות",
     "ערכים",
     "היסטוריה"
@@ -649,6 +651,145 @@
    },
    "cover": {
     "key": "father-and-son-from-aleppo/cover.svg",
+    "mime": "image/svg+xml"
+   },
+   "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+   ],
+   "hasMixed": false
+  },
+  {
+   "slug": "watchful-eyes",
+   "status": "approved",
+   "publishedAt": "2027-01-02",
+   "updatedAt": "2027-01-02T16:30:00.000Z",
+   "contentVersion": 1,
+   "featured": true,
+   "level": "A2",
+   "audience": "kids",
+   "ageGroup": "6-10",
+   "minutes": 4,
+   "topics": [
+    "סיפורי צדיקים",
+    "יהדות",
+    "ערכים"
+   ],
+   "values": [
+    "הכרת הטוב",
+    "חסד",
+    "שבת"
+   ],
+   "tags": [
+    "הבית ישראל",
+    "רבי ישראל אלתר",
+    "גור",
+    "טרייסט",
+    "חולון",
+    "שבת"
+   ],
+   "titles": {
+    "he": "עיניים צופות",
+    "en": "Watchful Eyes",
+    "es": "Ojos vigilantes",
+    "fr": "Des yeux vigilants"
+   },
+   "cover": {
+    "key": "watchful-eyes/cover.svg",
+    "mime": "image/svg+xml"
+   },
+   "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+   ],
+   "hasMixed": false
+  },
+  {
+   "slug": "grief-in-heart-joy-on-face",
+   "status": "approved",
+   "publishedAt": "2027-01-02",
+   "updatedAt": "2027-01-02T18:30:00.000Z",
+   "contentVersion": 1,
+   "featured": true,
+   "level": "A2",
+   "audience": "kids",
+   "ageGroup": "6-10",
+   "minutes": 4,
+   "topics": [
+    "סיפורי צדיקים",
+    "יהדות",
+    "ערכים"
+   ],
+   "values": [
+    "אהבת תורה",
+    "כבוד התורה",
+    "שליטה עצמית"
+   ],
+   "tags": [
+    "רבי ישראל משה דושינסקי",
+    "רבי שלמה דייטש",
+    "מנחת יצחק",
+    "חצר שטרויס",
+    "ירושלים",
+    "כולל"
+   ],
+   "titles": {
+    "he": "אבלו בליבו וצהלתו על פניו",
+    "en": "Grief in His Heart, Joy on His Face",
+    "es": "Duelo en su corazón, alegría en su rostro",
+    "fr": "Le deuil dans son cœur, la joie sur son visage"
+   },
+   "cover": {
+    "key": "grief-in-heart-joy-on-face/cover.svg",
+    "mime": "image/svg+xml"
+   },
+   "availableLanguages": [
+    "he",
+    "en",
+    "es",
+    "fr"
+   ],
+   "hasMixed": false
+  },
+  {
+   "slug": "the-rav-ruled-against-his-benefactors",
+   "status": "approved",
+   "publishedAt": "2027-01-02",
+   "updatedAt": "2027-01-02T16:30:00.000Z",
+   "contentVersion": 1,
+   "featured": true,
+   "level": "A2",
+   "audience": "kids",
+   "ageGroup": "6-10",
+   "minutes": 4,
+   "topics": [
+    "סיפורי צדיקים",
+    "יהדות",
+    "ערכים"
+   ],
+   "values": [
+    "אמת",
+    "יושר",
+    "אומץ"
+   ],
+   "tags": [
+    "רבי משה פיינשטיין",
+    "אגרות משה",
+    "דין תורה",
+    "ניו יורק"
+   ],
+   "titles": {
+    "he": "הרב פסק נגד מיטיביו",
+    "en": "The Rabbi Ruled Against His Benefactors",
+    "es": "El rabino decidió contra sus benefactores",
+    "fr": "Le rabbin jugea contre ses bienfaiteurs"
+   },
+   "cover": {
+    "key": "the-rav-ruled-against-his-benefactors/cover.svg",
     "mime": "image/svg+xml"
    },
    "availableLanguages": [
