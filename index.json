@@ -618,8 +618,8 @@
    "slug": "father-and-son-from-aleppo",
    "status": "approved",
    "publishedAt": "2027-01-01",
-   "updatedAt": "2027-01-02T17:30:59.000Z",
-   "contentVersion": 6,
+   "updatedAt": "2027-01-02T17:34:03.000Z",
+   "contentVersion": 7,
    "featured": true,
    "level": "A2",
    "audience": "both",
@@ -647,7 +647,8 @@
     "he": "האב והבן מחאלב",
     "en": "The Father and Son from Aleppo",
     "es": "El padre y el hijo de Alepo",
-    "fr": "Le père et le fils d'Alep"
+    "fr": "Le père et le fils d'Alep",
+    "ar": "الأَبُ وَالِابْنُ مِنْ حَلَبَ"
    },
    "cover": {
     "key": "father-and-son-from-aleppo/cover.svg",
@@ -657,7 +658,8 @@
     "he",
     "en",
     "es",
-    "fr"
+    "fr",
+    "ar"
    ],
    "hasMixed": false
   },
